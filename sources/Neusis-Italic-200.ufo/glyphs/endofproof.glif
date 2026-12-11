@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endofproof" format="2">
+  <advance width="1371"/>
+  <unicode hex="220E"/>
+  <outline>
+    <contour>
+      <point x="873" y="0" type="line"/>
+      <point x="1161" y="241" type="line"/>
+      <point x="1226" y="611" type="line"/>
+      <point x="1038" y="936" type="line"/>
+      <point x="686" y="1064" type="line"/>
+      <point x="333" y="936" type="line"/>
+      <point x="145" y="611" type="line"/>
+      <point x="211" y="241" type="line"/>
+      <point x="498" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

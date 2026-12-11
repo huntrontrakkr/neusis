@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="2290"/>
+  <unicode hex="0166"/>
+  <outline>
+    <contour>
+      <point x="925" y="0" type="curve"/>
+      <point x="1365" y="0" type="line"/>
+      <point x="1340.103" y="140.775"/>
+      <point x="1334.361" y="244.954"/>
+      <point x="1332" y="295" type="curve" smooth="yes"/>
+      <point x="1325.461" y="433.576"/>
+      <point x="1306.715" y="880.073"/>
+      <point x="1298" y="1314" type="curve"/>
+      <point x="1544" y="1314" type="line"/>
+      <point x="1586" y="1554" type="line"/>
+      <point x="1293" y="1554" type="line"/>
+      <point x="1292" y="1699" type="line" smooth="yes"/>
+      <point x="1288.966" y="2138.964"/>
+      <point x="1298.755" y="2390.353"/>
+      <point x="1310" y="2627" type="curve"/>
+      <point x="2183" y="2627" type="line"/>
+      <point x="2225" y="2868" type="line"/>
+      <point x="64" y="2868" type="line"/>
+      <point x="107" y="2627" type="line"/>
+      <point x="927" y="2627" type="line"/>
+      <point x="935.621" y="2568.155"/>
+      <point x="949.97" y="2423.049"/>
+      <point x="973" y="1554" type="curve"/>
+      <point x="746" y="1554" type="line"/>
+      <point x="704" y="1314" type="line"/>
+      <point x="976" y="1314" type="line"/>
+      <point x="977" y="1232" type="line" smooth="yes"/>
+      <point x="983.342" y="711.949"/>
+      <point x="965.679" y="255.645"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Tbar</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

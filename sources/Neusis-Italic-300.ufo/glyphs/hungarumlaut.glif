@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlaut" format="2">
+  <advance width="1999"/>
+  <unicode hex="02DD"/>
+  <outline>
+    <contour>
+      <point x="477" y="2159" type="line"/>
+      <point x="640.683" y="2315.028"/>
+      <point x="807.905" y="2455.092"/>
+      <point x="971" y="2574" type="curve"/>
+      <point x="849" y="2695" type="line"/>
+      <point x="701.629" y="2501.453"/>
+      <point x="544.106" y="2321.508"/>
+      <point x="377" y="2159" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1128" y="2159" type="line"/>
+      <point x="1291.683" y="2315.028"/>
+      <point x="1458.905" y="2455.092"/>
+      <point x="1622" y="2574" type="curve"/>
+      <point x="1500" y="2695" type="line"/>
+      <point x="1352.629" y="2501.453"/>
+      <point x="1195.106" y="2321.508"/>
+      <point x="1028" y="2159" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

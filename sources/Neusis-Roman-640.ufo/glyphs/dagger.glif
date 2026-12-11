@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dagger" format="2">
+  <advance width="1635"/>
+  <unicode hex="2020"/>
+  <outline>
+    <contour>
+      <point x="597" y="-739" type="curve"/>
+      <point x="1038" y="-739" type="line"/>
+      <point x="1005.873" y="-571.006"/>
+      <point x="999.022" y="-445.03"/>
+      <point x="995" y="-385" type="curve" smooth="yes"/>
+      <point x="963.707" y="82.058"/>
+      <point x="938.326" y="808.96"/>
+      <point x="940" y="1261" type="curve" smooth="yes"/>
+      <point x="941" y="1531" type="line"/>
+      <point x="1332" y="1531" type="line"/>
+      <point x="1392" y="1872" type="line"/>
+      <point x="947" y="1872" type="line"/>
+      <point x="960.103" y="2287.382"/>
+      <point x="982.202" y="2717.747"/>
+      <point x="995" y="2907" type="curve" smooth="yes"/>
+      <point x="1003.077" y="3026.437"/>
+      <point x="1014.597" y="3142.887"/>
+      <point x="1038" y="3261" type="curve"/>
+      <point x="597" y="3261" type="line"/>
+      <point x="606.64" y="3212.181"/>
+      <point x="627.99" y="3084.591"/>
+      <point x="640" y="2907" type="curve" smooth="yes"/>
+      <point x="674.619" y="2395.086"/>
+      <point x="681.963" y="2033.012"/>
+      <point x="687" y="1872" type="curve"/>
+      <point x="242" y="1872" type="line"/>
+      <point x="302" y="1531" type="line"/>
+      <point x="694" y="1531" type="line"/>
+      <point x="695" y="1261" type="line" smooth="yes"/>
+      <point x="696.718" y="797.045"/>
+      <point x="672.225" y="95.968"/>
+      <point x="640" y="-385" type="curve" smooth="yes"/>
+      <point x="628.107" y="-562.508"/>
+      <point x="606.655" y="-690.211"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>720.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>743.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>766.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>800.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>817.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.dagger</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

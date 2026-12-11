@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.numr" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="155.999" y="1776" type="curve" smooth="yes"/>
+      <point x="155.999" y="1440.216"/>
+      <point x="423.681" y="1221"/>
+      <point x="685.25" y="1221" type="curve" smooth="yes"/>
+      <point x="972.412" y="1221"/>
+      <point x="1213.5" y="1468.304"/>
+      <point x="1213.5" y="1776" type="curve" smooth="yes"/>
+      <point x="1213.5" y="2068.306"/>
+      <point x="988.142" y="2330"/>
+      <point x="685.25" y="2330" type="curve" smooth="yes"/>
+      <point x="569.06" y="2330"/>
+      <point x="492.821" y="2293.751"/>
+      <point x="483.845" y="2289" type="curve"/>
+      <point x="613.122" y="2528.224"/>
+      <point x="839.49" y="2688.376"/>
+      <point x="1102.553" y="2733" type="curve"/>
+      <point x="1077.564" y="2874" type="line"/>
+      <point x="518.226" y="2775.888"/>
+      <point x="155.999" y="2286.512"/>
+    </contour>
+    <contour>
+      <point x="758" y="1364" type="curve" smooth="yes"/>
+      <point x="556.727" y="1364"/>
+      <point x="371.889" y="1625.225"/>
+      <point x="371.889" y="1875.383" type="curve" smooth="yes"/>
+      <point x="371.889" y="2037.307"/>
+      <point x="459.728" y="2187"/>
+      <point x="611" y="2187" type="curve" smooth="yes"/>
+      <point x="813.175" y="2187"/>
+      <point x="997.111" y="1926.459"/>
+      <point x="997.111" y="1676.617" type="curve" smooth="yes"/>
+      <point x="997.111" y="1517.19"/>
+      <point x="910.706" y="1364"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>six.numr</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

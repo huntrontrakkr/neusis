@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ntilde" format="2">
+  <advance width="1929"/>
+  <unicode hex="00F1"/>
+  <outline>
+    <component base="n"/>
+    <component base="uni0303" xOffset="1309" yOffset="2072"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>components</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

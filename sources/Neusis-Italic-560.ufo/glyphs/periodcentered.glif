@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered" format="2">
+  <advance width="964"/>
+  <unicode hex="00B7"/>
+  <outline>
+    <contour>
+      <point x="570" y="687" type="line"/>
+      <point x="704" y="800" type="line"/>
+      <point x="735" y="973" type="line"/>
+      <point x="647" y="1125" type="line"/>
+      <point x="482" y="1185" type="line"/>
+      <point x="317" y="1125" type="line"/>
+      <point x="229" y="973" type="line"/>
+      <point x="260" y="800" type="line"/>
+      <point x="394" y="687" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

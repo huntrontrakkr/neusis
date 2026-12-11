@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="multiply" format="2">
+  <advance width="2612"/>
+  <unicode hex="00D7"/>
+  <outline>
+    <contour>
+      <point x="473" y="930" type="line"/>
+      <point x="706" y="734" type="line"/>
+      <point x="1306" y="1238" type="line"/>
+      <point x="1906" y="734" type="line"/>
+      <point x="2139" y="930" type="line"/>
+      <point x="1539" y="1434" type="line"/>
+      <point x="2139" y="1938" type="line"/>
+      <point x="1906" y="2133" type="line"/>
+      <point x="1306" y="1629" type="line"/>
+      <point x="706" y="2133" type="line"/>
+      <point x="473" y="1938" type="line"/>
+      <point x="1073" y="1434" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1226.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1249.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1272.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1306.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1323.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.multiply</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

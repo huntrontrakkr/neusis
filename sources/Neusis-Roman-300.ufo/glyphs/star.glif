@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="star" format="2">
+  <advance width="3204"/>
+  <unicode hex="2605"/>
+  <outline>
+    <contour>
+      <point x="2100" y="0" type="line"/>
+      <point x="2213" y="640" type="line"/>
+      <point x="2863" y="640" type="line"/>
+      <point x="2538" y="1203" type="line"/>
+      <point x="3036" y="1621" type="line"/>
+      <point x="2425" y="1843" type="line"/>
+      <point x="2538" y="2483" type="line"/>
+      <point x="1927" y="2261" type="line"/>
+      <point x="1602" y="2824" type="line"/>
+      <point x="1277" y="2261" type="line"/>
+      <point x="666" y="2483" type="line"/>
+      <point x="779" y="1843" type="line"/>
+      <point x="168" y="1621" type="line"/>
+      <point x="666" y="1203" type="line"/>
+      <point x="341" y="640" type="line"/>
+      <point x="991" y="640" type="line"/>
+      <point x="1104" y="0" type="line"/>
+      <point x="1602" y="418" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1579.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1602.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1625.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1659.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1676.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.star</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

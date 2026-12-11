@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ibreve" format="2">
+  <advance width="980"/>
+  <unicode hex="012C"/>
+  <outline>
+    <contour>
+      <point x="299" y="0" type="curve"/>
+      <point x="688" y="0" type="line"/>
+      <point x="667.221" y="117.688"/>
+      <point x="661.399" y="214.369"/>
+      <point x="659" y="271" type="curve" smooth="yes"/>
+      <point x="643.097" y="646.479"/>
+      <point x="621.304" y="1409.998"/>
+      <point x="621.304" y="1857.231" type="curve" smooth="yes"/>
+      <point x="621.304" y="2582.954"/>
+      <point x="648.913" y="2780.776"/>
+      <point x="666" y="2879" type="curve"/>
+      <point x="288" y="2741" type="line"/>
+      <point x="295.232" y="2702.092"/>
+      <point x="312.595" y="2601.931"/>
+      <point x="318" y="2471" type="curve" smooth="yes"/>
+      <point x="322.12" y="2371.191"/>
+      <point x="346.391" y="1684.992"/>
+      <point x="346.391" y="1114.478" type="curve" smooth="yes"/>
+      <point x="346.391" y="302.415"/>
+      <point x="316.296" y="98.518"/>
+    </contour>
+    <contour>
+      <point x="-5" y="3485" type="line"/>
+      <point x="41.026" y="3228.612"/>
+      <point x="262.547" y="3067"/>
+      <point x="493" y="3067" type="curve" smooth="yes"/>
+      <point x="725.908" y="3067"/>
+      <point x="947.252" y="3232.71"/>
+      <point x="991" y="3485" type="curve"/>
+      <point x="867" y="3485" type="line"/>
+      <point x="787.139" y="3334.028"/>
+      <point x="637.468" y="3258"/>
+      <point x="493" y="3258" type="curve" smooth="yes"/>
+      <point x="345.2" y="3258"/>
+      <point x="197.588" y="3338.393"/>
+      <point x="120" y="3485" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>452.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>479.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>507.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>552.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>573.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Ibreve</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

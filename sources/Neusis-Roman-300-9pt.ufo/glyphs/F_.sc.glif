@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="F.sc" format="2">
+  <advance width="1648"/>
+  <outline>
+    <contour>
+      <point x="248" y="0" type="curve"/>
+      <point x="608" y="0" type="line"/>
+      <point x="595.987" y="58.197"/>
+      <point x="578.426" y="168.819"/>
+      <point x="554" y="992" type="curve"/>
+      <point x="1296" y="992" type="line"/>
+      <point x="1329" y="1188" type="line"/>
+      <point x="550" y="1188" type="line"/>
+      <point x="544.283" y="1525.045"/>
+      <point x="548.633" y="1660.48"/>
+      <point x="563" y="1932" type="curve"/>
+      <point x="1483" y="1932" type="line"/>
+      <point x="1517" y="2129" type="line"/>
+      <point x="565" y="2129" type="line"/>
+      <point x="238" y="2009" type="line"/>
+      <point x="282.371" y="1755.118"/>
+      <point x="290.2" y="1133.041"/>
+      <point x="290.2" y="841.2" type="curve" smooth="yes"/>
+      <point x="290.2" y="342.155"/>
+      <point x="267.285" y="117.202"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

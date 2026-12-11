@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron" format="2">
+  <advance width="2284"/>
+  <unicode hex="0164"/>
+  <outline>
+    <component base="T"/>
+    <component base="uni030C" xOffset="1667" yOffset="3068"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>components</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

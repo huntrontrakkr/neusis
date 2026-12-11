@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.dnom" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="156" y="529" type="curve" smooth="yes"/>
+      <point x="156" y="193.216"/>
+      <point x="423.681" y="-26"/>
+      <point x="685.25" y="-26" type="curve" smooth="yes"/>
+      <point x="972.412" y="-26"/>
+      <point x="1213.5" y="221.304"/>
+      <point x="1213.5" y="529" type="curve" smooth="yes"/>
+      <point x="1213.5" y="821.306"/>
+      <point x="988.142" y="1083"/>
+      <point x="685.25" y="1083" type="curve" smooth="yes"/>
+      <point x="524.235" y="1083"/>
+      <point x="423.724" y="1010.602"/>
+      <point x="411.879" y="1003" type="curve"/>
+      <point x="546.441" y="1285.946"/>
+      <point x="803.494" y="1471.947"/>
+      <point x="1095.556" y="1522" type="curve"/>
+      <point x="1077.564" y="1627" type="line"/>
+      <point x="518.226" y="1528.888"/>
+      <point x="156" y="1039.512"/>
+    </contour>
+    <contour>
+      <point x="745" y="81" type="curve" smooth="yes"/>
+      <point x="516.623" y="81"/>
+      <point x="315.47" y="343.228"/>
+      <point x="315.47" y="603.408" type="curve" smooth="yes"/>
+      <point x="315.47" y="803.151"/>
+      <point x="437.398" y="977"/>
+      <point x="624" y="977" type="curve" smooth="yes"/>
+      <point x="850.934" y="977"/>
+      <point x="1053.529" y="716.915"/>
+      <point x="1053.529" y="454.588" type="curve" smooth="yes"/>
+      <point x="1053.529" y="258.323"/>
+      <point x="932.99" y="81"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>six.dnom</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

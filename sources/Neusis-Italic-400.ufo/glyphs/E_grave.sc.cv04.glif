@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Egrave.sc.cv04" format="2">
+  <advance width="1650"/>
+  <outline>
+    <contour>
+      <point x="173" y="0" type="curve"/>
+      <point x="1536" y="0" type="line"/>
+      <point x="1497" y="223" type="line"/>
+      <point x="576" y="223" type="line"/>
+      <point x="585.961" y="319.545"/>
+      <point x="622.175" y="619.585"/>
+      <point x="675" y="979" type="curve"/>
+      <point x="1443" y="979" type="line"/>
+      <point x="1482" y="1201" type="line"/>
+      <point x="709" y="1201" type="line"/>
+      <point x="767.419" y="1540.119"/>
+      <point x="811.67" y="1756.761"/>
+      <point x="848" y="1906" type="curve"/>
+      <point x="1794" y="1906" type="line"/>
+      <point x="1833" y="2129" type="line"/>
+      <point x="895" y="2129" type="line"/>
+      <point x="512" y="1989" type="line"/>
+      <point x="510.279" y="1756.43"/>
+      <point x="455.075" y="1353.69"/>
+      <point x="377" y="892" type="curve" smooth="yes"/>
+      <point x="312.086" y="508.135"/>
+      <point x="249.614" y="215.748"/>
+    </contour>
+    <contour>
+      <point x="1501" y="2277" type="line"/>
+      <point x="1397.71" y="2469.975"/>
+      <point x="1323.149" y="2635.744"/>
+      <point x="1273" y="2765" type="curve"/>
+      <point x="1057" y="2607.678" type="line"/>
+      <point x="1152.606" y="2512.201"/>
+      <point x="1260.732" y="2402.54"/>
+      <point x="1371" y="2277" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

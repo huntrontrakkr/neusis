@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash" format="2">
+  <advance width="3200"/>
+  <unicode hex="00D8"/>
+  <outline>
+    <component base="O"/>
+    <component base="O.stroke" xOffset="1843" yOffset="1434"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>components</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

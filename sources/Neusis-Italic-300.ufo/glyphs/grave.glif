@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="1348"/>
+  <unicode hex="0060"/>
+  <outline>
+    <contour>
+      <point x="897" y="2159" type="line"/>
+      <point x="796.082" y="2311.482"/>
+      <point x="696.607" y="2489.51"/>
+      <point x="615" y="2695" type="curve"/>
+      <point x="450" y="2574" type="line"/>
+      <point x="571.377" y="2453.124"/>
+      <point x="688.338" y="2317.048"/>
+      <point x="797" y="2159" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

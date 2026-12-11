@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fiveinferior" format="2">
+  <advance width="1419"/>
+  <unicode hex="2085"/>
+  <outline>
+    <contour>
+      <point x="526" y="882" type="line"/>
+      <point x="367" y="824" type="line"/>
+      <point x="242" y="116" type="line"/>
+      <point x="386" y="-5" type="line"/>
+      <point x="427.255" y="66.956"/>
+      <point x="494.683" y="99"/>
+      <point x="557" y="99" type="curve" smooth="yes"/>
+      <point x="744.108" y="99"/>
+      <point x="887.533" y="-128.444"/>
+      <point x="887.533" y="-327.498" type="curve" smooth="yes"/>
+      <point x="887.533" y="-467.925"/>
+      <point x="810.581" y="-602"/>
+      <point x="675" y="-602" type="curve" smooth="yes"/>
+      <point x="574.756" y="-602"/>
+      <point x="417.976" y="-513.199"/>
+      <point x="309" y="-421" type="curve"/>
+      <point x="270" y="-640" type="line"/>
+      <point x="397.15" y="-746.659"/>
+      <point x="539.604" y="-765"/>
+      <point x="616.5" y="-765" type="curve" smooth="yes"/>
+      <point x="899.908" y="-765"/>
+      <point x="1145.5" y="-540.164"/>
+      <point x="1145.5" y="-251.25" type="curve" smooth="yes"/>
+      <point x="1145.5" y="28.108"/>
+      <point x="909.359" y="262"/>
+      <point x="616.5" y="262" type="curve" smooth="yes"/>
+      <point x="507.686" y="262"/>
+      <point x="439.024" y="231.717"/>
+      <point x="427" y="228" type="curve"/>
+      <point x="511" y="701" type="line"/>
+      <point x="1145" y="701" type="line"/>
+      <point x="1177" y="882" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>628.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>647.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>666.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>695.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>710.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.fiveinferior</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

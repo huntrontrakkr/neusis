@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth.sc" format="2">
+  <advance width="2258"/>
+  <outline>
+    <contour>
+      <point x="197" y="0" type="curve"/>
+      <point x="1001" y="0" type="line" smooth="yes"/>
+      <point x="1697.584" y="0"/>
+      <point x="2286.059" y="619.037"/>
+      <point x="2286.059" y="1248.349" type="curve" smooth="yes"/>
+      <point x="2286.059" y="1735.074"/>
+      <point x="1921.835" y="2129"/>
+      <point x="1377" y="2129" type="curve" smooth="yes"/>
+      <point x="842" y="2129" type="line"/>
+      <point x="534" y="2017" type="line"/>
+      <point x="544" y="1962" type="line"/>
+      <point x="596.917" y="1944.534"/>
+      <point x="586.022" y="1923.342"/>
+      <point x="528.466" y="1524.879" type="curve" smooth="yes"/>
+      <point x="481.341" y="1198.638"/>
+      <point x="430.845" y="924.097"/>
+      <point x="391.784" y="736.201" type="curve" smooth="yes"/>
+      <point x="371.352" y="637.917"/>
+      <point x="340.987" y="498.503"/>
+      <point x="306" y="299" type="curve" smooth="yes"/>
+      <point x="297.443" y="250.204"/>
+      <point x="273.48" y="134.164"/>
+    </contour>
+    <contour>
+      <point x="825" y="1958" type="line"/>
+      <point x="1303" y="1958" type="line" smooth="yes"/>
+      <point x="1785.649" y="1958"/>
+      <point x="2092.519" y="1588.885"/>
+      <point x="2092.519" y="1177.628" type="curve" smooth="yes"/>
+      <point x="2092.519" y="662.799"/>
+      <point x="1636.947" y="170"/>
+      <point x="1075" y="170" type="curve" smooth="yes"/>
+      <point x="511" y="170" type="line"/>
+    </contour>
+    <contour>
+      <point x="286" y="979" type="line"/>
+      <point x="808" y="979" type="line"/>
+      <point x="868" y="1150" type="line"/>
+      <point x="286" y="1150" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

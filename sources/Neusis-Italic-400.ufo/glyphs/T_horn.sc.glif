@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn.sc" format="2">
+  <advance width="1727"/>
+  <outline>
+    <contour>
+      <point x="151" y="0" type="curve"/>
+      <point x="520" y="0" type="line"/>
+      <point x="606" y="489" type="line"/>
+      <point x="1085" y="489" type="line" smooth="yes"/>
+      <point x="1464.173" y="489"/>
+      <point x="1778.529" y="832.112"/>
+      <point x="1778.529" y="1164.087" type="curve" smooth="yes"/>
+      <point x="1778.529" y="1432.987"/>
+      <point x="1571.585" y="1639"/>
+      <point x="1288" y="1639" type="curve" smooth="yes"/>
+      <point x="809" y="1639" type="line"/>
+      <point x="858" y="1918" type="line" smooth="yes"/>
+      <point x="868.194" y="1976.043"/>
+      <point x="893.055" y="2111.9"/>
+      <point x="907" y="2137" type="curve"/>
+      <point x="476" y="1980" type="line"/>
+      <point x="489" y="1908" type="line"/>
+      <point x="534.399" y="1869.77"/>
+      <point x="562.855" y="1968.294"/>
+      <point x="482.704" y="1397.948" type="curve" smooth="yes"/>
+      <point x="413.898" y="908.336"/>
+      <point x="353.774" y="724.745"/>
+      <point x="294" y="391" type="curve" smooth="yes"/>
+      <point x="280.221" y="314.064"/>
+      <point x="246.713" y="167.498"/>
+    </contour>
+    <contour>
+      <point x="770" y="1417" type="line"/>
+      <point x="1187" y="1417" type="line" smooth="yes"/>
+      <point x="1385.904" y="1417"/>
+      <point x="1526" y="1242.771"/>
+      <point x="1526" y="1065" type="curve" smooth="yes"/>
+      <point x="1526" y="880.923"/>
+      <point x="1384.309" y="712"/>
+      <point x="1186" y="712" type="curve" smooth="yes"/>
+      <point x="645" y="712" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

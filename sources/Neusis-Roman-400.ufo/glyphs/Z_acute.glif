@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zacute" format="2">
+  <advance width="2512"/>
+  <unicode hex="0179"/>
+  <outline>
+    <contour>
+      <point x="213" y="2627" type="line"/>
+      <point x="1996" y="2627" type="line"/>
+      <point x="1922.782" y="2500.406"/>
+      <point x="1863.659" y="2422.85"/>
+      <point x="1831" y="2380" type="curve" smooth="yes"/>
+      <point x="1516.273" y="1967.065"/>
+      <point x="1072.352" y="1412.215"/>
+      <point x="486" y="777" type="curve" smooth="yes"/>
+      <point x="446.259" y="733.947"/>
+      <point x="374.236" y="657.908"/>
+      <point x="271" y="572" type="curve"/>
+      <point x="170" y="0" type="line"/>
+      <point x="2374" y="0" type="line"/>
+      <point x="2331" y="240" type="line"/>
+      <point x="506" y="240" type="line"/>
+      <point x="565.304" y="343.041"/>
+      <point x="625.052" y="428.061"/>
+      <point x="670" y="487" type="curve" smooth="yes"/>
+      <point x="990.641" y="907.449"/>
+      <point x="1475.3" y="1504.04"/>
+      <point x="2015" y="2090" type="curve" smooth="yes"/>
+      <point x="2085.305" y="2166.331"/>
+      <point x="2156.168" y="2233.941"/>
+      <point x="2231" y="2296" type="curve"/>
+      <point x="2331" y="2868" type="line"/>
+      <point x="170" y="2868" type="line"/>
+    </contour>
+    <contour>
+      <point x="1110.767" y="3067" type="line"/>
+      <point x="1258.732" y="3219.551"/>
+      <point x="1411.085" y="3361.228"/>
+      <point x="1574" y="3498" type="curve"/>
+      <point x="1372.334" y="3668" type="line"/>
+      <point x="1250.858" y="3457.12"/>
+      <point x="1118.666" y="3259.303"/>
+      <point x="970" y="3067" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1259.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1255.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1251.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1243.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1239.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Zacute</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="v.sups" format="2">
+  <advance width="987"/>
+  <outline>
+    <contour>
+      <point x="68" y="2655" type="line"/>
+      <point x="149.634" y="2512.37"/>
+      <point x="406.732" y="1813.226"/>
+      <point x="438" y="1640" type="curve"/>
+      <point x="538" y="1640" type="line"/>
+      <point x="566.799" y="1804.922"/>
+      <point x="827.943" y="2521.283"/>
+      <point x="912" y="2669" type="curve"/>
+      <point x="814" y="2704" type="line"/>
+      <point x="804.908" y="2651.294"/>
+      <point x="792.332" y="2610.408"/>
+      <point x="783" y="2582" type="curve" smooth="yes"/>
+      <point x="646.758" y="2167.253"/>
+      <point x="559.312" y="1959.607"/>
+      <point x="507" y="1871" type="curve"/>
+      <point x="424.576" y="2015.01"/>
+      <point x="227.43" y="2571.877"/>
+      <point x="204" y="2704" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>461.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>493.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>526.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>574.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>599.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>v.sups</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

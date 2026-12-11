@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="because" format="2">
+  <advance width="1705"/>
+  <unicode hex="2235"/>
+  <outline>
+    <contour>
+      <point x="362" y="936" type="line"/>
+      <point x="438" y="1000" type="line"/>
+      <point x="456" y="1098" type="line"/>
+      <point x="406" y="1185" type="line"/>
+      <point x="312" y="1219" type="line"/>
+      <point x="218" y="1185" type="line"/>
+      <point x="168" y="1098" type="line"/>
+      <point x="186" y="1000" type="line"/>
+      <point x="262" y="936" type="line"/>
+    </contour>
+    <contour>
+      <point x="1443" y="936" type="line"/>
+      <point x="1519" y="1000" type="line"/>
+      <point x="1536" y="1098" type="line"/>
+      <point x="1486" y="1185" type="line"/>
+      <point x="1393" y="1219" type="line"/>
+      <point x="1299" y="1185" type="line"/>
+      <point x="1249" y="1098" type="line"/>
+      <point x="1266" y="1000" type="line"/>
+      <point x="1343" y="936" type="line"/>
+    </contour>
+    <contour>
+      <point x="902" y="0" type="line"/>
+      <point x="979" y="64" type="line"/>
+      <point x="996" y="163" type="line"/>
+      <point x="946" y="249" type="line"/>
+      <point x="852" y="283" type="line"/>
+      <point x="759" y="249" type="line"/>
+      <point x="709" y="163" type="line"/>
+      <point x="726" y="64" type="line"/>
+      <point x="802" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>785.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>852.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>919.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1018.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1070.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.because</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

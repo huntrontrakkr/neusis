@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="H" format="2">
+  <advance width="2661"/>
+  <unicode hex="0048"/>
+  <outline>
+    <contour>
+      <point x="121" y="0" type="curve"/>
+      <point x="686" y="0" type="line"/>
+      <point x="914" y="1298" type="line"/>
+      <point x="2275" y="1298" type="line"/>
+      <point x="2217.457" y="1010.885"/>
+      <point x="2177.553" y="897.749"/>
+      <point x="2125" y="599" type="curve" smooth="yes"/>
+      <point x="2081.344" y="350.829"/>
+      <point x="1996.784" y="154.152"/>
+      <point x="1907" y="0" type="curve"/>
+      <point x="2471" y="0" type="line"/>
+      <point x="2923" y="2558" type="line" smooth="yes"/>
+      <point x="2932.006" y="2608.967"/>
+      <point x="2950.598" y="2660.285"/>
+      <point x="2976" y="2705" type="curve"/>
+      <point x="2500" y="2879" type="line"/>
+      <point x="2519.601" y="2764.112"/>
+      <point x="2515.728" y="2653.805"/>
+      <point x="2500" y="2565" type="curve" smooth="yes"/>
+      <point x="2336" y="1639" type="line"/>
+      <point x="975" y="1639" type="line"/>
+      <point x="1137" y="2562" type="line" smooth="yes"/>
+      <point x="1183.069" y="2824.482"/>
+      <point x="1203.455" y="2862.862"/>
+      <point x="1211" y="2879" type="curve"/>
+      <point x="550" y="2638" type="line"/>
+      <point x="569" y="2529" type="line"/>
+      <point x="663.189" y="2497.155"/>
+      <point x="645.76" y="2447.385"/>
+      <point x="607.333" y="2094" type="curve" smooth="yes"/>
+      <point x="540.16" y="1476.245"/>
+      <point x="450.403" y="1113.016"/>
+      <point x="416.113" y="969.939" type="curve" smooth="yes"/>
+      <point x="314.73" y="546.909"/>
+      <point x="323.539" y="347.096"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1260.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1272.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1284.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1296.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1296.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/cap.H.italic.cursive</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

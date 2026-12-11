@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iogonek" format="2">
+  <advance width="952"/>
+  <unicode hex="012E"/>
+  <outline>
+    <contour>
+      <point x="311" y="0" type="curve"/>
+      <point x="401" y="0" type="line"/>
+      <point x="286" y="-200" type="line" smooth="yes"/>
+      <point x="246.535" y="-268.634"/>
+      <point x="235.872" y="-339.604"/>
+      <point x="235.872" y="-388.513" type="curve" smooth="yes"/>
+      <point x="235.872" y="-589.435"/>
+      <point x="403.017" y="-763"/>
+      <point x="611" y="-763" type="curve" smooth="yes"/>
+      <point x="687.078" y="-763"/>
+      <point x="775.766" y="-739.045"/>
+      <point x="852" y="-675" type="curve"/>
+      <point x="734" y="-632" type="line"/>
+      <point x="643.616" y="-712.347"/>
+      <point x="534.119" y="-690.574"/>
+      <point x="462" y="-603" type="curve" smooth="yes"/>
+      <point x="422.538" y="-555.081"/>
+      <point x="391" y="-477.205"/>
+      <point x="391" y="-387" type="curve" smooth="yes"/>
+      <point x="391" y="-329.99"/>
+      <point x="405.252" y="-264.295"/>
+      <point x="437" y="-209" type="curve" smooth="yes"/>
+      <point x="557" y="0" type="line"/>
+      <point x="648" y="0" type="line"/>
+      <point x="630.729" y="93.186"/>
+      <point x="624.353" y="181.471"/>
+      <point x="622" y="246" type="curve" smooth="yes"/>
+      <point x="607.919" y="632.112"/>
+      <point x="589.238" y="1417.113"/>
+      <point x="589.238" y="1876.905" type="curve" smooth="yes"/>
+      <point x="589.238" y="2606.393"/>
+      <point x="612.432" y="2784.099"/>
+      <point x="629" y="2879" type="curve"/>
+      <point x="301" y="2759" type="line"/>
+      <point x="307.395" y="2723.536"/>
+      <point x="322.735" y="2632.249"/>
+      <point x="327" y="2513" type="curve" smooth="yes"/>
+      <point x="330.588" y="2412.667"/>
+      <point x="353.2" y="1722.987"/>
+      <point x="353.2" y="1149.6" type="curve" smooth="yes"/>
+      <point x="353.2" y="292.789"/>
+      <point x="327.847" y="98.143"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>452.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>479.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>507.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>552.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>573.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Iogonek</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

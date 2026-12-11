@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ninesuperior" format="2">
+  <advance width="1509"/>
+  <unicode hex="2079"/>
+  <outline>
+    <contour>
+      <point x="1316.001" y="2831.756" type="curve" smooth="yes"/>
+      <point x="1316.001" y="3110.31"/>
+      <point x="1114.44" y="3286"/>
+      <point x="875.782" y="3286" type="curve" smooth="yes"/>
+      <point x="558.629" y="3286"/>
+      <point x="240.6" y="2984.738"/>
+      <point x="240.6" y="2630.624" type="curve" smooth="yes"/>
+      <point x="240.6" y="2365.935"/>
+      <point x="427.585" y="2177.51"/>
+      <point x="680.819" y="2177.51" type="curve" smooth="yes"/>
+      <point x="782.559" y="2177.51"/>
+      <point x="860.796" y="2207.839"/>
+      <point x="871.261" y="2211.974" type="curve"/>
+      <point x="709.914" y="1990.89"/>
+      <point x="467.15" y="1829.19"/>
+      <point x="192.001" y="1783.72" type="curve"/>
+      <point x="192.001" y="1634" type="line"/>
+      <point x="735.444" y="1724.553"/>
+      <point x="1211.39" y="2187.882"/>
+      <point x="1306.959" y="2731.755" type="curve" smooth="yes"/>
+      <point x="1315.43" y="2779.963"/>
+      <point x="1316.001" y="2817.218"/>
+    </contour>
+    <contour>
+      <point x="782.803" y="2329" type="curve" smooth="yes"/>
+      <point x="611.562" y="2329"/>
+      <point x="489.001" y="2529.005"/>
+      <point x="489.001" y="2738.284" type="curve" smooth="yes"/>
+      <point x="489.001" y="2937.369"/>
+      <point x="602.47" y="3134"/>
+      <point x="773.198" y="3134" type="curve" smooth="yes"/>
+      <point x="934.354" y="3134"/>
+      <point x="1067.001" y="2947.369"/>
+      <point x="1067.001" y="2724.716" type="curve" smooth="yes"/>
+      <point x="1067.001" y="2520.839"/>
+      <point x="950.422" y="2329"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

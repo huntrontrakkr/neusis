@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Umacron.sc" format="2">
+  <advance width="2098"/>
+  <outline>
+    <contour>
+      <point x="1895" y="2004" type="curve"/>
+      <point x="1531" y="2137" type="line"/>
+      <point x="1539.577" y="2083.821"/>
+      <point x="1543.624" y="2060.851"/>
+      <point x="1544" y="2032" type="curve" smooth="yes"/>
+      <point x="1551.399" y="1463.819"/>
+      <point x="1553" y="987.933"/>
+      <point x="1553" y="695" type="curve" smooth="yes"/>
+      <point x="1553" y="365.478"/>
+      <point x="1285.08" y="166"/>
+      <point x="1033" y="166" type="curve" smooth="yes"/>
+      <point x="765.19" y="166"/>
+      <point x="513" y="382.275"/>
+      <point x="513" y="695" type="curve" smooth="yes"/>
+      <point x="513" y="1057.315"/>
+      <point x="515.565" y="1537.838"/>
+      <point x="522" y="2032" type="curve" smooth="yes"/>
+      <point x="522.461" y="2067.387"/>
+      <point x="525.753" y="2086.596"/>
+      <point x="536" y="2137" type="curve"/>
+      <point x="171" y="2004" type="line"/>
+      <point x="181.086" y="1958.184"/>
+      <point x="190.81" y="1894.347"/>
+      <point x="197" y="1784" type="curve" smooth="yes"/>
+      <point x="210.407" y="1544.99"/>
+      <point x="228" y="1118.969"/>
+      <point x="228" y="695" type="curve" smooth="yes"/>
+      <point x="228" y="283.123"/>
+      <point x="597.256" y="-33"/>
+      <point x="1033" y="-33" type="curve" smooth="yes"/>
+      <point x="1459.209" y="-33"/>
+      <point x="1838" y="266.87"/>
+      <point x="1838" y="695" type="curve" smooth="yes"/>
+      <point x="1838" y="1009.23"/>
+      <point x="1847.791" y="1405.885"/>
+      <point x="1869" y="1784" type="curve" smooth="yes"/>
+      <point x="1871.98" y="1837.13"/>
+      <point x="1879.627" y="1927.135"/>
+    </contour>
+    <contour>
+      <point x="697" y="2276" type="line"/>
+      <point x="1369" y="2276" type="line"/>
+      <point x="1409" y="2499" type="line"/>
+      <point x="658" y="2499" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

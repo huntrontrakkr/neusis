@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="F.cv04" format="2">
+  <advance width="1924"/>
+  <outline>
+    <contour>
+      <point x="279" y="0" type="curve"/>
+      <point x="488" y="0" type="line"/>
+      <point x="488.667" y="86.264"/>
+      <point x="496.642" y="144.287"/>
+      <point x="501" y="173" type="curve" smooth="yes"/>
+      <point x="588.723" y="750.986"/>
+      <point x="662.929" y="1197.326"/>
+      <point x="699" y="1409" type="curve"/>
+      <point x="1847" y="1409" type="line"/>
+      <point x="1868" y="1528" type="line"/>
+      <point x="719" y="1528" type="line"/>
+      <point x="747" y="1696" type="line" smooth="yes"/>
+      <point x="838.422" y="2244.533"/>
+      <point x="904.927" y="2572.718"/>
+      <point x="944" y="2749" type="curve"/>
+      <point x="2336" y="2749" type="line"/>
+      <point x="2357" y="2868" type="line"/>
+      <point x="952" y="2868" type="line"/>
+      <point x="767" y="2800" type="line"/>
+      <point x="764.487" y="2690.827"/>
+      <point x="739.72" y="2498.218"/>
+      <point x="597.758" y="1653.452" type="curve" smooth="yes"/>
+      <point x="387.062" y="399.675"/>
+      <point x="311.162" y="86.275"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>771.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>783.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>791.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>819.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>835.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/cap.F.italic</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

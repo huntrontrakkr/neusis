@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteleft" format="2">
+  <advance width="751"/>
+  <unicode hex="2018"/>
+  <outline>
+    <contour>
+      <point x="228.06" y="2393" type="curve" smooth="yes"/>
+      <point x="208" y="2280" type="line"/>
+      <point x="266.175" y="2180" type="line"/>
+      <point x="374.502" y="2141" type="line"/>
+      <point x="482.828" y="2180" type="line"/>
+      <point x="540" y="2280" type="line"/>
+      <point x="519.94" y="2393" type="line"/>
+      <point x="432.677" y="2467" type="line"/>
+      <point x="428.626" y="2489.303"/>
+      <point x="422.891" y="2527.166"/>
+      <point x="422.891" y="2573.547" type="curve" smooth="yes"/>
+      <point x="422.891" y="2648.143"/>
+      <point x="437.837" y="2756.308"/>
+      <point x="502.888" y="2868" type="curve"/>
+      <point x="328.349" y="2721.294"/>
+      <point x="253.481" y="2536.196"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>319.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>356.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>392.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>444.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>472.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.quoteleft</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

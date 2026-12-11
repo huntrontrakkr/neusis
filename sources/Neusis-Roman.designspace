@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="200" maximum="640" default="400">
+      <labelname xml:lang="en">Weight</labelname>
+      <labels>
+        <label uservalue="200" name="ExtraLight"/>
+        <label uservalue="300" name="Light"/>
+        <label uservalue="400" name="Regular" elidable="true" linkeduservalue="560"/>
+        <label uservalue="500" name="Medium"/>
+        <label uservalue="560" name="Bold"/>
+        <label uservalue="640" name="Black"/>
+      </labels>
+    </axis>
+    <axis tag="opsz" name="Optical Size" minimum="9" maximum="12" default="12">
+      <labelname xml:lang="en">Optical Size</labelname>
+      <labels>
+        <label uservalue="9" userminimum="9" usermaximum="10.5" name="9 point"/>
+        <label uservalue="12" userminimum="10.5" usermaximum="12" name="Text" elidable="true"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="Neusis-Roman-200.ufo" name="Neusis-Roman-200" familyname="Neusis" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-200-9pt.ufo" name="Neusis-Roman-200-9pt" familyname="Neusis" stylename="ExtraLight 9pt">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical Size" xvalue="9"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-300.ufo" name="Neusis-Roman-300" familyname="Neusis" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-300-9pt.ufo" name="Neusis-Roman-300-9pt" familyname="Neusis" stylename="Light 9pt">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical Size" xvalue="9"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-400.ufo" name="Neusis-Roman-400" familyname="Neusis" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-400-9pt.ufo" name="Neusis-Roman-400-9pt" familyname="Neusis" stylename="Regular 9pt">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="9"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-560.ufo" name="Neusis-Roman-560" familyname="Neusis" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="560"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-560-9pt.ufo" name="Neusis-Roman-560-9pt" familyname="Neusis" stylename="Bold 9pt">
+      <location>
+        <dimension name="Weight" xvalue="560"/>
+        <dimension name="Optical Size" xvalue="9"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-640.ufo" name="Neusis-Roman-640" familyname="Neusis" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="640"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </source>
+    <source filename="Neusis-Roman-640-9pt.ufo" name="Neusis-Roman-640-9pt" familyname="Neusis" stylename="Black 9pt">
+      <location>
+        <dimension name="Weight" xvalue="640"/>
+        <dimension name="Optical Size" xvalue="9"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Neusis" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </instance>
+    <instance familyname="Neusis" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </instance>
+    <instance familyname="Neusis" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </instance>
+    <instance familyname="Neusis" stylename="Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </instance>
+    <instance familyname="Neusis" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="560"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </instance>
+    <instance familyname="Neusis" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="640"/>
+        <dimension name="Optical Size" xvalue="12"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

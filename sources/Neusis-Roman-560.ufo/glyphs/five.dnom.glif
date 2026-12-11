@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five.dnom" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="481.715" y="1621" type="line"/>
+      <point x="343.862" y="1571" type="line"/>
+      <point x="214.999" y="841" type="line"/>
+      <point x="341.864" y="735" type="line"/>
+      <point x="391.242" y="820.453"/>
+      <point x="471.555" y="858"/>
+      <point x="545.647" y="858" type="curve" smooth="yes"/>
+      <point x="741.968" y="858"/>
+      <point x="898.805" y="631.899"/>
+      <point x="898.805" y="422.369" type="curve" smooth="yes"/>
+      <point x="898.805" y="263.165"/>
+      <point x="803.084" y="118"/>
+      <point x="649.537" y="118" type="curve" smooth="yes"/>
+      <point x="540.59" y="118"/>
+      <point x="388.625" y="205.9"/>
+      <point x="285.924" y="292" type="curve"/>
+      <point x="251.96" y="99" type="line"/>
+      <point x="378.552" y="-7.504"/>
+      <point x="520.474" y="-26"/>
+      <point x="597.093" y="-26" type="curve" smooth="yes"/>
+      <point x="880.337" y="-26"/>
+      <point x="1126.029" y="198.696"/>
+      <point x="1126.029" y="487.75" type="curve" smooth="yes"/>
+      <point x="1126.029" y="767.244"/>
+      <point x="889.783" y="1001"/>
+      <point x="597.093" y="1001" type="curve" smooth="yes"/>
+      <point x="472.246" y="1001"/>
+      <point x="394.497" y="960.646"/>
+      <point x="380.823" y="956" type="curve"/>
+      <point x="469.728" y="1461" type="line"/>
+      <point x="1126.029" y="1461" type="line"/>
+      <point x="1153.999" y="1621" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>685.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>five.dnom</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

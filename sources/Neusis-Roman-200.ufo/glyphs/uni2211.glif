@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2211" format="2">
+  <advance width="2591"/>
+  <unicode hex="2211"/>
+  <outline>
+    <contour>
+      <point x="294" y="3261" type="line"/>
+      <point x="1449" y="1261" type="line"/>
+      <point x="294" y="-739" type="line"/>
+      <point x="2297" y="-739" type="line"/>
+      <point x="2318" y="-621" type="line"/>
+      <point x="499" y="-621" type="line"/>
+      <point x="1642" y="1360" type="line"/>
+      <point x="613" y="3143" type="line"/>
+      <point x="2318" y="3143" type="line"/>
+      <point x="2297" y="3261" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1296.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1318.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1341.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1375.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1392.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>uni2211</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

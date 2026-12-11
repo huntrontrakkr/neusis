@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02BB" format="2">
+  <advance width="691"/>
+  <unicode hex="02BB"/>
+  <outline>
+    <contour>
+      <point x="200.06" y="2393" type="curve" smooth="yes"/>
+      <point x="180" y="2280" type="line"/>
+      <point x="238.175" y="2180" type="line"/>
+      <point x="346.502" y="2141" type="line"/>
+      <point x="454.828" y="2180" type="line"/>
+      <point x="512" y="2280" type="line"/>
+      <point x="491.94" y="2393" type="line"/>
+      <point x="404.677" y="2467" type="line"/>
+      <point x="400.626" y="2489.303"/>
+      <point x="394.891" y="2527.166"/>
+      <point x="394.891" y="2573.547" type="curve" smooth="yes"/>
+      <point x="394.891" y="2648.143"/>
+      <point x="409.837" y="2756.308"/>
+      <point x="474.888" y="2868" type="curve"/>
+      <point x="300.349" y="2721.294"/>
+      <point x="225.481" y="2536.196"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>245.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>312.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>379.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>478.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>530.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>uni02BB</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

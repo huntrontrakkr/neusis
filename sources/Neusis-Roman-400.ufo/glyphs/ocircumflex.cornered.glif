@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflex.cornered" format="2">
+  <advance width="2226"/>
+  <outline>
+    <contour>
+      <point x="1113" y="-45" type="curve" smooth="yes"/>
+      <point x="1641.466" y="-45"/>
+      <point x="2049" y="409.657"/>
+      <point x="2049" y="935.75" type="curve" smooth="yes"/>
+      <point x="2049" y="1472.728"/>
+      <point x="1629.573" y="1917"/>
+      <point x="1113.5" y="1917" type="curve" smooth="yes"/>
+      <point x="616.738" y="1917"/>
+      <point x="177" y="1499.108"/>
+      <point x="177" y="936" type="curve" smooth="yes"/>
+      <point x="177" y="393.954"/>
+      <point x="597.633" y="-45"/>
+    </contour>
+    <contour>
+      <point x="1387" y="184" type="curve"/>
+      <point x="851.306" y="182.222"/>
+      <point x="485.48" y="560.631"/>
+      <point x="485.48" y="979.56" type="curve" smooth="yes"/>
+      <point x="485.48" y="1160.616"/>
+      <point x="554.563" y="1449.919"/>
+      <point x="839" y="1688" type="curve"/>
+      <point x="1371.479" y="1688.129"/>
+      <point x="1741" y="1318.223"/>
+      <point x="1741" y="886.5" type="curve" smooth="yes"/>
+      <point x="1741" y="679.553"/>
+      <point x="1650.228" y="404.08"/>
+    </contour>
+    <contour>
+      <point x="542" y="2360" type="curve"/>
+      <point x="607.942" y="2247" type="line"/>
+      <point x="765.159" y="2343.952"/>
+      <point x="931.019" y="2425.463"/>
+      <point x="1113.5" y="2492" type="curve"/>
+      <point x="1287.647" y="2428.207"/>
+      <point x="1454.343" y="2348.458"/>
+      <point x="1619.057" y="2247" type="curve"/>
+      <point x="1684" y="2360" type="line"/>
+      <point x="1472.23" y="2466.75"/>
+      <point x="1285.307" y="2592.164"/>
+      <point x="1113.5" y="2737" type="curve"/>
+      <point x="931.614" y="2584.073"/>
+      <point x="742.681" y="2461.306"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1130.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1122.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1113.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1101.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1094.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>ocircumflex.cornered</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

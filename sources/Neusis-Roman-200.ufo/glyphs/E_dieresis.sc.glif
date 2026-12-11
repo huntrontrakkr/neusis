@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edieresis.sc" format="2">
+  <advance width="1683"/>
+  <outline>
+    <contour>
+      <point x="282" y="0" type="curve"/>
+      <point x="1500" y="0" type="line"/>
+      <point x="1480" y="118" type="line"/>
+      <point x="484" y="118" type="line"/>
+      <point x="474.462" y="418.036"/>
+      <point x="466.709" y="667.358"/>
+      <point x="464" y="1031" type="curve"/>
+      <point x="1271" y="1031" type="line"/>
+      <point x="1292" y="1149" type="line"/>
+      <point x="462" y="1149" type="line"/>
+      <point x="453.663" y="1502.559"/>
+      <point x="462.46" y="1847.6"/>
+      <point x="472" y="2010" type="curve"/>
+      <point x="1459" y="2010" type="line"/>
+      <point x="1480" y="2129" type="line"/>
+      <point x="464" y="2129" type="line"/>
+      <point x="276" y="2060" type="line"/>
+      <point x="304.555" y="1894.763"/>
+      <point x="309.286" y="1365.655"/>
+      <point x="309.286" y="824" type="curve" smooth="yes"/>
+      <point x="309.286" y="335.506"/>
+      <point x="298.922" y="115.029"/>
+    </contour>
+    <contour>
+      <point x="622" y="2276" type="line"/>
+      <point x="674" y="2321" type="line"/>
+      <point x="687" y="2389" type="line"/>
+      <point x="652" y="2449" type="line"/>
+      <point x="587" y="2473" type="line"/>
+      <point x="521" y="2449" type="line"/>
+      <point x="487" y="2389" type="line"/>
+      <point x="499" y="2321" type="line"/>
+      <point x="552" y="2276" type="line"/>
+    </contour>
+    <contour>
+      <point x="1100" y="2276" type="line"/>
+      <point x="1153" y="2321" type="line"/>
+      <point x="1165" y="2389" type="line"/>
+      <point x="1130" y="2449" type="line"/>
+      <point x="1065" y="2473" type="line"/>
+      <point x="1000" y="2449" type="line"/>
+      <point x="965" y="2389" type="line"/>
+      <point x="977" y="2321" type="line"/>
+      <point x="1031" y="2276" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

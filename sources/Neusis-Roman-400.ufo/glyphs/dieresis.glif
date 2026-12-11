@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance width="1509"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="444" y="2247" type="line"/>
+      <point x="544" y="2331" type="line"/>
+      <point x="567" y="2459" type="line"/>
+      <point x="501" y="2572" type="line"/>
+      <point x="379" y="2617" type="line"/>
+      <point x="257" y="2572" type="line"/>
+      <point x="191" y="2459" type="line"/>
+      <point x="214" y="2331" type="line"/>
+      <point x="314" y="2247" type="line"/>
+    </contour>
+    <contour>
+      <point x="1195" y="2247" type="line"/>
+      <point x="1295" y="2331" type="line"/>
+      <point x="1317" y="2459" type="line"/>
+      <point x="1252" y="2572" type="line"/>
+      <point x="1130" y="2617" type="line"/>
+      <point x="1007" y="2572" type="line"/>
+      <point x="942" y="2459" type="line"/>
+      <point x="965" y="2331" type="line"/>
+      <point x="1064" y="2247" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>533.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>643.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>754.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>919.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1005.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.dieresis</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

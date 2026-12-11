@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ibreve" format="2">
+  <advance width="873"/>
+  <unicode hex="012D"/>
+  <outline>
+    <contour>
+      <point x="303" y="0" type="curve"/>
+      <point x="590" y="0" type="line"/>
+      <point x="577.528" y="69.401"/>
+      <point x="568.86" y="146.068"/>
+      <point x="566" y="232" type="curve" smooth="yes"/>
+      <point x="557.028" y="501.611"/>
+      <point x="543.182" y="1057.761"/>
+      <point x="543.182" y="1323.727" type="curve" smooth="yes"/>
+      <point x="543.182" y="1642.07"/>
+      <point x="559.167" y="1797.368"/>
+      <point x="573" y="1883" type="curve"/>
+      <point x="294" y="1781" type="line"/>
+      <point x="312.562" y="1673.893"/>
+      <point x="334.364" y="1462.532"/>
+      <point x="334.364" y="664.967" type="curve" smooth="yes"/>
+      <point x="334.364" y="227.388"/>
+      <point x="318.505" y="88.672"/>
+    </contour>
+    <contour>
+      <point x="-52" y="2577" type="line"/>
+      <point x="-8.738" y="2323.418"/>
+      <point x="211.452" y="2159"/>
+      <point x="445.5" y="2159" type="curve" smooth="yes"/>
+      <point x="678.26" y="2159"/>
+      <point x="897.476" y="2321.363"/>
+      <point x="944" y="2577" type="curve"/>
+      <point x="844" y="2577" type="line"/>
+      <point x="767.688" y="2405.143"/>
+      <point x="603.952" y="2312"/>
+      <point x="445.5" y="2312" type="curve" smooth="yes"/>
+      <point x="287.173" y="2312"/>
+      <point x="123.294" y="2405.104"/>
+      <point x="47" y="2577" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-844.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-822.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-799.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-764.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-743.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>ibreve</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

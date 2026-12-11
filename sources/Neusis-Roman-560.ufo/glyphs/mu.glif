@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mu" format="2">
+  <advance width="2229"/>
+  <unicode hex="00B5"/>
+  <unicode hex="03BC"/>
+  <outline>
+    <contour>
+      <point x="1985" y="1704" type="curve"/>
+      <point x="1495" y="1883" type="line"/>
+      <point x="1518.074" y="1768.963"/>
+      <point x="1539.875" y="1634.851"/>
+      <point x="1573" y="731" type="curve" smooth="yes"/>
+      <point x="1577.687" y="603.125"/>
+      <point x="1566.286" y="491.564"/>
+      <point x="1550" y="405" type="curve"/>
+      <point x="1486.021" y="294.647"/>
+      <point x="1370.226" y="224"/>
+      <point x="1236" y="224" type="curve" smooth="yes"/>
+      <point x="1019.032" y="224"/>
+      <point x="769.873" y="372.165"/>
+      <point x="720" y="657" type="curve" smooth="yes"/>
+      <point x="693.096" y="810.654"/>
+      <point x="684.825" y="927.315"/>
+      <point x="681" y="992" type="curve" smooth="yes"/>
+      <point x="674.494" y="1102.017"/>
+      <point x="662.333" y="1325.656"/>
+      <point x="662.333" y="1449.333" type="curve" smooth="yes"/>
+      <point x="662.333" y="1619.426"/>
+      <point x="686.166" y="1777.134"/>
+      <point x="705" y="1883" type="curve"/>
+      <point x="214" y="1704" type="line"/>
+      <point x="233.404" y="1607.599"/>
+      <point x="245.658" y="1497.259"/>
+      <point x="253" y="1370" type="curve" smooth="yes"/>
+      <point x="267.361" y="1121.076"/>
+      <point x="288.36" y="672.069"/>
+      <point x="288.36" y="262.04" type="curve" smooth="yes"/>
+      <point x="288.36" y="-369.965"/>
+      <point x="250.709" y="-620.9"/>
+      <point x="230" y="-739" type="curve"/>
+      <point x="735" y="-739" type="line"/>
+      <point x="712.079" y="-609.369"/>
+      <point x="695.7" y="-462.63"/>
+      <point x="674" y="33" type="curve"/>
+      <point x="701.067" y="17.994"/>
+      <point x="830.551" y="-45"/>
+      <point x="1010" y="-45" type="curve" smooth="yes"/>
+      <point x="1136.679" y="-45"/>
+      <point x="1337.587" y="-11.48"/>
+      <point x="1517" y="139" type="curve"/>
+      <point x="1522.508" y="111.189"/>
+      <point x="1521.862" y="74.622"/>
+      <point x="1510" y="0" type="curve"/>
+      <point x="2015" y="0" type="line"/>
+      <point x="1953.934" y="355.588"/>
+      <point x="1940.667" y="1092.394"/>
+      <point x="1940.667" y="1197.556" type="curve" smooth="yes"/>
+      <point x="1940.667" y="1272.072"/>
+      <point x="1943.995" y="1336.925"/>
+      <point x="1946" y="1370" type="curve" smooth="yes"/>
+      <point x="1949.209" y="1422.945"/>
+      <point x="1958.219" y="1552.545"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>794.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>815.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>835.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>870.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>886.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.mu</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesinglbase" format="2">
+  <advance width="802"/>
+  <unicode hex="201A"/>
+  <outline>
+    <contour>
+      <point x="544.06" y="74" type="curve" smooth="yes"/>
+      <point x="564" y="187" type="line"/>
+      <point x="506.175" y="287" type="line"/>
+      <point x="398.5" y="327" type="line"/>
+      <point x="290.825" y="287" type="line"/>
+      <point x="233" y="187" type="line"/>
+      <point x="252.94" y="74" type="line"/>
+      <point x="340.675" y="0" type="line"/>
+      <point x="344.215" y="-19.659"/>
+      <point x="350.146" y="-57.051"/>
+      <point x="350.146" y="-103" type="curve" smooth="yes"/>
+      <point x="350.146" y="-185.383"/>
+      <point x="331.137" y="-294.624"/>
+      <point x="270.886" y="-400" type="curve"/>
+      <point x="437.319" y="-260.362"/>
+      <point x="516.088" y="-84.52"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>345.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>379.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>418.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>465.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>491.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.quotesinglbase</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

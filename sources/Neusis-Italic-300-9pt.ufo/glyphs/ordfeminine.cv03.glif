@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordfeminine.cv03" format="2">
+  <advance width="1134"/>
+  <outline>
+    <contour>
+      <point x="452" y="1614" type="curve" smooth="yes"/>
+      <point x="554.704" y="1614"/>
+      <point x="613.127" y="1652.909"/>
+      <point x="777" y="1791" type="curve"/>
+      <point x="781.173" y="1771.993"/>
+      <point x="755.349" y="1632.373"/>
+      <point x="746" y="1614" type="curve"/>
+      <point x="940" y="1685" type="line"/>
+      <point x="926.397" y="1760.942"/>
+      <point x="924.5" y="1810.691"/>
+      <point x="924.5" y="1831.25" type="curve" smooth="yes"/>
+      <point x="924.5" y="1982.093"/>
+      <point x="1031.333" y="2398.621"/>
+      <point x="1031.333" y="2459.667" type="curve" smooth="yes"/>
+      <point x="1031.333" y="2482.404"/>
+      <point x="1016.226" y="2535.501"/>
+      <point x="901" y="2633" type="curve" smooth="yes"/>
+      <point x="872.798" y="2656.863"/>
+      <point x="791.657" y="2723"/>
+      <point x="648" y="2723" type="curve" smooth="yes"/>
+      <point x="332.913" y="2723"/>
+      <point x="47.474" y="2400.846"/>
+      <point x="47.474" y="2061.08" type="curve" smooth="yes"/>
+      <point x="47.474" y="1790.476"/>
+      <point x="231.865" y="1614"/>
+    </contour>
+    <contour>
+      <point x="791.39" y="1874.486" type="line"/>
+      <point x="740.26" y="1786.276"/>
+      <point x="618.947" y="1723"/>
+      <point x="510.472" y="1723" type="curve" smooth="yes"/>
+      <point x="452.607" y="1723"/>
+      <point x="376.402" y="1736.888"/>
+      <point x="314.661" y="1791.672" type="curve" smooth="yes"/>
+      <point x="229.252" y="1867.458"/>
+      <point x="175" y="1992.595"/>
+      <point x="175" y="2129.227" type="curve" smooth="yes"/>
+      <point x="175" y="2385.228"/>
+      <point x="356.501" y="2624"/>
+      <point x="582.821" y="2624" type="curve" smooth="yes"/>
+      <point x="674.711" y="2624"/>
+      <point x="812.804" y="2582.302"/>
+      <point x="892" y="2445.383" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

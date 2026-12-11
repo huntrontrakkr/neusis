@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde" format="2">
+  <advance width="1638"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="225.001" y="2377" type="curve"/>
+      <point x="401.001" y="2377" type="line"/>
+      <point x="461.315" y="2482.332"/>
+      <point x="567.101" y="2507.903"/>
+      <point x="644.253" y="2507.903" type="curve" smooth="yes"/>
+      <point x="745.642" y="2507.903"/>
+      <point x="790.189" y="2464.857"/>
+      <point x="888.532" y="2464.857" type="curve" smooth="yes"/>
+      <point x="988.35" y="2464.857"/>
+      <point x="1069.641" y="2501.216"/>
+      <point x="1136.001" y="2562" type="curve" smooth="yes"/>
+      <point x="1217.883" y="2637.001"/>
+      <point x="1321.426" y="2749.245"/>
+      <point x="1412.001" y="2907" type="curve"/>
+      <point x="1236.001" y="2907" type="line"/>
+      <point x="1179.149" y="2802.685"/>
+      <point x="1072.773" y="2776.097"/>
+      <point x="993.371" y="2776.097" type="curve" smooth="yes"/>
+      <point x="891.067" y="2776.097"/>
+      <point x="846.47" y="2819.143"/>
+      <point x="748.725" y="2819.143" type="curve" smooth="yes"/>
+      <point x="672.833" y="2819.143"/>
+      <point x="580.815" y="2795.107"/>
+      <point x="501.001" y="2722" type="curve" smooth="yes"/>
+      <point x="410.146" y="2638.78"/>
+      <point x="311.104" y="2526.636"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>686.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>724.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>762.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>819.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>848.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.tilde</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

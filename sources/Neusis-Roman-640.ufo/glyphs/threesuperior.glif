@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threesuperior" format="2">
+  <advance width="1461"/>
+  <unicode hex="00B3"/>
+  <outline>
+    <contour>
+      <point x="242" y="3044" type="curve"/>
+      <point x="399" y="2773" type="line"/>
+      <point x="420.641" y="2891.735"/>
+      <point x="483.591" y="3124"/>
+      <point x="651" y="3124" type="curve" smooth="yes"/>
+      <point x="797.937" y="3124"/>
+      <point x="922.545" y="2959.189"/>
+      <point x="922.545" y="2792.727" type="curve" smooth="yes"/>
+      <point x="922.545" y="2701.086"/>
+      <point x="881.524" y="2601.077"/>
+      <point x="788.5" y="2569" type="curve" smooth="yes"/>
+      <point x="754.949" y="2557.431"/>
+      <point x="718.473" y="2561.164"/>
+      <point x="622" y="2558" type="curve"/>
+      <point x="651" y="2396" type="line"/>
+      <point x="829.099" y="2386.816"/>
+      <point x="949" y="2216.26"/>
+      <point x="949" y="2043.5" type="curve" smooth="yes"/>
+      <point x="949" y="1906.809"/>
+      <point x="863.627" y="1777"/>
+      <point x="728" y="1777" type="curve" smooth="yes"/>
+      <point x="626.248" y="1777"/>
+      <point x="471.244" y="1864.762"/>
+      <point x="365" y="1955" type="curve"/>
+      <point x="327" y="1743" type="line"/>
+      <point x="457.488" y="1630.715"/>
+      <point x="610.414" y="1614"/>
+      <point x="689.5" y="1614" type="curve" smooth="yes"/>
+      <point x="975.046" y="1614"/>
+      <point x="1218" y="1824.995"/>
+      <point x="1218" y="2086" type="curve" smooth="yes"/>
+      <point x="1218" y="2316.503"/>
+      <point x="1051.339" y="2436.394"/>
+      <point x="983" y="2479" type="curve"/>
+      <point x="1048.543" y="2519.355"/>
+      <point x="1192" y="2627.676"/>
+      <point x="1192" y="2841" type="curve" smooth="yes"/>
+      <point x="1192" y="3080.943"/>
+      <point x="971.122" y="3286"/>
+      <point x="689.5" y="3286" type="curve" smooth="yes"/>
+      <point x="522.596" y="3286"/>
+      <point x="339.418" y="3211.529"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>610.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>639.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>667.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>709.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>730.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.threesuperior</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

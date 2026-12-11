@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron" format="2">
+  <advance width="1695"/>
+  <unicode hex="02C7"/>
+  <outline>
+    <contour>
+      <point x="313.002" y="2952" type="curve"/>
+      <point x="225.002" y="2800" type="line"/>
+      <point x="453.134" y="2677.034"/>
+      <point x="657.543" y="2537.113"/>
+      <point x="848.002" y="2377" type="curve"/>
+      <point x="1036.534" y="2535.96"/>
+      <point x="1240.34" y="2676.324"/>
+      <point x="1470.002" y="2800" type="curve"/>
+      <point x="1382.002" y="2952" type="line"/>
+      <point x="1208.395" y="2854.092"/>
+      <point x="1032.747" y="2773.841"/>
+      <point x="848.002" y="2707" type="curve"/>
+      <point x="659.815" y="2774.763"/>
+      <point x="484.08" y="2855.598"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>648.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>705.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>763.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>848.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>892.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.caron</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcommaaccent" format="2">
+  <advance width="2286"/>
+  <unicode hex="021A"/>
+  <outline>
+    <contour>
+      <point x="805" y="0" type="curve"/>
+      <point x="1480" y="0" type="line"/>
+      <point x="1449.086" y="161.59"/>
+      <point x="1441.955" y="266.08"/>
+      <point x="1435" y="363" type="curve" smooth="yes"/>
+      <point x="1410.159" y="709.138"/>
+      <point x="1373.714" y="1429.028"/>
+      <point x="1373.714" y="1854.143" type="curve" smooth="yes"/>
+      <point x="1373.714" y="2142.878"/>
+      <point x="1387.016" y="2315.355"/>
+      <point x="1397" y="2500" type="curve"/>
+      <point x="2158" y="2500" type="line"/>
+      <point x="2223" y="2868" type="line"/>
+      <point x="62" y="2868" type="line"/>
+      <point x="127" y="2500" type="line"/>
+      <point x="808" y="2500" type="line"/>
+      <point x="821.399" y="2405.242"/>
+      <point x="828.618" y="2324.136"/>
+      <point x="832" y="2277" type="curve" smooth="yes"/>
+      <point x="854.62" y="1961.762"/>
+      <point x="876.471" y="1430.824"/>
+      <point x="876.471" y="1092.602" type="curve" smooth="yes"/>
+      <point x="876.471" y="436.119"/>
+      <point x="827.395" y="125.976"/>
+    </contour>
+    <contour>
+      <point x="1345" y="-300" type="curve"/>
+      <point x="1275" y="-178" type="line"/>
+      <point x="1143" y="-130" type="line"/>
+      <point x="1010" y="-178" type="line"/>
+      <point x="940" y="-300" type="line"/>
+      <point x="965" y="-439" type="line"/>
+      <point x="1072" y="-529" type="line"/>
+      <point x="1102.682" y="-702.021"/>
+      <point x="1067.55" y="-877.416"/>
+      <point x="986" y="-1019" type="curve"/>
+      <point x="1283.864" y="-768.524"/>
+      <point x="1314.5" y="-476.647"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1143.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Tcommaaccent</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

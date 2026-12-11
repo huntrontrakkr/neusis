@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.dnom" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="574" y="0" type="curve"/>
+      <point x="782.421" y="0" type="line"/>
+      <point x="1043.935" y="1484.023" type="line" smooth="yes"/>
+      <point x="1057.729" y="1562.303"/>
+      <point x="1068.277" y="1615.11"/>
+      <point x="1075" y="1627" type="curve"/>
+      <point x="725.373" y="1499.281" type="line"/>
+      <point x="778.593" y="1480.668"/>
+      <point x="861.308" y="1431.492"/>
+      <point x="850.764" y="1350.088" type="curve" smooth="yes"/>
+      <point x="791.046" y="889.025"/>
+      <point x="725.197" y="583.602"/>
+      <point x="700.009" y="461.611" type="curve" smooth="yes"/>
+      <point x="648.757" y="213.388"/>
+      <point x="649.359" y="131.828"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="icircumflex" format="2">
+  <advance width="1050"/>
+  <unicode hex="00EE"/>
+  <outline>
+    <contour>
+      <point x="264.999" y="0" type="curve"/>
+      <point x="769.999" y="0" type="line"/>
+      <point x="750.68" y="100.114"/>
+      <point x="738.433" y="210.895"/>
+      <point x="730.999" y="335" type="curve" smooth="yes"/>
+      <point x="716.485" y="577.311"/>
+      <point x="693.333" y="1077.558"/>
+      <point x="693.333" y="1316.889" type="curve" smooth="yes"/>
+      <point x="693.333" y="1639.758"/>
+      <point x="723.458" y="1796.593"/>
+      <point x="739.999" y="1883" type="curve"/>
+      <point x="248.999" y="1704" type="line"/>
+      <point x="300.663" y="1411.301"/>
+      <point x="312.642" y="923.068"/>
+      <point x="312.642" y="639.52" type="curve" smooth="yes"/>
+      <point x="312.642" y="292.209"/>
+      <point x="280.335" y="86.831"/>
+    </contour>
+    <contour>
+      <point x="-105" y="2529" type="curve"/>
+      <point x="-17" y="2377" type="line"/>
+      <point x="153.446" y="2472.808"/>
+      <point x="329.096" y="2553.73"/>
+      <point x="518" y="2622" type="curve"/>
+      <point x="703.104" y="2554.739"/>
+      <point x="878.713" y="2474.447"/>
+      <point x="1052" y="2377" type="curve"/>
+      <point x="1140" y="2529" type="line"/>
+      <point x="914.343" y="2650.08"/>
+      <point x="710.009" y="2789.759"/>
+      <point x="518" y="2952" type="curve"/>
+      <point x="321.105" y="2786.067"/>
+      <point x="115.756" y="2647.539"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-773.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-776.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-779.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-751.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-747.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>icircumflex</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

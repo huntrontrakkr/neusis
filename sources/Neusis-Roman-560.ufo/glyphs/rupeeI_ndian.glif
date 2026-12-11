@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rupeeIndian" format="2">
+  <advance width="1899"/>
+  <unicode hex="20B9"/>
+  <outline>
+    <contour>
+      <point x="160" y="2346" type="line"/>
+      <point x="213" y="2046" type="line"/>
+      <point x="686" y="2046" type="line" smooth="yes"/>
+      <point x="842.467" y="2046"/>
+      <point x="998.125" y="1787.523"/>
+      <point x="998.125" y="1576" type="curve" smooth="yes"/>
+      <point x="998.125" y="1469.414"/>
+      <point x="956.574" y="1351"/>
+      <point x="849" y="1351" type="curve" smooth="yes"/>
+      <point x="160" y="1351" type="line"/>
+      <point x="213" y="1052" type="line"/>
+      <point x="284.285" y="992.566"/>
+      <point x="440" y="861.088"/>
+      <point x="693" y="558.5" type="curve" smooth="yes"/>
+      <point x="936.861" y="266.843"/>
+      <point x="1048.905" y="79.883"/>
+      <point x="1095" y="0" type="curve"/>
+      <point x="1729" y="0" type="line"/>
+      <point x="1618.089" y="92.731"/>
+      <point x="1546.055" y="166.743"/>
+      <point x="1510" y="204" type="curve" smooth="yes"/>
+      <point x="1138.448" y="587.937"/>
+      <point x="930.985" y="905.068"/>
+      <point x="844" y="1056" type="curve"/>
+      <point x="896.885" y="1059.7"/>
+      <point x="1053.972" y="1089.09"/>
+      <point x="1193" y="1206" type="curve" smooth="yes"/>
+      <point x="1326.092" y="1317.918"/>
+      <point x="1424.5" y="1495.44"/>
+      <point x="1424.5" y="1698.75" type="curve" smooth="yes"/>
+      <point x="1424.5" y="2040.326"/>
+      <point x="1143.067" y="2346"/>
+      <point x="767" y="2346" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="160" y="2868" type="line"/>
+      <point x="213" y="2568" type="line"/>
+      <point x="1372" y="2568" type="line"/>
+      <point x="1424" y="2868" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>792.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>794.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>794.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>767.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>750.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.rupeeIndian</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

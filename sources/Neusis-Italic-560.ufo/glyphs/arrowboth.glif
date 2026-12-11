@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowboth" format="2">
+  <advance width="4194"/>
+  <unicode hex="2194"/>
+  <outline>
+    <contour>
+      <point x="870" y="1584" type="line"/>
+      <point x="1221" y="1878" type="line"/>
+      <point x="1161" y="2219" type="line"/>
+      <point x="225" y="1434" type="line"/>
+      <point x="1161" y="649" type="line"/>
+      <point x="1221" y="989" type="line"/>
+      <point x="870" y="1284" type="line"/>
+      <point x="3324" y="1284" type="line"/>
+      <point x="2973" y="989" type="line"/>
+      <point x="3033" y="649" type="line"/>
+      <point x="3969" y="1434" type="line"/>
+      <point x="3033" y="2219" type="line"/>
+      <point x="2973" y="1878" type="line"/>
+      <point x="3324" y="1584" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

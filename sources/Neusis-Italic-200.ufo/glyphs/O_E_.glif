@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="OE" format="2">
+  <advance width="3835"/>
+  <unicode hex="0152"/>
+  <outline>
+    <contour>
+      <point x="1586" y="0" type="curve" smooth="yes"/>
+      <point x="3769" y="0" type="line"/>
+      <point x="3749" y="118" type="line"/>
+      <point x="2379" y="118" type="line"/>
+      <point x="2607" y="1409" type="line"/>
+      <point x="3723" y="1409" type="line"/>
+      <point x="3744" y="1528" type="line"/>
+      <point x="2628" y="1528" type="line"/>
+      <point x="2843" y="2749" type="line"/>
+      <point x="4213" y="2749" type="line"/>
+      <point x="4233" y="2868" type="line"/>
+      <point x="2092" y="2868" type="line" smooth="yes"/>
+      <point x="1189.522" y="2868"/>
+      <point x="361.4" y="2066.224"/>
+      <point x="361.4" y="1182.707" type="curve" smooth="yes"/>
+      <point x="361.4" y="557.511"/>
+      <point x="826.898" y="0"/>
+    </contour>
+    <contour>
+      <point x="2182" y="118" type="line"/>
+      <point x="1659" y="118" type="line" smooth="yes"/>
+      <point x="965.413" y="118"/>
+      <point x="492.95" y="635.447"/>
+      <point x="492.95" y="1254.454" type="curve" smooth="yes"/>
+      <point x="492.95" y="2023.202"/>
+      <point x="1185.649" y="2749"/>
+      <point x="2019" y="2749" type="curve" smooth="yes"/>
+      <point x="2646" y="2749" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>2647.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>2690.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>2733.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>2797.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>2831.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/extended/cap.OE</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

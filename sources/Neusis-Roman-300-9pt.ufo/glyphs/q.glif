@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="q" format="2">
+  <advance width="2102"/>
+  <unicode hex="0071"/>
+  <outline>
+    <contour>
+      <point x="1531" y="-739" type="curve"/>
+      <point x="1862" y="-739" type="line"/>
+      <point x="1849.16" y="-668.036"/>
+      <point x="1839.011" y="-582.07"/>
+      <point x="1835" y="-481" type="curve" smooth="yes"/>
+      <point x="1823.872" y="-200.582"/>
+      <point x="1803.357" y="504.343"/>
+      <point x="1803.357" y="913.617" type="curve" smooth="yes"/>
+      <point x="1803.357" y="1140.305"/>
+      <point x="1808.102" y="1324.633"/>
+      <point x="1812" y="1430" type="curve"/>
+      <point x="1799.043" y="1450.109"/>
+      <point x="1570.842" y="1917"/>
+      <point x="1056.5" y="1917" type="curve" smooth="yes"/>
+      <point x="579.043" y="1917"/>
+      <point x="183" y="1475.059"/>
+      <point x="183" y="936" type="curve" smooth="yes"/>
+      <point x="183" y="402.194"/>
+      <point x="567.887" y="-49.333"/>
+      <point x="1082.889" y="-49.333" type="curve" smooth="yes"/>
+      <point x="1246.238" y="-49.333"/>
+      <point x="1426.068" y="1.156"/>
+      <point x="1570" y="121" type="curve"/>
+      <point x="1577.238" y="78.804"/>
+      <point x="1570.359" y="-512.383"/>
+    </contour>
+    <contour>
+      <point x="1571" y="395" type="curve"/>
+      <point x="1488.704" y="252.793"/>
+      <point x="1333.058" y="164"/>
+      <point x="1165" y="164" type="curve" smooth="yes"/>
+      <point x="765.968" y="164"/>
+      <point x="426.933" y="615.908"/>
+      <point x="426.933" y="1071.662" type="curve" smooth="yes"/>
+      <point x="426.933" y="1393.567"/>
+      <point x="618.029" y="1708"/>
+      <point x="948" y="1708" type="curve" smooth="yes"/>
+      <point x="1146.745" y="1708"/>
+      <point x="1408.163" y="1614.035"/>
+      <point x="1556" y="1357" type="curve"/>
+      <point x="1558.972" y="1230.619"/>
+      <point x="1582.472" y="462.393"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1321.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1313.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1305.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1292.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1285.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1313.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1309.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1305.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1292.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1285.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>q</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

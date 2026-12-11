@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE" format="2">
+  <advance width="3274"/>
+  <unicode hex="00C6"/>
+  <outline>
+    <contour>
+      <point x="52" y="0" type="curve"/>
+      <point x="470" y="0" type="line"/>
+      <point x="486.191" y="108.661"/>
+      <point x="513.45" y="221.268"/>
+      <point x="659" y="689" type="curve"/>
+      <point x="1748" y="689" type="line"/>
+      <point x="1879.158" y="286.852"/>
+      <point x="1917.478" y="105.515"/>
+      <point x="1936" y="0" type="curve"/>
+      <point x="3159" y="0" type="line"/>
+      <point x="3102" y="323" type="line"/>
+      <point x="2319" y="323" type="line"/>
+      <point x="2224.824" y="541.278"/>
+      <point x="2092.679" y="849.162"/>
+      <point x="1922" y="1307" type="curve"/>
+      <point x="2760" y="1307" type="line"/>
+      <point x="2817" y="1630" type="line"/>
+      <point x="1805" y="1630" type="line"/>
+      <point x="1672.639" y="2012.23"/>
+      <point x="1581.618" y="2309.457"/>
+      <point x="1510" y="2544" type="curve"/>
+      <point x="3045" y="2544" type="line"/>
+      <point x="3102" y="2868" type="line"/>
+      <point x="1413" y="2868" type="line"/>
+      <point x="1057" y="2738" type="line"/>
+      <point x="1029.772" y="2590.281"/>
+      <point x="998.596" y="2489.511"/>
+      <point x="985" y="2443" type="curve" smooth="yes"/>
+      <point x="819.741" y="1877.682"/>
+      <point x="566.13" y="1128.578"/>
+      <point x="210" y="312" type="curve" smooth="yes"/>
+      <point x="184.697" y="253.981"/>
+      <point x="135.113" y="142.925"/>
+    </contour>
+    <contour>
+      <point x="770" y="1012" type="line"/>
+      <point x="836" y="1188" type="line" smooth="yes"/>
+      <point x="979.676" y="1571.136"/>
+      <point x="1114.599" y="1859.803"/>
+      <point x="1203" y="2013" type="curve"/>
+      <point x="1339.211" y="1774.54"/>
+      <point x="1472.433" y="1448.178"/>
+      <point x="1570" y="1188" type="curve" smooth="yes"/>
+      <point x="1636" y="1012" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1186.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1203.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1219.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1243.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.AE</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

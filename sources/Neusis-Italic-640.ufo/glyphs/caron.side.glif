@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron.side" format="2">
+  <outline>
+    <contour>
+      <point x="319.826" y="-285.864" type="curve"/>
+      <point x="342" y="-157.943" type="line"/>
+      <point x="276.783" y="-45.033" type="line"/>
+      <point x="154.826" y="0" type="line"/>
+      <point x="32.217" y="-45.033" type="line"/>
+      <point x="-33" y="-157.943" type="line"/>
+      <point x="-10.174" y="-285.864" type="line"/>
+      <point x="88.957" y="-370.056" type="line"/>
+      <point x="89.09" y="-518.678"/>
+      <point x="52.716" y="-677.882"/>
+      <point x="-31.696" y="-823" type="curve"/>
+      <point x="129.374" y="-687.241"/>
+      <point x="248.374" y="-483.032"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

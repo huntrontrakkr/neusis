@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="foursuperior" format="2">
+  <advance width="1349"/>
+  <unicode hex="2074"/>
+  <outline>
+    <contour>
+      <point x="156" y="2152" type="line"/>
+      <point x="145" y="2089" type="line"/>
+      <point x="794" y="2089" type="line"/>
+      <point x="796.812" y="1787.798"/>
+      <point x="788.381" y="1699.451"/>
+      <point x="780" y="1640" type="curve"/>
+      <point x="895" y="1640" type="line"/>
+      <point x="887.507" y="1686.152"/>
+      <point x="886.239" y="1718.797"/>
+      <point x="886" y="1733" type="curve" smooth="yes"/>
+      <point x="880" y="2089" type="line"/>
+      <point x="1182" y="2089" type="line"/>
+      <point x="1203" y="2209" type="line"/>
+      <point x="1101.68" y="2171.987"/>
+      <point x="994.809" y="2151.843"/>
+      <point x="879" y="2152" type="curve"/>
+      <point x="875.378" y="2354.848"/>
+      <point x="874.857" y="2552.176"/>
+      <point x="874.857" y="2682" type="curve" smooth="yes"/>
+      <point x="874.857" y="3095.403"/>
+      <point x="880.641" y="3212.288"/>
+      <point x="889" y="3267" type="curve"/>
+      <point x="777" y="3226" type="line"/>
+    </contour>
+    <contour>
+      <point x="222" y="2152" type="line"/>
+      <point x="785.298" y="3129" type="line"/>
+      <point x="796.123" y="2727.298"/>
+      <point x="795" y="2471.371"/>
+      <point x="795" y="2358.706" type="curve" smooth="yes"/>
+      <point x="795" y="2152" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>674.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>697.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>720.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>754.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>771.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.foursuperior</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

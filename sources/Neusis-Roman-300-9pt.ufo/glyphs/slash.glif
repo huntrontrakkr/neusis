@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slash" format="2">
+  <advance width="1655"/>
+  <unicode hex="002F"/>
+  <outline>
+    <contour>
+      <point x="142" y="0" type="curve"/>
+      <point x="474" y="0" type="line"/>
+      <point x="495.378" y="124.243"/>
+      <point x="521.962" y="210.265"/>
+      <point x="535" y="251" type="curve" smooth="yes"/>
+      <point x="761.694" y="959.285"/>
+      <point x="1061.749" y="1797.089"/>
+      <point x="1403" y="2636" type="curve" smooth="yes"/>
+      <point x="1419.872" y="2677.478"/>
+      <point x="1455.274" y="2762.819"/>
+      <point x="1517" y="2868" type="curve"/>
+      <point x="1186" y="2868" type="line"/>
+      <point x="1168.953" y="2771.026"/>
+      <point x="1131.76" y="2594.862"/>
+      <point x="796.542" y="1650.616" type="curve" smooth="yes"/>
+      <point x="670.656" y="1296.018"/>
+      <point x="298.504" y="270.174"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>726.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>720.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>714.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>704.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>699.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.slash</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

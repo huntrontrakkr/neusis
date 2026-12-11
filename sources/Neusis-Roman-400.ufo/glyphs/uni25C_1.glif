@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni25C1" format="2">
+  <advance width="3382"/>
+  <unicode hex="25C1"/>
+  <outline>
+    <contour>
+      <point x="2945" y="2868" type="curve"/>
+      <point x="1712.827" y="2419.446"/>
+      <point x="895.664" y="1819.525"/>
+      <point x="436" y="1434" type="curve"/>
+      <point x="895.664" y="1048.475"/>
+      <point x="1712.827" y="448.554"/>
+      <point x="2945" y="0" type="curve"/>
+      <point x="2990.208" y="255.1"/>
+      <point x="3071" y="778.897"/>
+      <point x="3071" y="1433.5" type="curve" smooth="yes"/>
+      <point x="3071" y="2083.606"/>
+      <point x="2991.541" y="2605.006"/>
+    </contour>
+    <contour>
+      <point x="2696" y="2468" type="curve"/>
+      <point x="2733.15" y="2257.069"/>
+      <point x="2787" y="1887.553"/>
+      <point x="2787" y="1433.75" type="curve" smooth="yes"/>
+      <point x="2787" y="981.448"/>
+      <point x="2733.571" y="612.439"/>
+      <point x="2696" y="399" type="curve"/>
+      <point x="1819.842" y="718.608"/>
+      <point x="1231.098" y="1143.929"/>
+      <point x="886" y="1434" type="curve"/>
+      <point x="1225.034" y="1718.407"/>
+      <point x="1813.869" y="2147.402"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1466.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1488.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1512.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1546.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1563.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>uni25C1</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

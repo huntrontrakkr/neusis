@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="1695"/>
+  <unicode hex="02C6"/>
+  <outline>
+    <contour>
+      <point x="225" y="2529" type="curve"/>
+      <point x="286" y="2377" type="line"/>
+      <point x="483.735" y="2478.252"/>
+      <point x="679.084" y="2559.279"/>
+      <point x="864" y="2622" type="curve"/>
+      <point x="1040.548" y="2554.504"/>
+      <point x="1206.866" y="2468.542"/>
+      <point x="1355" y="2377" type="curve"/>
+      <point x="1470" y="2529" type="line"/>
+      <point x="1239.061" y="2665.793"/>
+      <point x="1061.409" y="2813.918"/>
+      <point x="922" y="2952" type="curve"/>
+      <point x="648.526" y="2751.889"/>
+      <point x="407.24" y="2618.369"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

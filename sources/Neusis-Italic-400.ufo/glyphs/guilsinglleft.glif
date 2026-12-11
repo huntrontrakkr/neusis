@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglleft" format="2">
+  <advance width="1188"/>
+  <unicode hex="2039"/>
+  <outline>
+    <contour>
+      <point x="153" y="936" type="line"/>
+      <point x="783" y="316" type="line"/>
+      <point x="872" y="568" type="line"/>
+      <point x="499" y="936" type="line"/>
+      <point x="1002" y="1303" type="line"/>
+      <point x="1002" y="1556" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

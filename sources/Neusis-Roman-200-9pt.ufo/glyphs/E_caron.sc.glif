@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecaron.sc" format="2">
+  <advance width="1705"/>
+  <outline>
+    <contour>
+      <point x="259" y="0" type="curve"/>
+      <point x="1534" y="0" type="line"/>
+      <point x="1504" y="170" type="line"/>
+      <point x="550" y="170" type="line"/>
+      <point x="538.085" y="444.371"/>
+      <point x="528.343" y="672.369"/>
+      <point x="522" y="1005" type="curve"/>
+      <point x="1287" y="1005" type="line"/>
+      <point x="1316" y="1175" type="line"/>
+      <point x="520" y="1175" type="line"/>
+      <point x="514.213" y="1495.098"/>
+      <point x="519.083" y="1731.219"/>
+      <point x="532" y="1958" type="curve"/>
+      <point x="1474" y="1958" type="line"/>
+      <point x="1504" y="2129" type="line"/>
+      <point x="530" y="2129" type="line"/>
+      <point x="250" y="2026" type="line"/>
+      <point x="286.787" y="1808.494"/>
+      <point x="296.222" y="1278.596"/>
+      <point x="296.222" y="838.778" type="curve" smooth="yes"/>
+      <point x="296.222" y="341.306"/>
+      <point x="277.549" y="116.941"/>
+    </contour>
+    <contour>
+      <point x="476" y="2646" type="curve"/>
+      <point x="427" y="2559" type="line"/>
+      <point x="576.464" y="2482.993"/>
+      <point x="717.676" y="2390.826"/>
+      <point x="854" y="2276" type="curve"/>
+      <point x="982.32" y="2384.148"/>
+      <point x="1122.547" y="2478.38"/>
+      <point x="1282" y="2559" type="curve"/>
+      <point x="1232" y="2646" type="line"/>
+      <point x="1107.26" y="2570.023"/>
+      <point x="982.557" y="2511.013"/>
+      <point x="854" y="2464" type="curve"/>
+      <point x="723.649" y="2511.727"/>
+      <point x="599.056" y="2571.018"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

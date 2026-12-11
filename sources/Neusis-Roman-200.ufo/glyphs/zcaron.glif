@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcaron" format="2">
+  <advance width="1798"/>
+  <unicode hex="017E"/>
+  <outline>
+    <contour>
+      <point x="132" y="1753" type="line"/>
+      <point x="1481" y="1753" type="line"/>
+      <point x="1432.887" y="1669.995"/>
+      <point x="1359.396" y="1566.925"/>
+      <point x="843.5" y="952" type="curve" smooth="yes"/>
+      <point x="319.881" y="327.869"/>
+      <point x="229.133" y="237.974"/>
+      <point x="165" y="185" type="curve"/>
+      <point x="132" y="0" type="line"/>
+      <point x="1637" y="0" type="line"/>
+      <point x="1657" y="118" type="line"/>
+      <point x="309" y="118" type="line"/>
+      <point x="348.026" y="186.42"/>
+      <point x="422.633" y="295.027"/>
+      <point x="946" y="920" type="curve" smooth="yes"/>
+      <point x="1462.46" y="1536.725"/>
+      <point x="1559.686" y="1631.715"/>
+      <point x="1625" y="1687" type="curve"/>
+      <point x="1657" y="1872" type="line"/>
+      <point x="153" y="1872" type="line"/>
+    </contour>
+    <contour>
+      <point x="427" y="2447" type="curve"/>
+      <point x="392" y="2387" type="line"/>
+      <point x="568.654" y="2306.629"/>
+      <point x="735.227" y="2204.059"/>
+      <point x="895" y="2071" type="curve"/>
+      <point x="1041.693" y="2193.73"/>
+      <point x="1205.704" y="2299.887"/>
+      <point x="1397" y="2387" type="curve"/>
+      <point x="1362" y="2447" type="line"/>
+      <point x="1209.455" y="2340.189"/>
+      <point x="1054.794" y="2261.153"/>
+      <point x="895" y="2202" type="curve"/>
+      <point x="720.529" y="2266.461"/>
+      <point x="567.178" y="2348.714"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>707.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>713.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>720.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>725.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>727.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>zcaron</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.dnom" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="163" y="1621" type="line"/>
+      <point x="179" y="1530" type="line"/>
+      <point x="1035" y="1530" type="line"/>
+      <point x="1022.157" y="1462.828"/>
+      <point x="982.723" y="1316.375"/>
+      <point x="779" y="757" type="curve" smooth="yes"/>
+      <point x="588.448" y="233.79"/>
+      <point x="516.112" y="67.844"/>
+      <point x="478" y="0" type="curve"/>
+      <point x="631" y="0" type="line"/>
+      <point x="666.476" y="197.443"/>
+      <point x="1103.526" y="1399.107"/>
+      <point x="1206" y="1578" type="curve"/>
+      <point x="1088" y="1621" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>seven.dnom</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

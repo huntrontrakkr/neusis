@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotleft" format="2">
+  <advance width="1859"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <contour>
+      <point x="166" y="936" type="line"/>
+      <point x="906" y="316" type="line"/>
+      <point x="974" y="703" type="line"/>
+      <point x="696" y="936" type="line"/>
+      <point x="974" y="1169" type="line"/>
+      <point x="906" y="1556" type="line"/>
+    </contour>
+    <contour>
+      <point x="856" y="936" type="line"/>
+      <point x="1595" y="316" type="line"/>
+      <point x="1663" y="703" type="line"/>
+      <point x="1386" y="936" type="line"/>
+      <point x="1663" y="1169" type="line"/>
+      <point x="1595" y="1556" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>572.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>564.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>556.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>543.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>536.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.guillemotleft</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

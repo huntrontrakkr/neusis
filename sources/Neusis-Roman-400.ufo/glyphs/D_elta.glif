@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="2585"/>
+  <unicode hex="0394"/>
+  <unicode hex="2206"/>
+  <outline>
+    <contour>
+      <point x="126" y="0" type="curve"/>
+      <point x="2459" y="0" type="line"/>
+      <point x="2410.89" y="80.798"/>
+      <point x="2370.965" y="164.762"/>
+      <point x="2334" y="254" type="curve" smooth="yes"/>
+      <point x="2105.585" y="805.427"/>
+      <point x="1778.792" y="1648.827"/>
+      <point x="1466" y="2638" type="curve" smooth="yes"/>
+      <point x="1448.906" y="2692.059"/>
+      <point x="1422.213" y="2777.593"/>
+      <point x="1399" y="2913" type="curve"/>
+      <point x="1154" y="2824" type="line"/>
+      <point x="1132.208" y="2699.59"/>
+      <point x="1104.987" y="2606.144"/>
+      <point x="1087" y="2549" type="curve" smooth="yes"/>
+      <point x="963.387" y="2156.279"/>
+      <point x="683.374" y="1297.401"/>
+      <point x="251" y="254" type="curve" smooth="yes"/>
+      <point x="230.861" y="205.4"/>
+      <point x="195.027" y="119.582"/>
+    </contour>
+    <contour>
+      <point x="465" y="222" type="line"/>
+      <point x="537.656" y="455.47"/>
+      <point x="767.178" y="1177.918"/>
+      <point x="1124" y="2041" type="curve" smooth="yes"/>
+      <point x="1141.582" y="2083.527"/>
+      <point x="1180.237" y="2177.406"/>
+      <point x="1249" y="2294" type="curve"/>
+      <point x="1317.461" y="2176.364"/>
+      <point x="1356.078" y="2084.35"/>
+      <point x="1374" y="2041" type="curve" smooth="yes"/>
+      <point x="1736.536" y="1164.099"/>
+      <point x="1958.253" y="458.729"/>
+      <point x="2032" y="222" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1188.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1232.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1276.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1342.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1375.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.Delta</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

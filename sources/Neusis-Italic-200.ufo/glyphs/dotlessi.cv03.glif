@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi.cv03" format="2">
+  <advance width="783"/>
+  <outline>
+    <contour>
+      <point x="263" y="0" type="curve"/>
+      <point x="463" y="0" type="line"/>
+      <point x="465.363" y="125.173"/>
+      <point x="485.455" y="251.222"/>
+      <point x="580.244" y="831.571" type="curve" smooth="yes"/>
+      <point x="692.255" y="1517.361"/>
+      <point x="725.879" y="1735.403"/>
+      <point x="789" y="1917" type="curve"/>
+      <point x="582" y="1842" type="line"/>
+      <point x="578.977" y="1725.353"/>
+      <point x="553.607" y="1528.072"/>
+      <point x="427" y="791" type="curve" smooth="yes"/>
+      <point x="356.079" y="378.117"/>
+      <point x="317.414" y="165.852"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

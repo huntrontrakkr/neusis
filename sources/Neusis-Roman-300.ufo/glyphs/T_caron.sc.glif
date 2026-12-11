@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron.sc" format="2">
+  <advance width="1794"/>
+  <outline>
+    <contour>
+      <point x="740" y="0" type="curve"/>
+      <point x="1053" y="0" type="line"/>
+      <point x="1039.816" y="72.576"/>
+      <point x="1032.931" y="146.968"/>
+      <point x="1030" y="213" type="curve" smooth="yes"/>
+      <point x="1016.616" y="514.532"/>
+      <point x="1000.182" y="1014.926"/>
+      <point x="1000.182" y="1395.256" type="curve" smooth="yes"/>
+      <point x="1000.182" y="1661.396"/>
+      <point x="1007.691" y="1829.977"/>
+      <point x="1014" y="1958" type="curve"/>
+      <point x="1669" y="1958" type="line"/>
+      <point x="1699" y="2129" type="line"/>
+      <point x="95" y="2129" type="line"/>
+      <point x="125" y="1958" type="line"/>
+      <point x="743" y="1958" type="line"/>
+      <point x="749.952" y="1907.373"/>
+      <point x="753.198" y="1853.814"/>
+      <point x="755" y="1813" type="curve" smooth="yes"/>
+      <point x="764.51" y="1597.583"/>
+      <point x="778.222" y="1150.222"/>
+      <point x="778.222" y="838.778" type="curve" smooth="yes"/>
+      <point x="778.222" y="240.072"/>
+      <point x="752.661" y="71.321"/>
+    </contour>
+    <contour>
+      <point x="519" y="2646" type="curve"/>
+      <point x="470" y="2559" type="line"/>
+      <point x="619.464" y="2482.993"/>
+      <point x="760.676" y="2390.826"/>
+      <point x="897" y="2276" type="curve"/>
+      <point x="1025.32" y="2384.148"/>
+      <point x="1165.547" y="2478.38"/>
+      <point x="1325" y="2559" type="curve"/>
+      <point x="1275" y="2646" type="line"/>
+      <point x="1150.26" y="2570.023"/>
+      <point x="1025.557" y="2511.013"/>
+      <point x="897" y="2464" type="curve"/>
+      <point x="766.649" y="2511.727"/>
+      <point x="642.056" y="2571.018"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

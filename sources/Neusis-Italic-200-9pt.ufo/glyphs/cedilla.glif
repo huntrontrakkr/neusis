@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="1348"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="712" y="76" type="line"/>
+      <point x="568" y="-334" type="line"/>
+      <point x="643" y="-408" type="line"/>
+      <point x="645.26" y="-404.035"/>
+      <point x="716.606" y="-310"/>
+      <point x="833" y="-310" type="curve" smooth="yes"/>
+      <point x="909.543" y="-310"/>
+      <point x="983.667" y="-360.107"/>
+      <point x="983.667" y="-453.722" type="curve" smooth="yes"/>
+      <point x="983.667" y="-587.179"/>
+      <point x="837.457" y="-663"/>
+      <point x="752.5" y="-663" type="curve" smooth="yes"/>
+      <point x="685.546" y="-663"/>
+      <point x="626.403" y="-629.132"/>
+      <point x="590" y="-588" type="curve"/>
+      <point x="562" y="-669" type="line"/>
+      <point x="586.31" y="-686.017"/>
+      <point x="598.441" y="-719.991"/>
+      <point x="720" y="-738" type="curve"/>
+      <point x="1008.91" y="-738"/>
+      <point x="1083" y="-538.374"/>
+      <point x="1083" y="-448" type="curve" smooth="yes"/>
+      <point x="1083" y="-337.787"/>
+      <point x="1016.581" y="-294.878"/>
+      <point x="966" y="-262" type="curve"/>
+      <point x="856.625" y="-220.521"/>
+      <point x="814.995" y="-221.148"/>
+      <point x="693" y="-265" type="curve"/>
+      <point x="814" y="76" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

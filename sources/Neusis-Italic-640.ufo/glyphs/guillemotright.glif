@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotright" format="2">
+  <advance width="1859"/>
+  <unicode hex="00BB"/>
+  <outline>
+    <contour>
+      <point x="1084" y="1556" type="line"/>
+      <point x="948" y="1169" type="line"/>
+      <point x="1184" y="936" type="line"/>
+      <point x="866" y="703" type="line"/>
+      <point x="866" y="316" type="line"/>
+      <point x="1714" y="936" type="line"/>
+    </contour>
+    <contour>
+      <point x="395" y="1556" type="line"/>
+      <point x="258" y="1169" type="line"/>
+      <point x="495" y="936" type="line"/>
+      <point x="176" y="703" type="line"/>
+      <point x="176" y="316" type="line"/>
+      <point x="1025" y="936" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="racute" format="2">
+  <advance width="1399"/>
+  <unicode hex="0155"/>
+  <outline>
+    <contour>
+      <point x="284" y="0" type="curve"/>
+      <point x="615" y="0" type="line"/>
+      <point x="600.735" y="77.149"/>
+      <point x="590.658" y="162.403"/>
+      <point x="587" y="258" type="curve" smooth="yes"/>
+      <point x="581.304" y="406.843"/>
+      <point x="549.773" y="1299.714"/>
+      <point x="565" y="1392" type="curve"/>
+      <point x="658.699" y="1565.126"/>
+      <point x="836.956" y="1670"/>
+      <point x="1032" y="1670" type="curve" smooth="yes"/>
+      <point x="1084.906" y="1670"/>
+      <point x="1158.34" y="1661.446"/>
+      <point x="1293" y="1615" type="curve"/>
+      <point x="1342" y="1895" type="line"/>
+      <point x="1317.621" y="1901.066"/>
+      <point x="1235.845" y="1917"/>
+      <point x="1140" y="1917" type="curve" smooth="yes"/>
+      <point x="1002.338" y="1917"/>
+      <point x="765.371" y="1879.72"/>
+      <point x="582" y="1720" type="curve"/>
+      <point x="576.635" y="1757.516"/>
+      <point x="579.754" y="1803.268"/>
+      <point x="595" y="1883" type="curve"/>
+      <point x="274" y="1766" type="line"/>
+      <point x="293.16" y="1655.762"/>
+      <point x="319.333" y="1421.83"/>
+      <point x="319.333" y="670.639" type="curve" smooth="yes"/>
+      <point x="319.333" y="239.653"/>
+      <point x="299.575" y="89.192"/>
+    </contour>
+    <contour>
+      <point x="606.209" y="2203" type="line"/>
+      <point x="741.402" y="2353.116"/>
+      <point x="884.809" y="2491.663"/>
+      <point x="1043" y="2624" type="curve"/>
+      <point x="877.701" y="2763" type="line"/>
+      <point x="761.942" y="2562.327"/>
+      <point x="634.591" y="2378.427"/>
+      <point x="491" y="2203" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>807.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>827.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>847.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>882.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>897.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>racute</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

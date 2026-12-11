@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0306" format="2">
+  <unicode hex="0306"/>
+  <outline>
+    <contour>
+      <point x="-498" y="2621" type="line"/>
+      <point x="-454.738" y="2367.418"/>
+      <point x="-234.548" y="2203"/>
+      <point x="-0.5" y="2203" type="curve" smooth="yes"/>
+      <point x="232.26" y="2203"/>
+      <point x="451.476" y="2365.363"/>
+      <point x="498" y="2621" type="curve"/>
+      <point x="382" y="2621" type="line"/>
+      <point x="303.909" y="2460.277"/>
+      <point x="147.761" y="2379"/>
+      <point x="-1" y="2379" type="curve" smooth="yes"/>
+      <point x="-149.951" y="2379"/>
+      <point x="-306.152" y="2460.637"/>
+      <point x="-384" y="2621" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-0.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>0.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>0.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-0.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>0.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.uni0306</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

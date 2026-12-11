@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f.mirror" format="2">
+  <advance width="1191"/>
+  <outline>
+    <contour>
+      <point x="306" y="-444" type="line" smooth="yes"/>
+      <point x="287.604" y="-548.326"/>
+      <point x="196.443" y="-622.725"/>
+      <point x="94.189" y="-622.725" type="curve" smooth="yes"/>
+      <point x="56.78" y="-622.725"/>
+      <point x="1.361" y="-612.985"/>
+      <point x="-47" y="-572" type="curve"/>
+      <point x="-142" y="-738" type="line"/>
+      <point x="-43.349" y="-820.581"/>
+      <point x="64.847" y="-838.724"/>
+      <point x="135.515" y="-838.724" type="curve" smooth="yes"/>
+      <point x="326.417" y="-838.724"/>
+      <point x="518.496" y="-706.48"/>
+      <point x="558" y="-483" type="curve" smooth="yes"/>
+      <point x="648.936" y="31.443"/>
+      <point x="657.588" y="76.605"/>
+      <point x="677.383" y="192.688" type="curve" smooth="yes"/>
+      <point x="758.08" y="665.911"/>
+      <point x="789.623" y="915.691"/>
+      <point x="882" y="1435" type="curve" smooth="yes"/>
+      <point x="919" y="1643" type="line"/>
+      <point x="1411" y="1643" type="line"/>
+      <point x="1451" y="1872" type="line"/>
+      <point x="962" y="1872" type="line"/>
+      <point x="1015" y="2150" type="line" smooth="yes"/>
+      <point x="1101.087" y="2601.55"/>
+      <point x="1130.887" y="2761.856"/>
+      <point x="1149" y="2866" type="curve" smooth="yes"/>
+      <point x="1168.751" y="2979.565"/>
+      <point x="1267.741" y="3044.725"/>
+      <point x="1360.811" y="3044.725" type="curve" smooth="yes"/>
+      <point x="1404.156" y="3044.725"/>
+      <point x="1457.876" y="3030.405"/>
+      <point x="1501" y="2994" type="curve"/>
+      <point x="1597" y="3160" type="line"/>
+      <point x="1496.13" y="3244.643"/>
+      <point x="1385.97" y="3260.667"/>
+      <point x="1320.556" y="3260.667" type="curve" smooth="yes"/>
+      <point x="1129.61" y="3260.667"/>
+      <point x="935.223" y="3127.624"/>
+      <point x="896" y="2905" type="curve" smooth="yes"/>
+      <point x="714" y="1872" type="line"/>
+      <point x="371" y="1872" type="line"/>
+      <point x="411" y="1643" type="line"/>
+      <point x="674" y="1643" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>520.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>542.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>550.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>569.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>579.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>542.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>546.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>550.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>569.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>579.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/f.italic.mirror</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon" format="2">
+  <advance width="962"/>
+  <unicode hex="003A"/>
+  <outline>
+    <contour>
+      <point x="569" y="0" type="line"/>
+      <point x="703" y="113" type="line"/>
+      <point x="734" y="286" type="line"/>
+      <point x="646" y="438" type="line"/>
+      <point x="481" y="498" type="line"/>
+      <point x="316" y="438" type="line"/>
+      <point x="228" y="286" type="line"/>
+      <point x="259" y="113" type="line"/>
+      <point x="393" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="569" y="1374" type="line"/>
+      <point x="703" y="1487" type="line"/>
+      <point x="734" y="1660" type="line"/>
+      <point x="646" y="1812" type="line"/>
+      <point x="481" y="1872" type="line"/>
+      <point x="316" y="1812" type="line"/>
+      <point x="228" y="1660" type="line"/>
+      <point x="259" y="1487" type="line"/>
+      <point x="393" y="1374" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>364.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>397.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>434.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>481.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>506.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.colon</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

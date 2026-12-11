@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign" format="2">
+  <advance width="2389"/>
+  <unicode hex="0023"/>
+  <outline>
+    <contour>
+      <point x="81" y="0" type="line"/>
+      <point x="254" y="0" type="line"/>
+      <point x="554" y="851" type="line"/>
+      <point x="1392" y="851" type="line"/>
+      <point x="1092" y="0" type="line"/>
+      <point x="1265" y="0" type="line"/>
+      <point x="1565" y="851" type="line"/>
+      <point x="1894" y="851" type="line"/>
+      <point x="1954" y="1021" type="line"/>
+      <point x="1625" y="1021" type="line"/>
+      <point x="1916" y="1847" type="line"/>
+      <point x="2245" y="1847" type="line"/>
+      <point x="2305" y="2017" type="line"/>
+      <point x="1976" y="2017" type="line"/>
+      <point x="2280" y="2879" type="line"/>
+      <point x="2084" y="2812" type="line"/>
+      <point x="1804" y="2017" type="line"/>
+      <point x="965" y="2017" type="line"/>
+      <point x="1269" y="2879" type="line"/>
+      <point x="1073" y="2812" type="line"/>
+      <point x="792" y="2017" type="line"/>
+      <point x="434" y="2017" type="line"/>
+      <point x="434" y="1847" type="line"/>
+      <point x="732" y="1847" type="line"/>
+      <point x="441" y="1021" type="line"/>
+      <point x="82" y="1021" type="line"/>
+      <point x="82" y="851" type="line"/>
+      <point x="381" y="851" type="line"/>
+    </contour>
+    <contour>
+      <point x="614" y="1021" type="line"/>
+      <point x="905" y="1847" type="line"/>
+      <point x="1743" y="1847" type="line"/>
+      <point x="1452" y="1021" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

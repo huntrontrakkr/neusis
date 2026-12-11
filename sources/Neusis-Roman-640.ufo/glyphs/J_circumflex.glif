@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jcircumflex" format="2">
+  <advance width="1417"/>
+  <unicode hex="0134"/>
+  <outline>
+    <contour>
+      <point x="575" y="2660" type="line"/>
+      <point x="598.276" y="2521.197"/>
+      <point x="605.746" y="2463.732"/>
+      <point x="613" y="2342" type="curve" smooth="yes"/>
+      <point x="636.504" y="1947.565"/>
+      <point x="669" y="1280.544"/>
+      <point x="669" y="459" type="curve" smooth="yes"/>
+      <point x="669" y="348.41"/>
+      <point x="578.458" y="285"/>
+      <point x="494" y="285" type="curve" smooth="yes"/>
+      <point x="363.684" y="285"/>
+      <point x="254.689" y="461.365"/>
+      <point x="224" y="515" type="curve"/>
+      <point x="67" y="242" type="line"/>
+      <point x="180.823" y="45.6"/>
+      <point x="379.036" y="-45"/>
+      <point x="564.5" y="-45" type="curve" smooth="yes"/>
+      <point x="873.615" y="-45"/>
+      <point x="1140" y="204.555"/>
+      <point x="1140" y="530" type="curve" smooth="yes"/>
+      <point x="1140" y="1000.29"/>
+      <point x="1144.811" y="1905.646"/>
+      <point x="1160" y="2736" type="curve" smooth="yes"/>
+      <point x="1160.496" y="2763.098"/>
+      <point x="1159.423" y="2770.251"/>
+      <point x="1177" y="2879" type="curve"/>
+    </contour>
+    <contour>
+      <point x="6" y="3254" type="curve"/>
+      <point x="114" y="3067" type="line"/>
+      <point x="295.606" y="3161.573"/>
+      <point x="479.104" y="3242.166"/>
+      <point x="673" y="3312" type="curve"/>
+      <point x="868.048" y="3241.924"/>
+      <point x="1051.839" y="3161.223"/>
+      <point x="1233" y="3067" type="curve"/>
+      <point x="1341" y="3254" type="line"/>
+      <point x="1107.324" y="3385.784"/>
+      <point x="887.082" y="3537.197"/>
+      <point x="673" y="3717" type="curve"/>
+      <point x="469.061" y="3545.056"/>
+      <point x="250.5" y="3391.748"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-217.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-250.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-285.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-337.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-364.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Jcircumflex</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

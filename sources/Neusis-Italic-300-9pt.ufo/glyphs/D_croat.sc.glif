@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dcroat.sc" format="2">
+  <advance width="2256"/>
+  <outline>
+    <contour>
+      <point x="180" y="0" type="curve"/>
+      <point x="1006" y="0" type="line" smooth="yes"/>
+      <point x="1707.618" y="0"/>
+      <point x="2291" y="625.815"/>
+      <point x="2291" y="1239" type="curve" smooth="yes"/>
+      <point x="2291" y="1732.278"/>
+      <point x="1924.823" y="2129"/>
+      <point x="1381" y="2129" type="curve" smooth="yes"/>
+      <point x="869" y="2129" type="line"/>
+      <point x="511" y="1999" type="line"/>
+      <point x="523" y="1935" type="line"/>
+      <point x="570.535" y="1901.623"/>
+      <point x="583.992" y="1962.995"/>
+      <point x="507.591" y="1434.479" type="curve" smooth="yes"/>
+      <point x="416.355" y="803.341"/>
+      <point x="370.748" y="714.202"/>
+      <point x="306" y="345" type="curve" smooth="yes"/>
+      <point x="295.184" y="283.323"/>
+      <point x="267.12" y="152.62"/>
+    </contour>
+    <contour>
+      <point x="847" y="1932" type="line"/>
+      <point x="1293" y="1932" type="line" smooth="yes"/>
+      <point x="1750.827" y="1932"/>
+      <point x="2066" y="1581.339"/>
+      <point x="2066" y="1159" type="curve" smooth="yes"/>
+      <point x="2066" y="644.093"/>
+      <point x="1610.345" y="197"/>
+      <point x="1094" y="197" type="curve" smooth="yes"/>
+      <point x="541" y="197" type="line"/>
+    </contour>
+    <contour>
+      <point x="296" y="966" type="line"/>
+      <point x="813" y="966" type="line"/>
+      <point x="882" y="1163" type="line"/>
+      <point x="296" y="1163" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

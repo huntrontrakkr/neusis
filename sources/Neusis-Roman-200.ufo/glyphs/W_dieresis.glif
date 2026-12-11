@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wdieresis" format="2">
+  <advance width="4323"/>
+  <unicode hex="1E84"/>
+  <outline>
+    <contour>
+      <point x="70" y="2804" type="line"/>
+      <point x="138.273" y="2718.756"/>
+      <point x="502.466" y="1718.034"/>
+      <point x="613.5" y="1412.999" type="curve" smooth="yes"/>
+      <point x="1068.183" y="163.892"/>
+      <point x="1087.273" y="29.623"/>
+      <point x="1091" y="0" type="curve"/>
+      <point x="1232" y="0" type="line"/>
+      <point x="1245.607" y="78.361"/>
+      <point x="1283.78" y="238.395"/>
+      <point x="1664" y="1284.001" type="curve" smooth="yes"/>
+      <point x="2043.985" y="2328.958"/>
+      <point x="2121.879" y="2484.116"/>
+      <point x="2158" y="2546" type="curve"/>
+      <point x="2201.724" y="2470.646"/>
+      <point x="2226.84" y="2410.065"/>
+      <point x="2239" y="2379" type="curve" smooth="yes"/>
+      <point x="2621.799" y="1401.085"/>
+      <point x="2894.847" y="608.456"/>
+      <point x="3039" y="180" type="curve" smooth="yes"/>
+      <point x="3055.794" y="130.086"/>
+      <point x="3074.21" y="64.894"/>
+      <point x="3085" y="0" type="curve"/>
+      <point x="3225" y="0" type="line"/>
+      <point x="3240.2" y="84.799"/>
+      <point x="3259.364" y="145.384"/>
+      <point x="3271" y="180" type="curve" smooth="yes"/>
+      <point x="3485.715" y="818.76"/>
+      <point x="3804.857" y="1721.334"/>
+      <point x="4171" y="2652" type="curve" smooth="yes"/>
+      <point x="4183.459" y="2683.669"/>
+      <point x="4208.73" y="2745.178"/>
+      <point x="4251" y="2819" type="curve"/>
+      <point x="4086" y="2879" type="line"/>
+      <point x="4074.124" y="2809.199"/>
+      <point x="4034.729" y="2640.064"/>
+      <point x="3654.816" y="1597.779" type="curve" smooth="yes"/>
+      <point x="3263.965" y="525.487"/>
+      <point x="3212.328" y="442.466"/>
+      <point x="3174" y="378" type="curve"/>
+      <point x="3135.918" y="443.218"/>
+      <point x="3060.345" y="594.501"/>
+      <point x="2688" y="1617.5" type="curve" smooth="yes"/>
+      <point x="2318.433" y="2632.867"/>
+      <point x="2278.267" y="2796.404"/>
+      <point x="2264" y="2879" type="curve"/>
+      <point x="2092" y="2879" type="line"/>
+      <point x="2077.774" y="2795.641"/>
+      <point x="2058.905" y="2734.433"/>
+      <point x="2047" y="2699" type="curve" smooth="yes"/>
+      <point x="1857.468" y="2134.893"/>
+      <point x="1606.111" y="1420.589"/>
+      <point x="1267" y="556" type="curve" smooth="yes"/>
+      <point x="1236.673" y="478.68"/>
+      <point x="1210.568" y="432.847"/>
+      <point x="1183" y="383" type="curve"/>
+      <point x="1117.894" y="497.77"/>
+      <point x="991.355" y="796.945"/>
+      <point x="613.53" y="1852.62" type="curve" smooth="yes"/>
+      <point x="327.733" y="2651.161"/>
+      <point x="291.845" y="2778.254"/>
+      <point x="274" y="2879" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1906" y="3067" type="line"/>
+      <point x="1964" y="3115" type="line"/>
+      <point x="1977" y="3189" type="line"/>
+      <point x="1939" y="3254" type="line"/>
+      <point x="1869" y="3280" type="line"/>
+      <point x="1798" y="3254" type="line"/>
+      <point x="1761" y="3189" type="line"/>
+      <point x="1774" y="3115" type="line"/>
+      <point x="1831" y="3067" type="line"/>
+    </contour>
+    <contour>
+      <point x="2497" y="3067" type="line"/>
+      <point x="2555" y="3115" type="line"/>
+      <point x="2568" y="3189" type="line"/>
+      <point x="2530" y="3254" type="line"/>
+      <point x="2460" y="3280" type="line"/>
+      <point x="2389" y="3254" type="line"/>
+      <point x="2352" y="3189" type="line"/>
+      <point x="2365" y="3115" type="line"/>
+      <point x="2422" y="3067" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1078.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1133.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1170.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1236.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1261.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Wdieresis</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

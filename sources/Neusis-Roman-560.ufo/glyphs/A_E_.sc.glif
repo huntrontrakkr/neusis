@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE.sc" format="2">
+  <advance width="2511"/>
+  <outline>
+    <contour>
+      <point x="78" y="0" type="curve"/>
+      <point x="465" y="0" type="line"/>
+      <point x="475.159" y="70.026"/>
+      <point x="494.019" y="166.197"/>
+      <point x="589" y="482" type="curve"/>
+      <point x="1308" y="482" type="line"/>
+      <point x="1388.294" y="223.894"/>
+      <point x="1416.867" y="93.978"/>
+      <point x="1432" y="0" type="curve"/>
+      <point x="2391" y="0" type="line"/>
+      <point x="2339" y="300" type="line"/>
+      <point x="1787" y="300" type="line"/>
+      <point x="1750.359" y="381.554"/>
+      <point x="1660.332" y="585.038"/>
+      <point x="1522" y="940" type="curve"/>
+      <point x="2072" y="940" type="line"/>
+      <point x="2125" y="1240" type="line"/>
+      <point x="1414" y="1240" type="line"/>
+      <point x="1319.93" y="1520.416"/>
+      <point x="1266.862" y="1704.304"/>
+      <point x="1230" y="1829" type="curve"/>
+      <point x="2286" y="1829" type="line"/>
+      <point x="2339" y="2129" type="line"/>
+      <point x="1145" y="2129" type="line"/>
+      <point x="815" y="2008" type="line"/>
+      <point x="758.605" y="1705.793"/>
+      <point x="592.934" y="1219.847"/>
+      <point x="512.5" y="998" type="curve" smooth="yes"/>
+      <point x="428.935" y="767.518"/>
+      <point x="245.194" y="288.895"/>
+    </contour>
+    <contour>
+      <point x="695" y="781" type="line"/>
+      <point x="742.941" y="901.309"/>
+      <point x="834.641" y="1129.714"/>
+      <point x="949" y="1329" type="curve"/>
+      <point x="1060.821" y="1132.228"/>
+      <point x="1128.962" y="964.169"/>
+      <point x="1202" y="781" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

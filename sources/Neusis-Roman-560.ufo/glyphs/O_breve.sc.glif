@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obreve.sc" format="2">
+  <advance width="2490"/>
+  <outline>
+    <contour>
+      <point x="1244.884" y="-33" type="curve" smooth="yes"/>
+      <point x="1852.594" y="-33"/>
+      <point x="2325.999" y="468.319"/>
+      <point x="2325.999" y="1064.407" type="curve" smooth="yes"/>
+      <point x="2325.999" y="1659.216"/>
+      <point x="1851.856" y="2162"/>
+      <point x="1245.249" y="2162" type="curve" smooth="yes"/>
+      <point x="638.285" y="2162"/>
+      <point x="164.499" y="1659.665"/>
+      <point x="164.499" y="1064.5" type="curve" smooth="yes"/>
+      <point x="164.499" y="469.206"/>
+      <point x="637.715" y="-33"/>
+    </contour>
+    <contour>
+      <point x="1372" y="235" type="curve" smooth="yes"/>
+      <point x="957.073" y="235"/>
+      <point x="584.371" y="718.799"/>
+      <point x="584.371" y="1227.489" type="curve" smooth="yes"/>
+      <point x="584.371" y="1571.303"/>
+      <point x="783.534" y="1893"/>
+      <point x="1119" y="1893" type="curve" smooth="yes"/>
+      <point x="1533.483" y="1893"/>
+      <point x="1906.062" y="1404.419"/>
+      <point x="1906.062" y="904.572" type="curve" smooth="yes"/>
+      <point x="1906.062" y="533.2"/>
+      <point x="1690.699" y="235"/>
+    </contour>
+    <contour>
+      <point x="875.999" y="2587" type="line"/>
+      <point x="909.223" y="2395.164"/>
+      <point x="1075.829" y="2276"/>
+      <point x="1245.499" y="2276" type="curve" smooth="yes"/>
+      <point x="1414.986" y="2276"/>
+      <point x="1581.519" y="2394.815"/>
+      <point x="1614.999" y="2587" type="curve"/>
+      <point x="1439.237" y="2587" type="line"/>
+      <point x="1386.896" y="2562.722"/>
+      <point x="1300.161" y="2545.75"/>
+      <point x="1245.499" y="2545.75" type="curve" smooth="yes"/>
+      <point x="1180.579" y="2545.75"/>
+      <point x="1104.48" y="2563.025"/>
+      <point x="1051.761" y="2587" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

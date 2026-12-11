@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dcaron" format="2">
+  <advance width="3091"/>
+  <unicode hex="010E"/>
+  <outline>
+    <contour>
+      <point x="236" y="0" type="curve"/>
+      <point x="1466" y="0" type="line" smooth="yes"/>
+      <point x="2292.487" y="0"/>
+      <point x="2922.5" y="664.525"/>
+      <point x="2922.5" y="1433.75" type="curve" smooth="yes"/>
+      <point x="2922.5" y="2202.244"/>
+      <point x="2291.835" y="2868"/>
+      <point x="1466" y="2868" type="curve" smooth="yes"/>
+      <point x="842" y="2868" type="line"/>
+      <point x="217" y="2640" type="line"/>
+      <point x="227.401" y="2587.739"/>
+      <point x="249.395" y="2452.991"/>
+      <point x="262" y="2277" type="curve" smooth="yes"/>
+      <point x="268.234" y="2189.959"/>
+      <point x="307.471" y="1590.983"/>
+      <point x="307.471" y="1092.602" type="curve" smooth="yes"/>
+      <point x="307.471" y="430.805"/>
+      <point x="258.537" y="125.413"/>
+    </contour>
+    <contour>
+      <point x="827" y="2500" type="curve"/>
+      <point x="1356" y="2500" type="line" smooth="yes"/>
+      <point x="1929.874" y="2500"/>
+      <point x="2391.514" y="1918.088"/>
+      <point x="2391.514" y="1308.272" type="curve" smooth="yes"/>
+      <point x="2391.514" y="784.169"/>
+      <point x="2046.922" y="368"/>
+      <point x="1577" y="368" type="curve" smooth="yes"/>
+      <point x="865" y="368" type="line"/>
+      <point x="849.507" y="589.073"/>
+      <point x="828.503" y="955.156"/>
+      <point x="816" y="1295" type="curve" smooth="yes"/>
+      <point x="812.901" y="1379.224"/>
+      <point x="804.714" y="1657.473"/>
+      <point x="804.714" y="1854.143" type="curve" smooth="yes"/>
+      <point x="804.714" y="2152.631"/>
+      <point x="822.702" y="2441.888"/>
+    </contour>
+    <contour>
+      <point x="1060" y="3717" type="curve"/>
+      <point x="952" y="3531" type="line"/>
+      <point x="1194.534" y="3393.998"/>
+      <point x="1413.42" y="3240.654"/>
+      <point x="1619" y="3067" type="curve"/>
+      <point x="1829.818" y="3244.395"/>
+      <point x="2049.681" y="3396.807"/>
+      <point x="2287" y="3531" type="curve"/>
+      <point x="2179" y="3717" type="line"/>
+      <point x="1997.03" y="3622.411"/>
+      <point x="1813.143" y="3542.218"/>
+      <point x="1619" y="3473" type="curve"/>
+      <point x="1426.007" y="3541.978"/>
+      <point x="1242.412" y="3622.061"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1345.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1372.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1400.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1445.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1466.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Dcaron</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

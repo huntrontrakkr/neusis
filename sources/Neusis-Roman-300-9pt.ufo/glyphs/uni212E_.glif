@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni212E" format="2">
+  <advance width="3271"/>
+  <unicode hex="212E"/>
+  <outline>
+    <contour>
+      <point x="3091" y="1377" type="line"/>
+      <point x="3122.672" y="2239.639"/>
+      <point x="2436.238" y="2913"/>
+      <point x="1636.5" y="2913" type="curve" smooth="yes"/>
+      <point x="841.732" y="2913"/>
+      <point x="180" y="2258.739"/>
+      <point x="180" y="1434" type="curve" smooth="yes"/>
+      <point x="180" y="618.454"/>
+      <point x="831.26" y="-45"/>
+      <point x="1636.5" y="-45" type="curve" smooth="yes"/>
+      <point x="2125.852" y="-45"/>
+      <point x="2617.797" y="209.429"/>
+      <point x="2892" y="685" type="curve"/>
+      <point x="2799" y="847" type="line"/>
+      <point x="2739.667" y="744.218"/>
+      <point x="2623.842" y="567.8"/>
+      <point x="2426.603" y="396.901" type="curve" smooth="yes"/>
+      <point x="2344.725" y="325.957"/>
+      <point x="2104.13" y="131"/>
+      <point x="1722" y="131" type="curve" smooth="yes"/>
+      <point x="1159.906" y="131"/>
+      <point x="608.372" y="564.702"/>
+      <point x="471" y="1230" type="curve" smooth="yes"/>
+      <point x="460.414" y="1281.268"/>
+      <point x="457.335" y="1298.876"/>
+      <point x="448" y="1377" type="curve"/>
+    </contour>
+    <contour>
+      <point x="440" y="1492" type="line"/>
+      <point x="440" y="1603.437"/>
+      <point x="440.299" y="1840.769"/>
+      <point x="572.314" y="2111.463" type="curve" smooth="yes"/>
+      <point x="747.017" y="2469.686"/>
+      <point x="1105.687" y="2737"/>
+      <point x="1550" y="2737" type="curve" smooth="yes"/>
+      <point x="2101.121" y="2737"/>
+      <point x="2660.232" y="2311.495"/>
+      <point x="2801" y="1638" type="curve" smooth="yes"/>
+      <point x="2815.662" y="1567.85"/>
+      <point x="2816.204" y="1560.654"/>
+      <point x="2824" y="1492" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1601.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1681.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1698.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>uni212E</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

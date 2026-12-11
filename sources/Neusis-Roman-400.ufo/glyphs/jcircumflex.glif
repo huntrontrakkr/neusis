@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcircumflex" format="2">
+  <advance width="953"/>
+  <unicode hex="0135"/>
+  <outline>
+    <contour>
+      <point x="277" y="1750" type="line"/>
+      <point x="292.797" y="1668.852"/>
+      <point x="303.331" y="1576.064"/>
+      <point x="308" y="1469" type="curve" smooth="yes"/>
+      <point x="320.247" y="1188.139"/>
+      <point x="335.235" y="725.764"/>
+      <point x="335.235" y="284.484" type="curve" smooth="yes"/>
+      <point x="335.235" y="128.006"/>
+      <point x="332.983" y="-21.332"/>
+      <point x="330.23" y="-137.244" type="curve" smooth="yes"/>
+      <point x="326.701" y="-285.808"/>
+      <point x="324.345" y="-361.259"/>
+      <point x="319" y="-472" type="curve" smooth="yes"/>
+      <point x="312.121" y="-614.521"/>
+      <point x="186.724" y="-694.021"/>
+      <point x="86.06" y="-694.021" type="curve" smooth="yes"/>
+      <point x="41.595" y="-694.021"/>
+      <point x="-15.906" y="-679.809"/>
+      <point x="-65" y="-639" type="curve"/>
+      <point x="-172" y="-824" type="line"/>
+      <point x="-57.439" y="-919.508"/>
+      <point x="67.071" y="-938.954"/>
+      <point x="145.571" y="-938.954" type="curve" smooth="yes"/>
+      <point x="415.384" y="-938.954"/>
+      <point x="644.166" y="-716.279"/>
+      <point x="632" y="-428" type="curve" smooth="yes"/>
+      <point x="606.275" y="181.554"/>
+      <point x="597.238" y="704.751"/>
+      <point x="597.238" y="978.011" type="curve" smooth="yes"/>
+      <point x="597.238" y="1594.289"/>
+      <point x="625.656" y="1793.951"/>
+      <point x="641" y="1883" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-95" y="2360" type="curve"/>
+      <point x="-29.058" y="2247" type="line"/>
+      <point x="128.159" y="2343.952"/>
+      <point x="294.019" y="2425.463"/>
+      <point x="476.5" y="2492" type="curve"/>
+      <point x="650.647" y="2428.207"/>
+      <point x="817.343" y="2348.458"/>
+      <point x="982.057" y="2247" type="curve"/>
+      <point x="1047" y="2360" type="line"/>
+      <point x="835.23" y="2466.75"/>
+      <point x="648.307" y="2592.164"/>
+      <point x="476.5" y="2737" type="curve"/>
+      <point x="294.614" y="2584.073"/>
+      <point x="105.681" y="2461.306"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-813.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-798.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-792.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-782.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-762.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>jcircumflex</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

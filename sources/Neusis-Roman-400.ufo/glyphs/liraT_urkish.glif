@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="liraTurkish" format="2">
+  <advance width="2430"/>
+  <unicode hex="20BA"/>
+  <outline>
+    <contour>
+      <point x="2180" y="1750" type="curve"/>
+      <point x="1816" y="1883" type="line"/>
+      <point x="1831.944" y="1796.16"/>
+      <point x="1839" y="1753.546"/>
+      <point x="1839" y="936" type="curve" smooth="yes"/>
+      <point x="1839" y="468.554"/>
+      <point x="1591.371" y="154"/>
+      <point x="1341.5" y="154" type="curve" smooth="yes"/>
+      <point x="1075.638" y="154"/>
+      <point x="843" y="490.286"/>
+      <point x="843" y="936" type="curve" smooth="yes"/>
+      <point x="843" y="1152" type="line"/>
+      <point x="1313" y="1323" type="line"/>
+      <point x="1276" y="1532" type="line"/>
+      <point x="844" y="1374" type="line"/>
+      <point x="844" y="1597" type="line"/>
+      <point x="1313" y="1768" type="line"/>
+      <point x="1276" y="1977" type="line"/>
+      <point x="845" y="1820" type="line"/>
+      <point x="850" y="2753" type="line" smooth="yes"/>
+      <point x="850.102" y="2771.978"/>
+      <point x="851.016" y="2779.466"/>
+      <point x="852" y="2786" type="curve" smooth="yes"/>
+      <point x="866" y="2879" type="line"/>
+      <point x="502" y="2746" type="line"/>
+      <point x="525.009" y="2611.11"/>
+      <point x="536.116" y="2481.077"/>
+      <point x="552" y="1713" type="curve"/>
+      <point x="126" y="1558" type="line"/>
+      <point x="163" y="1349" type="line"/>
+      <point x="555" y="1492" type="line"/>
+      <point x="557" y="1270" type="line"/>
+      <point x="126" y="1113" type="line"/>
+      <point x="163" y="904" type="line"/>
+      <point x="559" y="1048" type="line"/>
+      <point x="559" y="936" type="line" smooth="yes"/>
+      <point x="559" y="602.158"/>
+      <point x="690.793" y="362.265"/>
+      <point x="796.5" y="232" type="curve" smooth="yes"/>
+      <point x="949.772" y="43.119"/>
+      <point x="1152.294" y="-45"/>
+      <point x="1341" y="-45" type="curve" smooth="yes"/>
+      <point x="1498.784" y="-45"/>
+      <point x="1658.209" y="15.288"/>
+      <point x="1788.158" y="129.65" type="curve" smooth="yes"/>
+      <point x="1994.488" y="311.234"/>
+      <point x="2124" y="607.01"/>
+      <point x="2124" y="936" type="curve" smooth="yes"/>
+      <point x="2124" y="1312.2"/>
+      <point x="2159.778" y="1635.238"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1548.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1571.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1594.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1628.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1645.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.liraTurkish</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

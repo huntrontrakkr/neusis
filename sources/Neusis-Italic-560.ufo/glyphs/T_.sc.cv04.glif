@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="T.sc.cv04" format="2">
+  <advance width="1779"/>
+  <outline>
+    <contour>
+      <point x="617" y="0" type="curve"/>
+      <point x="1144" y="0" type="line"/>
+      <point x="1140.86" y="180.085"/>
+      <point x="1181.326" y="625.803"/>
+      <point x="1282" y="1267" type="curve" smooth="yes"/>
+      <point x="1319.098" y="1503.278"/>
+      <point x="1362.406" y="1686.801"/>
+      <point x="1397" y="1829" type="curve"/>
+      <point x="2005" y="1829" type="line"/>
+      <point x="2058" y="2129" type="line"/>
+      <point x="454" y="2129" type="line"/>
+      <point x="507" y="1829" type="line"/>
+      <point x="941" y="1829" type="line"/>
+      <point x="931.428" y="1568.551"/>
+      <point x="858.573" y="1060.998"/>
+      <point x="826" y="865" type="curve" smooth="yes"/>
+      <point x="756.553" y="447.122"/>
+      <point x="683.962" y="184.824"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

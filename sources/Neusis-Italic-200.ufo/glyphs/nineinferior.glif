@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nineinferior" format="2">
+  <advance width="1349"/>
+  <unicode hex="2089"/>
+  <outline>
+    <contour>
+      <point x="1236" y="452.482" type="curve" smooth="yes"/>
+      <point x="1236" y="731.204"/>
+      <point x="1034.44" y="907"/>
+      <point x="795.781" y="907" type="curve" smooth="yes"/>
+      <point x="478.628" y="907"/>
+      <point x="160.599" y="605.555"/>
+      <point x="160.599" y="251.227" type="curve" smooth="yes"/>
+      <point x="160.599" y="-13.622"/>
+      <point x="347.584" y="-202.161"/>
+      <point x="600.819" y="-202.161" type="curve" smooth="yes"/>
+      <point x="829.92" y="-202.161"/>
+      <point x="983.697" y="-52.704"/>
+      <point x="1004.871" y="-38.783" type="curve"/>
+      <point x="807.11" y="-388.249"/>
+      <point x="468.934" y="-623.983"/>
+      <point x="112" y="-687.207" type="curve"/>
+      <point x="112" y="-746" type="line"/>
+      <point x="655.443" y="-655.392"/>
+      <point x="1131.389" y="-191.783"/>
+      <point x="1226.958" y="352.42" type="curve" smooth="yes"/>
+      <point x="1235.429" y="400.656"/>
+      <point x="1236" y="437.935"/>
+    </contour>
+    <contour>
+      <point x="654" y="-142" type="curve" smooth="yes"/>
+      <point x="603.244" y="-141.265"/>
+      <point x="459.138" y="-122.597"/>
+      <point x="359" y="-1" type="curve" smooth="yes"/>
+      <point x="294.737" y="77.034"/>
+      <point x="242.727" y="209.507"/>
+      <point x="259" y="350" type="curve" smooth="yes"/>
+      <point x="295.299" y="663.391"/>
+      <point x="525.648" y="847"/>
+      <point x="743.5" y="847" type="curve" smooth="yes"/>
+      <point x="941.79" y="847"/>
+      <point x="1140" y="679.69"/>
+      <point x="1140" y="402" type="curve" smooth="yes"/>
+      <point x="1140" y="242.016"/>
+      <point x="1074.221" y="77.553"/>
+      <point x="943" y="-30" type="curve" smooth="yes"/>
+      <point x="906.372" y="-60.022"/>
+      <point x="802.863" y="-144.157"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

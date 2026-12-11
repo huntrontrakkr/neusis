@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="q" format="2">
+  <advance width="2124"/>
+  <unicode hex="0071"/>
+  <outline>
+    <contour>
+      <point x="1427" y="-739" type="curve"/>
+      <point x="1932" y="-739" type="line"/>
+      <point x="1914.256" y="-647.215"/>
+      <point x="1900.772" y="-535.889"/>
+      <point x="1893" y="-405" type="curve" smooth="yes"/>
+      <point x="1877.596" y="-145.584"/>
+      <point x="1848.75" y="507.009"/>
+      <point x="1848.75" y="886" type="curve" smooth="yes"/>
+      <point x="1848.75" y="1075.682"/>
+      <point x="1855.919" y="1229.868"/>
+      <point x="1860" y="1318" type="curve"/>
+      <point x="1797.808" y="1424.443"/>
+      <point x="1576.706" y="1917"/>
+      <point x="1039.5" y="1917" type="curve" smooth="yes"/>
+      <point x="562.043" y="1917"/>
+      <point x="166" y="1475.059"/>
+      <point x="166" y="936" type="curve" smooth="yes"/>
+      <point x="166" y="406.475"/>
+      <point x="543.301" y="-55.667"/>
+      <point x="1098" y="-55.667" type="curve" smooth="yes"/>
+      <point x="1312.603" y="-55.667"/>
+      <point x="1419.81" y="10.24"/>
+      <point x="1479" y="60" type="curve"/>
+      <point x="1491.869" y="-5.617"/>
+      <point x="1468.01" y="-506.452"/>
+    </contour>
+    <contour>
+      <point x="1483" y="417" type="curve"/>
+      <point x="1441.623" y="344.759"/>
+      <point x="1344.915" y="224"/>
+      <point x="1199" y="224" type="curve" smooth="yes"/>
+      <point x="874.442" y="224"/>
+      <point x="553.75" y="726.829"/>
+      <point x="553.75" y="1170.852" type="curve" smooth="yes"/>
+      <point x="553.75" y="1396.865"/>
+      <point x="647.323" y="1648"/>
+      <point x="879" y="1648" type="curve" smooth="yes"/>
+      <point x="1069.248" y="1648"/>
+      <point x="1319.487" y="1558.047"/>
+      <point x="1461" y="1312" type="curve"/>
+      <point x="1464.163" y="1215.827"/>
+      <point x="1497.916" y="504.544"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1321.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1313.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1305.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1292.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1285.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1313.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1309.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1305.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1292.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1285.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>q</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

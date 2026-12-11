@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daggerdbl" format="2">
+  <advance width="1533"/>
+  <unicode hex="2021"/>
+  <outline>
+    <contour>
+      <point x="623" y="-739" type="curve"/>
+      <point x="910" y="-739" type="line"/>
+      <point x="892.478" y="-645.165"/>
+      <point x="883.087" y="-552.815"/>
+      <point x="879" y="-458" type="curve" smooth="yes"/>
+      <point x="870.136" y="-252.357"/>
+      <point x="853.207" y="208.007"/>
+      <point x="847" y="650" type="curve"/>
+      <point x="1302" y="650" type="line"/>
+      <point x="1341" y="872" type="line"/>
+      <point x="844" y="872" type="line"/>
+      <point x="844" y="1649" type="line"/>
+      <point x="1302" y="1649" type="line"/>
+      <point x="1341" y="1872" type="line"/>
+      <point x="847" y="1872" type="line"/>
+      <point x="853.252" y="2316.565"/>
+      <point x="870.249" y="2777.259"/>
+      <point x="879" y="2980" type="curve" smooth="yes"/>
+      <point x="883.093" y="3074.815"/>
+      <point x="892.478" y="3167.165"/>
+      <point x="910" y="3261" type="curve"/>
+      <point x="623" y="3261" type="line"/>
+      <point x="630.077" y="3222.205"/>
+      <point x="646.715" y="3120.917"/>
+      <point x="653" y="2980" type="curve" smooth="yes"/>
+      <point x="677.461" y="2431.596"/>
+      <point x="683.299" y="2044.33"/>
+      <point x="686" y="1872" type="curve"/>
+      <point x="191" y="1872" type="line"/>
+      <point x="231" y="1649" type="line"/>
+      <point x="689" y="1649" type="line"/>
+      <point x="689" y="872" type="line"/>
+      <point x="191" y="872" type="line"/>
+      <point x="231" y="650" type="line"/>
+      <point x="686" y="650" type="line"/>
+      <point x="683.289" y="476.76"/>
+      <point x="677.428" y="90.412"/>
+      <point x="653" y="-458" type="curve" smooth="yes"/>
+      <point x="646.722" y="-598.945"/>
+      <point x="630.39" y="-698.581"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>720.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>743.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>766.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>800.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>817.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.daggerdbl</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

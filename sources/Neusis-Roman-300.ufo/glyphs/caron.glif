@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron" format="2">
+  <advance width="1410"/>
+  <unicode hex="02C7"/>
+  <outline>
+    <contour>
+      <point x="218.047" y="2592" type="curve"/>
+      <point x="168" y="2505" type="line"/>
+      <point x="359.255" y="2413.093"/>
+      <point x="536.785" y="2300.104"/>
+      <point x="705.5" y="2159" type="curve"/>
+      <point x="863.954" y="2291.936"/>
+      <point x="1039.375" y="2407.72"/>
+      <point x="1242" y="2505" type="curve"/>
+      <point x="1191.953" y="2592" type="line"/>
+      <point x="1033.152" y="2487.668"/>
+      <point x="872.398" y="2408.308"/>
+      <point x="705.5" y="2347" type="curve"/>
+      <point x="526.981" y="2412.262"/>
+      <point x="367.119" y="2494.126"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>648.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>705.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>763.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>848.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>892.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.caron</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

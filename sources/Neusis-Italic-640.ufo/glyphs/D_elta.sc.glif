@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta.sc" format="2">
+  <advance width="2174"/>
+  <outline>
+    <contour>
+      <point x="179" y="0" type="curve"/>
+      <point x="1995" y="0" type="line"/>
+      <point x="1891.968" y="258.192"/>
+      <point x="1785.325" y="768.87"/>
+      <point x="1731" y="1060" type="curve" smooth="yes"/>
+      <point x="1611.498" y="1700.413"/>
+      <point x="1589.035" y="2019.217"/>
+      <point x="1590" y="2162" type="curve"/>
+      <point x="1293" y="2060" type="line"/>
+      <point x="1234.987" y="1893.808"/>
+      <point x="1096.302" y="1580.841"/>
+      <point x="788.5" y="1009" type="curve" smooth="yes"/>
+      <point x="640.755" y="734.516"/>
+      <point x="368.102" y="249.951"/>
+    </contour>
+    <contour>
+      <point x="609" y="253" type="line"/>
+      <point x="645.526" y="324.147"/>
+      <point x="810.899" y="705.479"/>
+      <point x="1133" y="1222" type="curve" smooth="yes"/>
+      <point x="1214.503" y="1352.698"/>
+      <point x="1268.426" y="1426.089"/>
+      <point x="1294" y="1458" type="curve"/>
+      <point x="1428.706" y="1139.553"/>
+      <point x="1555.727" y="318.2"/>
+      <point x="1554" y="253" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

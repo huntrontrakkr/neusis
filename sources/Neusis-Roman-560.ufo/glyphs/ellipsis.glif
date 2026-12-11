@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis" format="2">
+  <advance width="3293"/>
+  <unicode hex="2026"/>
+  <outline>
+    <contour>
+      <point x="569" y="0" type="line"/>
+      <point x="703" y="113" type="line"/>
+      <point x="734" y="286" type="line"/>
+      <point x="646" y="438" type="line"/>
+      <point x="481" y="498" type="line"/>
+      <point x="316" y="438" type="line"/>
+      <point x="228" y="286" type="line"/>
+      <point x="259" y="113" type="line"/>
+      <point x="393" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1734" y="0" type="line"/>
+      <point x="1869" y="113" type="line"/>
+      <point x="1899" y="286" type="line"/>
+      <point x="1812" y="438" type="line"/>
+      <point x="1646" y="498" type="line"/>
+      <point x="1481" y="438" type="line"/>
+      <point x="1394" y="286" type="line"/>
+      <point x="1424" y="113" type="line"/>
+      <point x="1559" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="2900" y="0" type="line"/>
+      <point x="3034" y="113" type="line"/>
+      <point x="3065" y="286" type="line"/>
+      <point x="2977" y="438" type="line"/>
+      <point x="2812" y="498" type="line"/>
+      <point x="2647" y="438" type="line"/>
+      <point x="2559" y="286" type="line"/>
+      <point x="2590" y="113" type="line"/>
+      <point x="2724" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1014.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1004.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>997.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>979.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>969.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.ellipsis</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

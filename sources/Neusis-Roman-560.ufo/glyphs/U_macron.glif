@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Umacron" format="2">
+  <advance width="2697"/>
+  <unicode hex="016A"/>
+  <outline>
+    <contour>
+      <point x="2531" y="2686" type="curve"/>
+      <point x="2001" y="2879" type="line"/>
+      <point x="2017.485" y="2791.344"/>
+      <point x="2018.702" y="2753.441"/>
+      <point x="2019" y="2736" type="curve" smooth="yes"/>
+      <point x="2029.674" y="2112.093"/>
+      <point x="2034" y="1384.041"/>
+      <point x="2034" y="936" type="curve" smooth="yes"/>
+      <point x="2034" y="514.916"/>
+      <point x="1684.578" y="245"/>
+      <point x="1348.5" y="245" type="curve" smooth="yes"/>
+      <point x="1007.429" y="245"/>
+      <point x="662" y="520.966"/>
+      <point x="662" y="936" type="curve" smooth="yes"/>
+      <point x="662" y="1448.629"/>
+      <point x="666.654" y="2073.239"/>
+      <point x="678" y="2736" type="curve" smooth="yes"/>
+      <point x="678.367" y="2757.422"/>
+      <point x="678.433" y="2784.723"/>
+      <point x="695" y="2879" type="curve"/>
+      <point x="166" y="2686" type="line"/>
+      <point x="185.584" y="2565.231"/>
+      <point x="194.934" y="2507.549"/>
+      <point x="203" y="2380" type="curve" smooth="yes"/>
+      <point x="228.73" y="1973.15"/>
+      <point x="248" y="1445.953"/>
+      <point x="248" y="936" type="curve" smooth="yes"/>
+      <point x="248" y="381.244"/>
+      <point x="752.588" y="-45"/>
+      <point x="1348.5" y="-45" type="curve" smooth="yes"/>
+      <point x="1939.68" y="-45"/>
+      <point x="2448" y="377.044"/>
+      <point x="2448" y="936" type="curve" smooth="yes"/>
+      <point x="2448" y="1571.982"/>
+      <point x="2474.93" y="2078.488"/>
+      <point x="2494" y="2380" type="curve" smooth="yes"/>
+      <point x="2500.479" y="2482.438"/>
+      <point x="2509.608" y="2574.771"/>
+    </contour>
+    <contour>
+      <point x="900" y="3067" type="line"/>
+      <point x="1797" y="3067" type="line"/>
+      <point x="1854" y="3391" type="line"/>
+      <point x="843" y="3391" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1261.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1289.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1315.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1348.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1374.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Umacron</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

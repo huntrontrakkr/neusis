@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="h.subs" format="2">
+  <advance width="1238"/>
+  <outline>
+    <contour>
+      <point x="174" y="-739" type="curve"/>
+      <point x="333" y="-739" type="line"/>
+      <point x="307.325" y="-589.331"/>
+      <point x="305.517" y="95.354"/>
+      <point x="306" y="115" type="curve"/>
+      <point x="364.985" y="220.798"/>
+      <point x="493.406" y="263"/>
+      <point x="595" y="263" type="curve" smooth="yes"/>
+      <point x="702.022" y="263"/>
+      <point x="833.541" y="215.204"/>
+      <point x="888.255" y="105.776" type="curve" smooth="yes"/>
+      <point x="915.823" y="50.64"/>
+      <point x="922.999" y="-44.741"/>
+      <point x="922" y="-316" type="curve" smooth="yes"/>
+      <point x="921.245" y="-521.198"/>
+      <point x="920.726" y="-634.626"/>
+      <point x="904" y="-739" type="curve"/>
+      <point x="1057" y="-739" type="line"/>
+      <point x="1046.666" y="-680.753"/>
+      <point x="1040.249" y="-584.293"/>
+      <point x="1033" y="-158" type="curve" smooth="yes"/>
+      <point x="1032.627" y="-136.085"/>
+      <point x="1032.82" y="-88.047"/>
+      <point x="1044" y="-26" type="curve" smooth="yes"/>
+      <point x="1078.783" y="167.048"/>
+      <point x="887.717" y="344"/>
+      <point x="638" y="344" type="curve" smooth="yes"/>
+      <point x="539.107" y="344"/>
+      <point x="411.285" y="313.449"/>
+      <point x="305" y="221" type="curve"/>
+      <point x="301.859" y="258.158"/>
+      <point x="302.667" y="292.028"/>
+      <point x="302.667" y="437.333" type="curve" smooth="yes"/>
+      <point x="302.667" y="925.206"/>
+      <point x="315.253" y="1050.548"/>
+      <point x="324" y="1104" type="curve"/>
+      <point x="169" y="1048" type="line"/>
+      <point x="185.163" y="958.711"/>
+      <point x="197.083" y="556.396"/>
+      <point x="197.083" y="23.16" type="curve" smooth="yes"/>
+      <point x="197.083" y="-490.577"/>
+      <point x="186.381" y="-659.782"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>596.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>619.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>642.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>676.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>693.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>h.subs</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

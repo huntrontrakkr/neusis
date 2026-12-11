@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni25C7" format="2">
+  <advance width="4198"/>
+  <unicode hex="25C7"/>
+  <outline>
+    <contour>
+      <point x="2099" y="2868" type="line"/>
+      <point x="390" y="1434" type="line"/>
+      <point x="2099" y="0" type="line"/>
+      <point x="3808" y="1434" type="line"/>
+    </contour>
+    <contour>
+      <point x="2099" y="2729" type="line"/>
+      <point x="3642" y="1434" type="line"/>
+      <point x="2099" y="139" type="line"/>
+      <point x="556" y="1434" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

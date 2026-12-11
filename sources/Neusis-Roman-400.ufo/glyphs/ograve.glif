@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ograve" format="2">
+  <advance width="2226"/>
+  <unicode hex="00F2"/>
+  <outline>
+    <contour>
+      <point x="1113" y="-45" type="curve" smooth="yes"/>
+      <point x="1641.466" y="-45"/>
+      <point x="2049" y="409.657"/>
+      <point x="2049" y="935.75" type="curve" smooth="yes"/>
+      <point x="2049" y="1472.728"/>
+      <point x="1629.573" y="1917"/>
+      <point x="1113.5" y="1917" type="curve" smooth="yes"/>
+      <point x="616.738" y="1917"/>
+      <point x="177" y="1499.108"/>
+      <point x="177" y="936" type="curve" smooth="yes"/>
+      <point x="177" y="393.954"/>
+      <point x="597.633" y="-45"/>
+    </contour>
+    <contour>
+      <point x="1218" y="154" type="curve" smooth="yes"/>
+      <point x="822.592" y="154"/>
+      <point x="468.933" y="600.415"/>
+      <point x="468.933" y="1066.227" type="curve" smooth="yes"/>
+      <point x="468.933" y="1412.7"/>
+      <point x="680.346" y="1717"/>
+      <point x="1008" y="1717" type="curve" smooth="yes"/>
+      <point x="1398.451" y="1717"/>
+      <point x="1757.067" y="1275.836"/>
+      <point x="1757.067" y="805.333" type="curve" smooth="yes"/>
+      <point x="1757.067" y="456.116"/>
+      <point x="1543.549" y="154"/>
+    </contour>
+    <contour>
+      <point x="1405" y="2247" type="line"/>
+      <point x="1254.849" y="2437.017"/>
+      <point x="1125.091" y="2629.357"/>
+      <point x="1009" y="2831" type="curve"/>
+      <point x="822" y="2674" type="line"/>
+      <point x="982.271" y="2539.478"/>
+      <point x="1130.662" y="2398.717"/>
+      <point x="1274" y="2247" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1130.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1122.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1113.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1101.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1094.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>ograve</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

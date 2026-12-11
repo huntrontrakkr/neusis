@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="2258"/>
+  <unicode hex="00DE"/>
+  <outline>
+    <contour>
+      <point x="311" y="0" type="curve"/>
+      <point x="648" y="0" type="line"/>
+      <point x="628.412" y="116.563"/>
+      <point x="623.305" y="204.812"/>
+      <point x="622" y="246" type="curve" smooth="yes"/>
+      <point x="608" y="688" type="line"/>
+      <point x="1372" y="688" type="line" smooth="yes"/>
+      <point x="1801.986" y="688"/>
+      <point x="2129.5" y="1035.93"/>
+      <point x="2129.5" y="1433.75" type="curve" smooth="yes"/>
+      <point x="2129.5" y="1819.734"/>
+      <point x="1815.84" y="2179"/>
+      <point x="1372" y="2179" type="curve" smooth="yes"/>
+      <point x="592" y="2179" type="line"/>
+      <point x="595.698" y="2613.621"/>
+      <point x="611.2" y="2765.503"/>
+      <point x="629" y="2879" type="curve"/>
+      <point x="301" y="2759" type="line"/>
+      <point x="307.395" y="2723.536"/>
+      <point x="322.735" y="2632.249"/>
+      <point x="327" y="2513" type="curve" smooth="yes"/>
+      <point x="330.588" y="2412.667"/>
+      <point x="353.2" y="1722.987"/>
+      <point x="353.2" y="1149.6" type="curve" smooth="yes"/>
+      <point x="353.2" y="292.789"/>
+      <point x="327.847" y="98.143"/>
+    </contour>
+    <contour>
+      <point x="590" y="1995" type="curve"/>
+      <point x="1327" y="1995" type="line" smooth="yes"/>
+      <point x="1640.55" y="1995"/>
+      <point x="1877.524" y="1682.718"/>
+      <point x="1877.524" y="1380.859" type="curve" smooth="yes"/>
+      <point x="1877.524" y="1096.615"/>
+      <point x="1680.57" y="872"/>
+      <point x="1417" y="872" type="curve" smooth="yes"/>
+      <point x="603" y="872" type="line"/>
+      <point x="588.925" y="1453.303"/>
+      <point x="588.676" y="1798.98"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1345.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1372.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1400.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1445.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1466.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Thorn</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="2381"/>
+  <unicode hex="00DE"/>
+  <outline>
+    <contour>
+      <point x="236" y="0" type="curve"/>
+      <point x="911" y="0" type="line"/>
+      <point x="878.932" y="171.807"/>
+      <point x="870.14" y="302.206"/>
+      <point x="866" y="363" type="curve" smooth="yes"/>
+      <point x="847" y="642" type="line"/>
+      <point x="1466" y="642" type="line" smooth="yes"/>
+      <point x="1922.443" y="642"/>
+      <point x="2270" y="1011.452"/>
+      <point x="2270" y="1433.75" type="curve" smooth="yes"/>
+      <point x="2270" y="1843.492"/>
+      <point x="1937.16" y="2225"/>
+      <point x="1466" y="2225" type="curve" smooth="yes"/>
+      <point x="812" y="2225" type="line"/>
+      <point x="831.828" y="2631.786"/>
+      <point x="852.061" y="2773.406"/>
+      <point x="873" y="2879" type="curve"/>
+      <point x="217" y="2640" type="line"/>
+      <point x="227.401" y="2587.739"/>
+      <point x="249.395" y="2452.991"/>
+      <point x="262" y="2277" type="curve" smooth="yes"/>
+      <point x="268.234" y="2189.959"/>
+      <point x="307.471" y="1590.983"/>
+      <point x="307.471" y="1092.602" type="curve" smooth="yes"/>
+      <point x="307.471" y="430.805"/>
+      <point x="258.537" y="125.413"/>
+    </contour>
+    <contour>
+      <point x="805" y="1857" type="curve"/>
+      <point x="1366" y="1857" type="line" smooth="yes"/>
+      <point x="1565.448" y="1857"/>
+      <point x="1746.364" y="1548.006"/>
+      <point x="1746.364" y="1277.215" type="curve" smooth="yes"/>
+      <point x="1746.364" y="1143.924"/>
+      <point x="1690.596" y="1010"/>
+      <point x="1567" y="1010" type="curve" smooth="yes"/>
+      <point x="828" y="1010" type="line"/>
+      <point x="810.553" y="1448.35"/>
+      <point x="806.304" y="1709.114"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1345.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1372.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1400.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1445.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1466.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Thorn</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

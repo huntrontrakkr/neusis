@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk" format="2">
+  <advance width="1562"/>
+  <unicode hex="002A"/>
+  <outline>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="881" y="2913" type="line"/>
+      <point x="681" y="2913" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="494" y="2844" type="line"/>
+      <point x="341" y="2716" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="241" y="2543" type="line"/>
+      <point x="206" y="2347" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="241" y="2150" type="line"/>
+      <point x="341" y="1977" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="494" y="1849" type="line"/>
+      <point x="681" y="1780" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="881" y="1780" type="line"/>
+      <point x="1069" y="1849" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="1222" y="1977" type="line"/>
+      <point x="1321" y="2150" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="1356" y="2347" type="line"/>
+      <point x="1321" y="2543" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="2347" type="line"/>
+      <point x="1222" y="2716" type="line"/>
+      <point x="1069" y="2844" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>794.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>785.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>777.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>763.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>755.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.asterisk</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

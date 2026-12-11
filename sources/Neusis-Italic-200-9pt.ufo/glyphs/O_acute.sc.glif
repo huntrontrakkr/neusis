@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oacute.sc" format="2">
+  <advance width="2484"/>
+  <outline>
+    <contour>
+      <point x="1222.008" y="-33" type="curve" smooth="yes"/>
+      <point x="1895.047" y="-33"/>
+      <point x="2513.516" y="585.152"/>
+      <point x="2513.516" y="1258.107" type="curve" smooth="yes"/>
+      <point x="2513.516" y="1783.372"/>
+      <point x="2129.375" y="2162"/>
+      <point x="1609.45" y="2162" type="curve" smooth="yes"/>
+      <point x="940.595" y="2162"/>
+      <point x="317.942" y="1546.663"/>
+      <point x="317.942" y="870.893" type="curve" smooth="yes"/>
+      <point x="317.942" y="348.199"/>
+      <point x="699.206" y="-33"/>
+    </contour>
+    <contour>
+      <point x="1324" y="119" type="curve" smooth="yes"/>
+      <point x="862.393" y="119"/>
+      <point x="515.484" y="494.415"/>
+      <point x="515.484" y="966.984" type="curve" smooth="yes"/>
+      <point x="515.484" y="1524.431"/>
+      <point x="978.743" y="2009"/>
+      <point x="1508" y="2009" type="curve" smooth="yes"/>
+      <point x="1970.025" y="2009"/>
+      <point x="2317.059" y="1634.668"/>
+      <point x="2317.059" y="1166.111" type="curve" smooth="yes"/>
+      <point x="2317.059" y="618.967"/>
+      <point x="1867.646" y="119"/>
+    </contour>
+    <contour>
+      <point x="1516" y="2311" type="line"/>
+      <point x="1611.528" y="2395.691"/>
+      <point x="1737.713" y="2500.281"/>
+      <point x="1912" y="2629.273" type="curve"/>
+      <point x="1790" y="2749" type="line"/>
+      <point x="1660.494" y="2579.619"/>
+      <point x="1533.537" y="2432.333"/>
+      <point x="1416" y="2311" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

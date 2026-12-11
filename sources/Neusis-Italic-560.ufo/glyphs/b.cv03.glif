@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="b.cv03" format="2">
+  <advance width="2095"/>
+  <outline>
+    <contour>
+      <point x="847" y="1538" type="curve"/>
+      <point x="904" y="1896" type="line" smooth="yes"/>
+      <point x="949.506" y="2181.812"/>
+      <point x="1078.321" y="2898.046"/>
+      <point x="1210" y="3261" type="curve"/>
+      <point x="686" y="3070" type="line"/>
+      <point x="688.104" y="2930.88"/>
+      <point x="675.815" y="2818.03"/>
+      <point x="666" y="2734" type="curve" smooth="yes"/>
+      <point x="606.884" y="2227.903"/>
+      <point x="506.894" y="1452.856"/>
+      <point x="322" y="611" type="curve" smooth="yes"/>
+      <point x="304.521" y="531.415"/>
+      <point x="318.416" y="460.622"/>
+      <point x="364" y="394" type="curve" smooth="yes"/>
+      <point x="578.348" y="80.726"/>
+      <point x="818.086" y="-45"/>
+      <point x="1067" y="-45" type="curve" smooth="yes"/>
+      <point x="1625.992" y="-45"/>
+      <point x="2130.062" y="532.611"/>
+      <point x="2130.062" y="1127.928" type="curve" smooth="yes"/>
+      <point x="2130.062" y="1593.621"/>
+      <point x="1817.638" y="1917"/>
+      <point x="1413" y="1917" type="curve" smooth="yes"/>
+      <point x="1171.829" y="1917"/>
+      <point x="1120.351" y="1768.879"/>
+    </contour>
+    <contour>
+      <point x="864" y="1378" type="line"/>
+      <point x="941.141" y="1510.449"/>
+      <point x="1092.24" y="1621"/>
+      <point x="1270" y="1621" type="curve" smooth="yes"/>
+      <point x="1379.413" y="1621"/>
+      <point x="1480.251" y="1586.753"/>
+      <point x="1546.244" y="1529.86" type="curve" smooth="yes"/>
+      <point x="1664.579" y="1427.843"/>
+      <point x="1785" y="1228.286"/>
+      <point x="1785" y="944.5" type="curve" smooth="yes"/>
+      <point x="1785" y="567.458"/>
+      <point x="1551.732" y="224"/>
+      <point x="1233" y="224" type="curve" smooth="yes"/>
+      <point x="1068.511" y="224"/>
+      <point x="843.011" y="300.725"/>
+      <point x="714" y="524" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1022.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1066.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1106.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1152.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1182.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1066.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1085.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1105.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1152.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1182.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/b.classic.italic</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

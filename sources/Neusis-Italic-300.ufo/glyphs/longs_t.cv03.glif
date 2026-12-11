@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="longs_t.cv03" format="2">
+  <advance width="2561"/>
+  <outline>
+    <contour>
+      <point x="468" y="0" type="curve"/>
+      <point x="755" y="0" type="line"/>
+      <point x="753.779" y="72.607"/>
+      <point x="758.976" y="121.09"/>
+      <point x="764" y="152" type="curve" smooth="yes"/>
+      <point x="880.152" y="866.646"/>
+      <point x="965.661" y="1354.235"/>
+      <point x="1205" y="2713" type="curve" smooth="yes"/>
+      <point x="1267.526" y="3067.971"/>
+      <point x="1575.689" y="3234"/>
+      <point x="1826" y="3234" type="curve" smooth="yes"/>
+      <point x="2072.374" y="3234"/>
+      <point x="2240.944" y="3012.608"/>
+      <point x="2201" y="2787" type="curve" smooth="yes"/>
+      <point x="2039" y="1872" type="line"/>
+      <point x="1683" y="1872" type="line"/>
+      <point x="1713" y="1701" type="line"/>
+      <point x="2009" y="1701" type="line"/>
+      <point x="1788" y="448" type="line" smooth="yes"/>
+      <point x="1785.101" y="431.566"/>
+      <point x="1781.795" y="405.868"/>
+      <point x="1781.795" y="376.446" type="curve" smooth="yes"/>
+      <point x="1781.795" y="146.945"/>
+      <point x="1968.355" y="-45.051"/>
+      <point x="2203.195" y="-45.051" type="curve" smooth="yes"/>
+      <point x="2262.021" y="-45.051"/>
+      <point x="2371.121" y="-31.343"/>
+      <point x="2473" y="53" type="curve"/>
+      <point x="2390" y="197" type="line"/>
+      <point x="2341.764" y="156.342"/>
+      <point x="2285.139" y="142.182"/>
+      <point x="2239.438" y="142.182" type="curve" smooth="yes"/>
+      <point x="2087.973" y="142.182"/>
+      <point x="1983.739" y="280.273"/>
+      <point x="2008" y="418" type="curve" smooth="yes"/>
+      <point x="2234" y="1701" type="line"/>
+      <point x="2734" y="1701" type="line"/>
+      <point x="2764" y="1872" type="line"/>
+      <point x="2264" y="1872" type="line"/>
+      <point x="2420" y="2752" type="line" smooth="yes"/>
+      <point x="2424.477" y="2777.257"/>
+      <point x="2428.877" y="2815.098"/>
+      <point x="2428.877" y="2855.562" type="curve" smooth="yes"/>
+      <point x="2428.877" y="3167.791"/>
+      <point x="2179.148" y="3461"/>
+      <point x="1826" y="3461" type="curve" smooth="yes"/>
+      <point x="1448.523" y="3461"/>
+      <point x="1060.855" y="3196.822"/>
+      <point x="982" y="2752" type="curve" smooth="yes"/>
+      <point x="826" y="1872" type="line"/>
+      <point x="451" y="1872" type="line"/>
+      <point x="481" y="1701" type="line"/>
+      <point x="796" y="1701" type="line"/>
+      <point x="755.443" y="1474.156"/>
+      <point x="654.985" y="901.454"/>
+      <point x="511" y="146" type="curve" smooth="yes"/>
+      <point x="507.299" y="126.58"/>
+      <point x="497.736" y="81.017"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>640.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>640.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>640.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>640.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>640.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/extended/classic/longs_t</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

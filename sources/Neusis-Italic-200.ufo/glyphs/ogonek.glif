@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="907"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="425" y="27" type="line"/>
+      <point x="234" y="-229" type="line" smooth="yes"/>
+      <point x="170.612" y="-313.959"/>
+      <point x="165" y="-419.852"/>
+      <point x="165" y="-451.5" type="curve" smooth="yes"/>
+      <point x="165" y="-558.582"/>
+      <point x="234.932" y="-763"/>
+      <point x="481" y="-763" type="curve" smooth="yes"/>
+      <point x="541.254" y="-763"/>
+      <point x="635.994" y="-748.142"/>
+      <point x="737" y="-675" type="curve"/>
+      <point x="665" y="-647" type="line"/>
+      <point x="482.258" y="-788.255"/>
+      <point x="267.464" y="-688.174"/>
+      <point x="265" y="-452" type="curve" smooth="yes"/>
+      <point x="263.856" y="-342.309"/>
+      <point x="315.199" y="-253.27"/>
+      <point x="350" y="-207" type="curve" smooth="yes"/>
+      <point x="526" y="27" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

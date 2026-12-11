@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0323" format="2">
+  <unicode hex="0323"/>
+  <outline>
+    <contour>
+      <point x="-11" y="-275" type="line"/>
+      <point x="29" y="-242" type="line"/>
+      <point x="37" y="-192" type="line"/>
+      <point x="12" y="-148" type="line"/>
+      <point x="-36" y="-130" type="line"/>
+      <point x="-84" y="-148" type="line"/>
+      <point x="-109" y="-192" type="line"/>
+      <point x="-100" y="-242" type="line"/>
+      <point x="-62" y="-275" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

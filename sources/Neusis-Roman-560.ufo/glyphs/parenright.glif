@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="1165"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="379" y="-739" type="line"/>
+      <point x="820.718" y="25.695"/>
+      <point x="915.75" y="767.13"/>
+      <point x="915.75" y="1261" type="curve" smooth="yes"/>
+      <point x="915.75" y="1754.87"/>
+      <point x="820.718" y="2496.305"/>
+      <point x="379" y="3261" type="curve"/>
+      <point x="110" y="3261" type="line"/>
+      <point x="551.568" y="2496.7"/>
+      <point x="646.75" y="1755.411"/>
+      <point x="646.75" y="1261" type="curve" smooth="yes"/>
+      <point x="646.75" y="766.589"/>
+      <point x="551.568" y="25.3"/>
+      <point x="110" y="-739" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>235.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>277.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>318.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>379.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>412.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.parenright</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

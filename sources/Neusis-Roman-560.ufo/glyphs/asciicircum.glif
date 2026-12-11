@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="1813"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="225" y="1985" type="curve"/>
+      <point x="360" y="1872" type="line"/>
+      <point x="462.738" y="1992.514"/>
+      <point x="652.209" y="2191.417"/>
+      <point x="907" y="2407" type="curve"/>
+      <point x="1195.261" y="2155.943"/>
+      <point x="1320.87" y="2019.835"/>
+      <point x="1454" y="1872" type="curve"/>
+      <point x="1588" y="1985" type="line"/>
+      <point x="1249.485" y="2393.337"/>
+      <point x="1004.651" y="2739.957"/>
+      <point x="907" y="2913" type="curve"/>
+      <point x="737.368" y="2618.741"/>
+      <point x="436.393" y="2240.74"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>943.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>933.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>922.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>907.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>897.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.asciicircum</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

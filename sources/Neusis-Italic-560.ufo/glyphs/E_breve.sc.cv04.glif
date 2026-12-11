@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ebreve.sc.cv04" format="2">
+  <advance width="1695"/>
+  <outline>
+    <contour>
+      <point x="137" y="0" type="curve"/>
+      <point x="1596" y="0" type="line"/>
+      <point x="1543" y="300" type="line"/>
+      <point x="680" y="300" type="line"/>
+      <point x="687.312" y="381.701"/>
+      <point x="714.477" y="635.668"/>
+      <point x="755" y="940" type="curve"/>
+      <point x="1469" y="940" type="line"/>
+      <point x="1521" y="1240" type="line"/>
+      <point x="798" y="1240" type="line"/>
+      <point x="848.182" y="1523.354"/>
+      <point x="886.034" y="1704.343"/>
+      <point x="917" y="1829" type="curve"/>
+      <point x="1813" y="1829" type="line"/>
+      <point x="1866" y="2129" type="line"/>
+      <point x="988" y="2129" type="line"/>
+      <point x="464" y="1937" type="line"/>
+      <point x="463.717" y="1597.761"/>
+      <point x="378.739" y="1063.71"/>
+      <point x="346" y="865" type="curve" smooth="yes"/>
+      <point x="317.566" y="692.423"/>
+      <point x="252.258" y="317.251"/>
+    </contour>
+    <contour>
+      <point x="946" y="2587" type="line"/>
+      <point x="946" y="2398.057"/>
+      <point x="1090.979" y="2277"/>
+      <point x="1260.574" y="2277" type="curve" smooth="yes"/>
+      <point x="1428.995" y="2277"/>
+      <point x="1619.312" y="2396.931"/>
+      <point x="1685" y="2587" type="curve"/>
+      <point x="1509.237" y="2587" type="line"/>
+      <point x="1472.341" y="2569.283"/>
+      <point x="1385.579" y="2545.135"/>
+      <point x="1308.509" y="2545.135" type="curve" smooth="yes"/>
+      <point x="1252.561" y="2545.135"/>
+      <point x="1164.772" y="2563.311"/>
+      <point x="1121.762" y="2587" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

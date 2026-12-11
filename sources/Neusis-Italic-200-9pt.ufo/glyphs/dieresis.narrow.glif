@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis.narrow" format="2">
+  <outline>
+    <contour>
+      <point x="-170" y="0" type="line"/>
+      <point x="-93" y="64" type="line"/>
+      <point x="-76" y="163" type="line"/>
+      <point x="-126" y="249" type="line"/>
+      <point x="-220" y="283" type="line"/>
+      <point x="-313" y="249" type="line"/>
+      <point x="-364" y="163" type="line"/>
+      <point x="-346" y="64" type="line"/>
+      <point x="-269" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="318" y="0" type="line"/>
+      <point x="394" y="64" type="line"/>
+      <point x="411" y="163" type="line"/>
+      <point x="362" y="249" type="line"/>
+      <point x="268" y="283" type="line"/>
+      <point x="174" y="249" type="line"/>
+      <point x="124" y="163" type="line"/>
+      <point x="142" y="64" type="line"/>
+      <point x="218" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

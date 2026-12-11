@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.dnom" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="1212.999" y="1092.335" type="curve" smooth="yes"/>
+      <point x="1212.999" y="1429.129"/>
+      <point x="947.51" y="1646"/>
+      <point x="684.749" y="1646" type="curve" smooth="yes"/>
+      <point x="388.182" y="1646"/>
+      <point x="155.499" y="1390.491"/>
+      <point x="155.499" y="1092.335" type="curve" smooth="yes"/>
+      <point x="155.499" y="786.858"/>
+      <point x="396.863" y="537.671"/>
+      <point x="684.749" y="537.671" type="curve" smooth="yes"/>
+      <point x="797.275" y="537.671"/>
+      <point x="874.135" y="573.134"/>
+      <point x="885.154" y="579.645" type="curve"/>
+      <point x="761.009" y="349.395"/>
+      <point x="541.822" y="183.199"/>
+      <point x="267.446" y="134.915" type="curve"/>
+      <point x="292.435" y="-6" type="line"/>
+      <point x="863.285" y="97.508"/>
+      <point x="1212.999" y="588.034"/>
+    </contour>
+    <contour>
+      <point x="758" y="680" type="curve" smooth="yes"/>
+      <point x="556.727" y="680"/>
+      <point x="371.889" y="941.225"/>
+      <point x="371.889" y="1191.383" type="curve" smooth="yes"/>
+      <point x="371.889" y="1353.307"/>
+      <point x="459.728" y="1503"/>
+      <point x="611" y="1503" type="curve" smooth="yes"/>
+      <point x="813.175" y="1503"/>
+      <point x="997.111" y="1242.459"/>
+      <point x="997.111" y="992.617" type="curve" smooth="yes"/>
+      <point x="997.111" y="833.19"/>
+      <point x="910.706" y="680"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>685.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>nine.dnom</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

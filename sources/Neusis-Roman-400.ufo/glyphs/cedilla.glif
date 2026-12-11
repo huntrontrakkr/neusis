@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="1394"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="647" y="100" type="line"/>
+      <point x="573" y="-319" type="line"/>
+      <point x="689" y="-416" type="line"/>
+      <point x="713.623" y="-372.96"/>
+      <point x="765.84" y="-333"/>
+      <point x="832.5" y="-333" type="curve" smooth="yes"/>
+      <point x="921.19" y="-333"/>
+      <point x="987" y="-404.671"/>
+      <point x="987" y="-481.5" type="curve" smooth="yes"/>
+      <point x="987" y="-556.27"/>
+      <point x="924.199" y="-639"/>
+      <point x="822.5" y="-639" type="curve" smooth="yes"/>
+      <point x="769.311" y="-639"/>
+      <point x="697.931" y="-602.959"/>
+      <point x="648" y="-561" type="curve"/>
+      <point x="629" y="-669" type="line"/>
+      <point x="696.777" y="-726.61"/>
+      <point x="774.312" y="-739"/>
+      <point x="827" y="-739" type="curve" smooth="yes"/>
+      <point x="994.619" y="-739"/>
+      <point x="1114.5" y="-614.529"/>
+      <point x="1114.5" y="-486.25" type="curve" smooth="yes"/>
+      <point x="1114.5" y="-430.176"/>
+      <point x="1091.353" y="-334.418"/>
+      <point x="983.5" y="-274.5" type="curve" smooth="yes"/>
+      <point x="845.315" y="-197.731"/>
+      <point x="727.68" y="-250.687"/>
+      <point x="717" y="-253" type="curve"/>
+      <point x="780" y="100" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>651.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>674.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>697.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>731.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>748.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.cedilla</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rupeeIndian" format="2">
+  <advance width="1427"/>
+  <unicode hex="20B9"/>
+  <outline>
+    <contour>
+      <point x="144" y="2423" type="line"/>
+      <point x="144" y="2305" type="line"/>
+      <point x="809" y="2305" type="line" smooth="yes"/>
+      <point x="1066.373" y="2305"/>
+      <point x="1220" y="2091.312"/>
+      <point x="1220" y="1868" type="curve" smooth="yes"/>
+      <point x="1220" y="1709.875"/>
+      <point x="1148.346" y="1577.777"/>
+      <point x="1077.639" y="1493.014" type="curve" smooth="yes"/>
+      <point x="990.084" y="1388.054"/>
+      <point x="831.46" y="1300"/>
+      <point x="684" y="1300" type="curve" smooth="yes"/>
+      <point x="-54" y="1300" type="line"/>
+      <point x="-54" y="1182" type="line"/>
+      <point x="-15.959" y="1144.547"/>
+      <point x="67.202" y="1052.05"/>
+      <point x="363.976" y="601.727" type="curve" smooth="yes"/>
+      <point x="669.378" y="138.314"/>
+      <point x="714.107" y="42.891"/>
+      <point x="730" y="0" type="curve"/>
+      <point x="983" y="0" type="line"/>
+      <point x="830.501" y="153.64"/>
+      <point x="286.764" y="977.037"/>
+      <point x="199" y="1182" type="curve"/>
+      <point x="629.414" y="1182.798"/>
+      <point x="855.225" y="1138.328"/>
+      <point x="1118.5" y="1366.5" type="curve" smooth="yes"/>
+      <point x="1273.227" y="1500.596"/>
+      <point x="1386" y="1697.594"/>
+      <point x="1386" y="1908" type="curve" smooth="yes"/>
+      <point x="1386" y="2189.813"/>
+      <point x="1176.072" y="2423"/>
+      <point x="856" y="2423" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="223" y="2868" type="line"/>
+      <point x="223" y="2749" type="line"/>
+      <point x="1523" y="2749" type="line"/>
+      <point x="1565" y="2868" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

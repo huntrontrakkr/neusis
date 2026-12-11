@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni212E" format="2">
+  <advance width="3294"/>
+  <unicode hex="212E"/>
+  <outline>
+    <contour>
+      <point x="3102" y="1369" type="line"/>
+      <point x="3138.755" y="2235.854"/>
+      <point x="2449.823" y="2913"/>
+      <point x="1647.5" y="2913" type="curve" smooth="yes"/>
+      <point x="852.732" y="2913"/>
+      <point x="191" y="2258.739"/>
+      <point x="191" y="1434" type="curve" smooth="yes"/>
+      <point x="191" y="618.454"/>
+      <point x="842.26" y="-45"/>
+      <point x="1647.5" y="-45" type="curve" smooth="yes"/>
+      <point x="2136.852" y="-45"/>
+      <point x="2628.797" y="209.429"/>
+      <point x="2903" y="685" type="curve"/>
+      <point x="2797" y="870" type="line"/>
+      <point x="2736.001" y="764.341"/>
+      <point x="2617.272" y="582.581"/>
+      <point x="2414.153" y="407.302" type="curve" smooth="yes"/>
+      <point x="2336.23" y="340.059"/>
+      <point x="2108.045" y="154"/>
+      <point x="1745" y="154" type="curve" smooth="yes"/>
+      <point x="1206.431" y="154"/>
+      <point x="669.875" y="571.469"/>
+      <point x="524" y="1228" type="curve" smooth="yes"/>
+      <point x="513.085" y="1277.125"/>
+      <point x="509.979" y="1294.028"/>
+      <point x="500" y="1369" type="curve"/>
+    </contour>
+    <contour>
+      <point x="490" y="1499" type="line"/>
+      <point x="489.565" y="1609.718"/>
+      <point x="487.734" y="1846.104"/>
+      <point x="619.041" y="2114.983" type="curve" smooth="yes"/>
+      <point x="785.769" y="2456.393"/>
+      <point x="1126.432" y="2713"/>
+      <point x="1550" y="2713" type="curve" smooth="yes"/>
+      <point x="2072.716" y="2713"/>
+      <point x="2622.594" y="2304.766"/>
+      <point x="2770" y="1640" type="curve" smooth="yes"/>
+      <point x="2785.013" y="1572.293"/>
+      <point x="2785.636" y="1565.339"/>
+      <point x="2794" y="1499" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1601.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1681.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1698.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>uni212E</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

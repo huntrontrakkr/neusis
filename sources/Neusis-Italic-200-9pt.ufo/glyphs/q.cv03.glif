@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="q.cv03" format="2">
+  <advance width="2032"/>
+  <outline>
+    <contour>
+      <point x="1617" y="290" type="curve"/>
+      <point x="1468.508" y="-572.146"/>
+      <point x="1423.728" y="-678.744"/>
+      <point x="1400" y="-739" type="curve"/>
+      <point x="1698" y="-631" type="line"/>
+      <point x="1698.475" y="-532.334"/>
+      <point x="1704.189" y="-467.379"/>
+      <point x="1714" y="-398" type="curve" smooth="yes"/>
+      <point x="1727.962" y="-299.27"/>
+      <point x="1861.534" y="655.075"/>
+      <point x="2026" y="1456" type="curve" smooth="yes"/>
+      <point x="2030.554" y="1478.179"/>
+      <point x="2029.476" y="1489.134"/>
+      <point x="2015" y="1510" type="curve" smooth="yes"/>
+      <point x="1851.868" y="1745.134"/>
+      <point x="1633.664" y="1917"/>
+      <point x="1341" y="1917" type="curve" smooth="yes"/>
+      <point x="770.359" y="1917"/>
+      <point x="278.371" y="1323.449"/>
+      <point x="278.371" y="739.407" type="curve" smooth="yes"/>
+      <point x="278.371" y="281.958"/>
+      <point x="584.973" y="-45"/>
+      <point x="995" y="-45" type="curve" smooth="yes"/>
+      <point x="1198.034" y="-45"/>
+      <point x="1312.793" y="35.416"/>
+    </contour>
+    <contour>
+      <point x="1612" y="421" type="line"/>
+      <point x="1504.016" y="258.31"/>
+      <point x="1282.447" y="155"/>
+      <point x="1078" y="155" type="curve" smooth="yes"/>
+      <point x="957.389" y="155"/>
+      <point x="815.887" y="192.24"/>
+      <point x="698.915" y="295.14" type="curve" smooth="yes"/>
+      <point x="561.142" y="416.338"/>
+      <point x="470.481" y="616.346"/>
+      <point x="470.481" y="835.909" type="curve" smooth="yes"/>
+      <point x="470.481" y="1310.248"/>
+      <point x="837.618" y="1717"/>
+      <point x="1257" y="1717" type="curve" smooth="yes"/>
+      <point x="1431.706" y="1717"/>
+      <point x="1656.426" y="1635.786"/>
+      <point x="1787" y="1412" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/q.classic.italic</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

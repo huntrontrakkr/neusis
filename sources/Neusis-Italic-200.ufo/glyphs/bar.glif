@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar" format="2">
+  <advance width="843"/>
+  <unicode hex="007C"/>
+  <outline>
+    <contour>
+      <point x="-7" y="-739" type="curve"/>
+      <point x="146" y="-739" type="line"/>
+      <point x="146.13" y="-713.405"/>
+      <point x="146.345" y="-648.174"/>
+      <point x="159" y="-566" type="curve" smooth="yes"/>
+      <point x="347.237" y="656.323"/>
+      <point x="560.453" y="1875.256"/>
+      <point x="803" y="3088" type="curve" smooth="yes"/>
+      <point x="813.437" y="3140.185"/>
+      <point x="829.12" y="3202.226"/>
+      <point x="851" y="3261" type="curve"/>
+      <point x="698" y="3261" type="line"/>
+      <point x="700.737" y="3230.105"/>
+      <point x="696.661" y="3164.868"/>
+      <point x="685" y="3088" type="curve" smooth="yes"/>
+      <point x="582.337" y="2411.249"/>
+      <point x="370.69" y="1104.204"/>
+      <point x="40" y="-566" type="curve" smooth="yes"/>
+      <point x="34.197" y="-595.308"/>
+      <point x="21.728" y="-653.074"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

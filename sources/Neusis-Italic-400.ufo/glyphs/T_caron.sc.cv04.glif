@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron.sc.cv04" format="2">
+  <advance width="1791"/>
+  <outline>
+    <contour>
+      <point x="685" y="0" type="curve"/>
+      <point x="1077" y="0" type="line"/>
+      <point x="1076.419" y="180.124"/>
+      <point x="1128.518" y="624.366"/>
+      <point x="1233" y="1265" type="curve" smooth="yes"/>
+      <point x="1276.868" y="1533.978"/>
+      <point x="1322.35" y="1743.783"/>
+      <point x="1361" y="1906" type="curve"/>
+      <point x="2019" y="1906" type="line"/>
+      <point x="2058" y="2129" type="line"/>
+      <point x="454" y="2129" type="line"/>
+      <point x="493" y="1906" type="line"/>
+      <point x="1023" y="1906" type="line"/>
+      <point x="1013.548" y="1670.931"/>
+      <point x="918.971" y="1069.233"/>
+      <point x="889" y="892" type="curve" smooth="yes"/>
+      <point x="816.372" y="462.521"/>
+      <point x="751.523" y="190.874"/>
+    </contour>
+    <contour>
+      <point x="961" y="2704" type="curve"/>
+      <point x="876" y="2591" type="line"/>
+      <point x="1065.357" y="2477.803"/>
+      <point x="1197.041" y="2362.207"/>
+      <point x="1283" y="2277" type="curve"/>
+      <point x="1456.128" y="2403.417"/>
+      <point x="1631.595" y="2508.444"/>
+      <point x="1800" y="2591" type="curve"/>
+      <point x="1755" y="2704" type="line"/>
+      <point x="1600.661" y="2624.741"/>
+      <point x="1453.863" y="2566.768"/>
+      <point x="1326" y="2522" type="curve"/>
+      <point x="1163.87" y="2584.815"/>
+      <point x="1042.413" y="2653.439"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daggerdbl" format="2">
+  <advance width="1635"/>
+  <unicode hex="2021"/>
+  <outline>
+    <contour>
+      <point x="215" y="-739" type="curve"/>
+      <point x="655" y="-739" type="line"/>
+      <point x="652.767" y="-605.347"/>
+      <point x="661.459" y="-508.657"/>
+      <point x="675" y="-385" type="curve" smooth="yes"/>
+      <point x="698.112" y="-173.949"/>
+      <point x="748.43" y="203.104"/>
+      <point x="810" y="650" type="curve"/>
+      <point x="1195" y="650" type="line"/>
+      <point x="1315" y="991" type="line"/>
+      <point x="864" y="991" type="line"/>
+      <point x="934" y="1396" type="line" smooth="yes"/>
+      <point x="959" y="1531" type="line"/>
+      <point x="1350" y="1531" type="line"/>
+      <point x="1470" y="1872" type="line"/>
+      <point x="1025" y="1872" type="line"/>
+      <point x="1049.308" y="1989.041"/>
+      <point x="1129.622" y="2387.576"/>
+      <point x="1255" y="2907" type="curve" smooth="yes"/>
+      <point x="1280.532" y="3012.777"/>
+      <point x="1320.136" y="3146.185"/>
+      <point x="1361" y="3261" type="curve"/>
+      <point x="920" y="3261" type="line"/>
+      <point x="921.172" y="3217.802"/>
+      <point x="920.725" y="3087.651"/>
+      <point x="901" y="2907" type="curve" smooth="yes"/>
+      <point x="843.905" y="2384.11"/>
+      <point x="783.017" y="1996.762"/>
+      <point x="765" y="1872" type="curve"/>
+      <point x="320" y="1872" type="line"/>
+      <point x="320" y="1531" type="line"/>
+      <point x="711" y="1531" type="line"/>
+      <point x="641" y="1126" type="line" smooth="yes"/>
+      <point x="616" y="991" type="line"/>
+      <point x="165" y="991" type="line"/>
+      <point x="165" y="650" type="line"/>
+      <point x="550" y="650" type="line"/>
+      <point x="365.585" y="-262.981"/>
+      <point x="274.585" y="-572.472"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

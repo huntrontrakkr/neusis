@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccircumflex.sc" format="2">
+  <advance width="2309"/>
+  <outline>
+    <contour>
+      <point x="2392" y="1732" type="line"/>
+      <point x="2209.413" y="2042.891"/>
+      <point x="1895.878" y="2162"/>
+      <point x="1610" y="2162" type="curve" smooth="yes"/>
+      <point x="923.262" y="2162"/>
+      <point x="317.941" y="1530.614"/>
+      <point x="317.941" y="868.062" type="curve" smooth="yes"/>
+      <point x="317.941" y="361.942"/>
+      <point x="688.772" y="-33"/>
+      <point x="1222" y="-33" type="curve" smooth="yes"/>
+      <point x="1624.795" y="-33"/>
+      <point x="2083.486" y="200.403"/>
+      <point x="2344" y="650" type="curve"/>
+      <point x="2279" y="762" type="line"/>
+      <point x="2061.262" y="382.56"/>
+      <point x="1707.368" y="119"/>
+      <point x="1324" y="119" type="curve" smooth="yes"/>
+      <point x="862.393" y="119"/>
+      <point x="515.484" y="494.415"/>
+      <point x="515.484" y="966.984" type="curve" smooth="yes"/>
+      <point x="515.484" y="1524.431"/>
+      <point x="978.743" y="2009"/>
+      <point x="1508" y="2009" type="curve" smooth="yes"/>
+      <point x="1924.386" y="2009"/>
+      <point x="2207.831" y="1693.089"/>
+      <point x="2247" y="1481" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1184" y="2396.768" type="curve"/>
+      <point x="1219" y="2311" type="line"/>
+      <point x="1359.683" y="2389.318"/>
+      <point x="1501.38" y="2448.362"/>
+      <point x="1628" y="2492.508" type="curve"/>
+      <point x="1774.595" y="2435.628"/>
+      <point x="1889.511" y="2367.126"/>
+      <point x="1973" y="2311" type="curve"/>
+      <point x="2039" y="2396.768" type="line"/>
+      <point x="1883.744" y="2484.16"/>
+      <point x="1758.091" y="2585.043"/>
+      <point x="1661" y="2680" type="curve"/>
+      <point x="1540.108" y="2593.338"/>
+      <point x="1382.385" y="2493.558"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

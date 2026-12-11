@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ebreve.sc" format="2">
+  <advance width="1770"/>
+  <outline>
+    <contour>
+      <point x="225" y="0" type="curve"/>
+      <point x="1642" y="0" type="line"/>
+      <point x="1590" y="300" type="line"/>
+      <point x="738" y="300" type="line"/>
+      <point x="723.432" y="510.243"/>
+      <point x="711.447" y="684.954"/>
+      <point x="700" y="940" type="curve"/>
+      <point x="1349" y="940" type="line"/>
+      <point x="1402" y="1240" type="line"/>
+      <point x="692" y="1240" type="line"/>
+      <point x="691.116" y="1478.272"/>
+      <point x="687.66" y="1519.648"/>
+      <point x="707" y="1829" type="curve"/>
+      <point x="1537" y="1829" type="line"/>
+      <point x="1590" y="2129" type="line"/>
+      <point x="721" y="2129" type="line"/>
+      <point x="211" y="1942" type="line"/>
+      <point x="270.601" y="1603.526"/>
+      <point x="281.333" y="1048.701"/>
+      <point x="281.333" y="808.136" type="curve" smooth="yes"/>
+      <point x="281.333" y="328.147"/>
+      <point x="245.74" y="112.344"/>
+    </contour>
+    <contour>
+      <point x="582" y="2587" type="line"/>
+      <point x="615.269" y="2395.164"/>
+      <point x="782.1" y="2276"/>
+      <point x="952" y="2276" type="curve" smooth="yes"/>
+      <point x="1121.717" y="2276"/>
+      <point x="1288.475" y="2394.815"/>
+      <point x="1322" y="2587" type="curve"/>
+      <point x="1146" y="2587" type="line"/>
+      <point x="1093.589" y="2562.722"/>
+      <point x="1006.737" y="2545.75"/>
+      <point x="952" y="2545.75" type="curve" smooth="yes"/>
+      <point x="886.992" y="2545.75"/>
+      <point x="810.791" y="2563.025"/>
+      <point x="758" y="2587" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

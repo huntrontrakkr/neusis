@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u.cv03" format="2">
+  <advance width="1961"/>
+  <outline>
+    <contour>
+      <point x="1480" y="410" type="curve"/>
+      <point x="1450" y="271" type="line" smooth="yes"/>
+      <point x="1440.026" y="224.786"/>
+      <point x="1416.857" y="128.473"/>
+      <point x="1370" y="0" type="curve"/>
+      <point x="1746" y="0" type="line"/>
+      <point x="1746.709" y="129.606"/>
+      <point x="1762.799" y="372.163"/>
+      <point x="1879" y="1033" type="curve" smooth="yes"/>
+      <point x="1993.103" y="1681.905"/>
+      <point x="1993.766" y="1740.223"/>
+      <point x="2031" y="1806" type="curve"/>
+      <point x="1725" y="1917" type="line"/>
+      <point x="1737.183" y="1846.624"/>
+      <point x="1733.633" y="1781.1"/>
+      <point x="1725" y="1732" type="curve" smooth="yes"/>
+      <point x="1533" y="640" type="line"/>
+      <point x="1400.769" y="407.529"/>
+      <point x="1183.711" y="154"/>
+      <point x="893" y="154" type="curve" smooth="yes"/>
+      <point x="713.601" y="154"/>
+      <point x="618.867" y="246.83"/>
+      <point x="618.867" y="440.067" type="curve" smooth="yes"/>
+      <point x="618.867" y="530.532"/>
+      <point x="642.613" y="606.879"/>
+      <point x="724.5" y="1125.5" type="curve" smooth="yes"/>
+      <point x="791.084" y="1547.197"/>
+      <point x="849.592" y="1880.232"/>
+      <point x="868" y="1917" type="curve"/>
+      <point x="526" y="1792" type="line"/>
+      <point x="523.991" y="1562.637"/>
+      <point x="472.446" y="1216.655"/>
+      <point x="424.286" y="969.459" type="curve" smooth="yes"/>
+      <point x="381.814" y="751.462"/>
+      <point x="319.259" y="571.481"/>
+      <point x="319.259" y="384.593" type="curve" smooth="yes"/>
+      <point x="319.259" y="104.407"/>
+      <point x="462.113" y="-45"/>
+      <point x="753" y="-45" type="curve" smooth="yes"/>
+      <point x="1147.995" y="-45"/>
+      <point x="1383.368" y="239.483"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>691.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>723.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>763.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>824.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>846.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>723.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>743.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>763.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>824.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>846.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/u.classic.italic</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

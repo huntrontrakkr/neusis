@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="2197"/>
+  <unicode hex="00DE"/>
+  <outline>
+    <contour>
+      <point x="139" y="0" type="curve"/>
+      <point x="636" y="0" type="line"/>
+      <point x="752" y="659" type="line"/>
+      <point x="1397" y="659" type="line" smooth="yes"/>
+      <point x="1905.159" y="659"/>
+      <point x="2331.522" y="1113.49"/>
+      <point x="2331.522" y="1566.563" type="curve" smooth="yes"/>
+      <point x="2331.522" y="1937.406"/>
+      <point x="2051.621" y="2208"/>
+      <point x="1670" y="2208" type="curve" smooth="yes"/>
+      <point x="1025" y="2208" type="line"/>
+      <point x="1091" y="2584" type="line" smooth="yes"/>
+      <point x="1126.217" y="2784.631"/>
+      <point x="1145.328" y="2853.461"/>
+      <point x="1158" y="2879" type="curve"/>
+      <point x="577" y="2667" type="line"/>
+      <point x="594" y="2571" type="line"/>
+      <point x="679.926" y="2541.446"/>
+      <point x="662.057" y="2497.999"/>
+      <point x="617.667" y="2129.444" type="curve" smooth="yes"/>
+      <point x="538.471" y="1471.918"/>
+      <point x="446.984" y="1084.624"/>
+      <point x="412.345" y="931.689" type="curve" smooth="yes"/>
+      <point x="311.995" y="488.633"/>
+      <point x="317.399" y="308.401"/>
+    </contour>
+    <contour>
+      <point x="972" y="1909" type="line"/>
+      <point x="1533" y="1909" type="line" smooth="yes"/>
+      <point x="1789.748" y="1909"/>
+      <point x="1991" y="1690.121"/>
+      <point x="1991" y="1434" type="curve" smooth="yes"/>
+      <point x="1991" y="1180.511"/>
+      <point x="1794.134" y="959"/>
+      <point x="1533" y="959" type="curve" smooth="yes"/>
+      <point x="805" y="959" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1280.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1280.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1280.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1280.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1280.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/extended/cap.Thorn</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

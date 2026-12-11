@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.dnom" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="156" y="514" type="curve"/>
+      <point x="145" y="447" type="line"/>
+      <point x="793" y="447" type="line"/>
+      <point x="734.739" y="110.653"/>
+      <point x="713.355" y="40.655"/>
+      <point x="699" y="0" type="curve"/>
+      <point x="821" y="45" type="line"/>
+      <point x="795.308" y="187.734"/>
+      <point x="850.328" y="250.968"/>
+      <point x="883" y="447" type="curve"/>
+      <point x="1202" y="447" type="line"/>
+      <point x="1224" y="572" type="line"/>
+      <point x="1118.072" y="533.477"/>
+      <point x="1009.206" y="513.923"/>
+      <point x="894" y="514" type="curve"/>
+      <point x="981.441" y="1050.871"/>
+      <point x="1056.387" y="1505.705"/>
+      <point x="1101" y="1627" type="curve"/>
+      <point x="974" y="1581" type="line"/>
+      <point x="738.584" y="1165.898"/>
+      <point x="464.47" y="818.121"/>
+    </contour>
+    <contour>
+      <point x="241" y="514" type="line"/>
+      <point x="520.518" y="801.201"/>
+      <point x="756.397" y="1106.225"/>
+      <point x="960" y="1439" type="curve"/>
+      <point x="907.17" y="1084.103"/>
+      <point x="855.362" y="783.828"/>
+      <point x="805.686" y="514" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron.sc" format="2">
+  <advance width="907"/>
+  <outline>
+    <contour>
+      <point x="254.029" y="0" type="curve"/>
+      <point x="662" y="0" type="line"/>
+      <point x="643.118" y="102.093"/>
+      <point x="636.257" y="192.399"/>
+      <point x="632.931" y="249" type="curve" smooth="yes"/>
+      <point x="620.297" y="463.981"/>
+      <point x="595.391" y="1004.204"/>
+      <point x="595.391" y="1355.177" type="curve" smooth="yes"/>
+      <point x="595.391" y="1848.859"/>
+      <point x="625.263" y="2050.427"/>
+      <point x="639.947" y="2137" type="curve"/>
+      <point x="242" y="1992" type="line"/>
+      <point x="291.604" y="1700.568"/>
+      <point x="299.546" y="1094.699"/>
+      <point x="299.546" y="811.11" type="curve" smooth="yes"/>
+      <point x="299.546" y="334.756"/>
+      <point x="273.757" y="116.101"/>
+    </contour>
+    <contour>
+      <point x="122" y="2276" type="line"/>
+      <point x="794" y="2276" type="line"/>
+      <point x="833" y="2499" type="line"/>
+      <point x="83" y="2499" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

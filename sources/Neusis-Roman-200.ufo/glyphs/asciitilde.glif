@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciitilde" format="2">
+  <advance width="2452"/>
+  <unicode hex="007E"/>
+  <outline>
+    <contour>
+      <point x="255" y="1193" type="curve"/>
+      <point x="325" y="1193" type="line"/>
+      <point x="463.42" y="1431.774"/>
+      <point x="693.902" y="1446.236"/>
+      <point x="818.964" y="1446.236" type="curve" smooth="yes"/>
+      <point x="1148.044" y="1446.236"/>
+      <point x="1242.586" y="1320.434"/>
+      <point x="1533.056" y="1320.434" type="curve" smooth="yes"/>
+      <point x="1743.135" y="1320.434"/>
+      <point x="2031.238" y="1392.56"/>
+      <point x="2196" y="1675" type="curve"/>
+      <point x="2127" y="1675" type="line"/>
+      <point x="1988.66" y="1436.597"/>
+      <point x="1755.174" y="1421.764"/>
+      <point x="1633.036" y="1421.764" type="curve" smooth="yes"/>
+      <point x="1302.15" y="1421.764"/>
+      <point x="1208.87" y="1547.566"/>
+      <point x="918.944" y="1547.566" type="curve" smooth="yes"/>
+      <point x="712.381" y="1547.566"/>
+      <point x="423.485" y="1478.806"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1226.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1249.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1272.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1306.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1323.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.asciitilde</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

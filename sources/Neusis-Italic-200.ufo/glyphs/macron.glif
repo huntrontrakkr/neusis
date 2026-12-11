@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance width="1302"/>
+  <unicode hex="00AF"/>
+  <outline>
+    <contour>
+      <point x="166" y="2071" type="line"/>
+      <point x="1136" y="2071" type="line"/>
+      <point x="1157" y="2190" type="line"/>
+      <point x="145" y="2190" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nonagon" format="2">
+  <advance width="3671"/>
+  <unicode hex="E009"/>
+  <outline>
+    <contour>
+      <point x="2411" y="0" type="line"/>
+      <point x="3292" y="739" type="line"/>
+      <point x="3491" y="1872" type="line"/>
+      <point x="2916" y="2868" type="line"/>
+      <point x="1836" y="3261" type="line"/>
+      <point x="755" y="2868" type="line"/>
+      <point x="180" y="1872" type="line"/>
+      <point x="380" y="739" type="line"/>
+      <point x="1261" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="2354" y="156" type="line"/>
+      <point x="1317" y="156" type="line"/>
+      <point x="523" y="822" type="line"/>
+      <point x="342" y="1843" type="line"/>
+      <point x="861" y="2741" type="line"/>
+      <point x="1836" y="3096" type="line"/>
+      <point x="2810" y="2741" type="line"/>
+      <point x="3328" y="1843" type="line"/>
+      <point x="3149" y="822" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1801.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1824.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1847.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1881.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1898.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.nonagon</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

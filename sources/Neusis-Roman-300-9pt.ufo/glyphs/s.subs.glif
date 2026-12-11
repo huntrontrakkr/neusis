@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s.subs" format="2">
+  <advance width="896"/>
+  <outline>
+    <contour>
+      <point x="723" y="288" type="line"/>
+      <point x="614.492" y="327.203"/>
+      <point x="508.581" y="344"/>
+      <point x="403" y="344" type="curve" smooth="yes"/>
+      <point x="229.887" y="344"/>
+      <point x="123.371" y="200.461"/>
+      <point x="123.371" y="63.732" type="curve" smooth="yes"/>
+      <point x="123.371" y="-133.619"/>
+      <point x="332.583" y="-230.559"/>
+      <point x="420" y="-262" type="curve" smooth="yes"/>
+      <point x="521.381" y="-298.463"/>
+      <point x="639" y="-369.591"/>
+      <point x="639" y="-490" type="curve" smooth="yes"/>
+      <point x="639" y="-598.994"/>
+      <point x="525.22" y="-707.352"/>
+      <point x="395" y="-660" type="curve" smooth="yes"/>
+      <point x="278.031" y="-617.467"/>
+      <point x="235.765" y="-601.891"/>
+      <point x="209" y="-592" type="curve"/>
+      <point x="142" y="-708" type="line"/>
+      <point x="241.191" y="-744.477"/>
+      <point x="346.514" y="-765"/>
+      <point x="462" y="-765" type="curve" smooth="yes"/>
+      <point x="648.433" y="-765"/>
+      <point x="773.25" y="-607.865"/>
+      <point x="773.25" y="-452.875" type="curve" smooth="yes"/>
+      <point x="773.25" y="-325.918"/>
+      <point x="703.699" y="-234.304"/>
+      <point x="596.005" y="-165.311" type="curve" smooth="yes"/>
+      <point x="474.549" y="-87.502"/>
+      <point x="258.25" y="-53.97"/>
+      <point x="258.25" y="102.125" type="curve" smooth="yes"/>
+      <point x="258.25" y="173.44"/>
+      <point x="333.238" y="287.158"/>
+      <point x="457" y="242" type="curve" smooth="yes"/>
+      <point x="549.371" y="208.295"/>
+      <point x="602.074" y="188.912"/>
+      <point x="655" y="170" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>414.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>437.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>460.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>494.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>511.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>s.subs</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

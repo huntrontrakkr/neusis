@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="L.cv04" format="2">
+  <advance width="2002"/>
+  <outline>
+    <contour>
+      <point x="279" y="0" type="curve"/>
+      <point x="1893" y="0" type="line"/>
+      <point x="1872" y="118" type="line"/>
+      <point x="494" y="118" type="line"/>
+      <point x="502.808" y="202.8"/>
+      <point x="564.506" y="587.834"/>
+      <point x="615.791" y="906.062" type="curve" smooth="yes"/>
+      <point x="801.321" y="2057.287"/>
+      <point x="896.607" y="2513.368"/>
+      <point x="936" y="2711" type="curve" smooth="yes"/>
+      <point x="944.988" y="2756.093"/>
+      <point x="959.413" y="2816.183"/>
+      <point x="983" y="2879" type="curve"/>
+      <point x="767" y="2800" type="line"/>
+      <point x="764.487" y="2690.827"/>
+      <point x="739.72" y="2498.218"/>
+      <point x="597.758" y="1653.452" type="curve" smooth="yes"/>
+      <point x="387.062" y="399.675"/>
+      <point x="311.162" y="86.275"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>771.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>783.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>791.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>819.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>835.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/cap.L.italic</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron.sc.cv04" format="2">
+  <advance width="735"/>
+  <outline>
+    <contour>
+      <point x="187" y="0" type="curve"/>
+      <point x="532" y="0" type="line"/>
+      <point x="532.915" y="189.544"/>
+      <point x="594.851" y="657.344"/>
+      <point x="695" y="1264" type="curve" smooth="yes"/>
+      <point x="774.805" y="1747.422"/>
+      <point x="840.183" y="2000.55"/>
+      <point x="889" y="2137" type="curve"/>
+      <point x="530" y="2006" type="line"/>
+      <point x="529.458" y="1857.011"/>
+      <point x="497.32" y="1545.494"/>
+      <point x="388" y="902" type="curve" smooth="yes"/>
+      <point x="298.368" y="374.391"/>
+      <point x="234.585" y="133.707"/>
+    </contour>
+    <contour>
+      <point x="416" y="2285" type="line"/>
+      <point x="1098" y="2285" type="line"/>
+      <point x="1167" y="2482" type="line"/>
+      <point x="416" y="2482" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

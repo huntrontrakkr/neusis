@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j" format="2">
+  <advance width="831"/>
+  <unicode hex="006A"/>
+  <outline>
+    <contour>
+      <point x="-50.111" y="-809" type="curve" smooth="yes"/>
+      <point x="-106.524" y="-809"/>
+      <point x="-179.602" y="-790.782"/>
+      <point x="-241" y="-739" type="curve"/>
+      <point x="-299" y="-839" type="line"/>
+      <point x="-199.204" y="-922.054"/>
+      <point x="-91.7" y="-938.724"/>
+      <point x="-24.328" y="-938.724" type="curve" smooth="yes"/>
+      <point x="162.903" y="-938.724"/>
+      <point x="356.318" y="-807.238"/>
+      <point x="395" y="-587" type="curve" smooth="yes"/>
+      <point x="446.783" y="-292.172"/>
+      <point x="478.178" y="-96.663"/>
+      <point x="492.5" y="-7.5" type="curve" smooth="yes"/>
+      <point x="596.795" y="641.82"/>
+      <point x="551.348" y="325.783"/>
+      <point x="689.5" y="1149" type="curve" smooth="yes"/>
+      <point x="776.38" y="1666.698"/>
+      <point x="816.208" y="1899.013"/>
+      <point x="827" y="1917" type="curve"/>
+      <point x="620" y="1842" type="line"/>
+      <point x="626" y="1807" type="line"/>
+      <point x="660.573" y="1792.369"/>
+      <point x="649.793" y="1744.658"/>
+      <point x="643" y="1706" type="curve" smooth="yes"/>
+      <point x="446.235" y="586.282"/>
+      <point x="565.141" y="1262.217"/>
+      <point x="243" y="-563" type="curve" smooth="yes"/>
+      <point x="214.928" y="-722.052"/>
+      <point x="78.765" y="-809"/>
+    </contour>
+    <contour>
+      <point x="827" y="2071" type="line"/>
+      <point x="880" y="2116" type="line"/>
+      <point x="892" y="2184" type="line"/>
+      <point x="857" y="2244" type="line"/>
+      <point x="792" y="2268" type="line"/>
+      <point x="727" y="2244" type="line"/>
+      <point x="692" y="2184" type="line"/>
+      <point x="704" y="2116" type="line"/>
+      <point x="757" y="2071" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>794.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>790.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>802.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>808.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>805.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>790.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>796.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>802.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>808.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>805.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/j.italic</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

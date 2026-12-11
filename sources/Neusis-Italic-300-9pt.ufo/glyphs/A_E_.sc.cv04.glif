@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE.sc.cv04" format="2">
+  <advance width="2525"/>
+  <outline>
+    <contour>
+      <point x="-8" y="0" type="curve"/>
+      <point x="246" y="0" type="line"/>
+      <point x="294.246" y="131.64"/>
+      <point x="349.377" y="247.619"/>
+      <point x="416" y="380" type="curve" smooth="yes"/>
+      <point x="493" y="533" type="line"/>
+      <point x="1363" y="533" type="line"/>
+      <point x="1418.491" y="182.242"/>
+      <point x="1422.592" y="71.862"/>
+      <point x="1422" y="0" type="curve"/>
+      <point x="2293" y="0" type="line"/>
+      <point x="2293" y="197" type="line"/>
+      <point x="1690" y="197" type="line"/>
+      <point x="1664.2" y="293.885"/>
+      <point x="1590.325" y="601.459"/>
+      <point x="1515" y="992" type="curve"/>
+      <point x="2189" y="992" type="line"/>
+      <point x="2258" y="1188" type="line"/>
+      <point x="1478" y="1188" type="line"/>
+      <point x="1398.512" y="1640.625"/>
+      <point x="1375.954" y="1837.999"/>
+      <point x="1363" y="1932" type="curve"/>
+      <point x="2564" y="1932" type="line"/>
+      <point x="2633" y="2129" type="line"/>
+      <point x="1336" y="2129" type="line"/>
+      <point x="1106" y="2050" type="line"/>
+      <point x="1016.934" y="1814.753"/>
+      <point x="764.92" y="1332.713"/>
+      <point x="598.5" y="1024.5" type="curve" smooth="yes"/>
+      <point x="320.185" y="509.056"/>
+      <point x="111.112" y="157.661"/>
+    </contour>
+    <contour>
+      <point x="596" y="729" type="line"/>
+      <point x="738.709" y="989.035"/>
+      <point x="968.105" y="1412.238"/>
+      <point x="1120" y="1616" type="curve"/>
+      <point x="1185.977" y="1437.487"/>
+      <point x="1237.531" y="1207.437"/>
+      <point x="1330" y="729" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="T" format="2">
+  <advance width="2290"/>
+  <unicode hex="0054"/>
+  <outline>
+    <contour>
+      <point x="953" y="0" type="curve"/>
+      <point x="1280" y="0" type="line"/>
+      <point x="1750" y="2671" type="line"/>
+      <point x="2668" y="2671" type="line"/>
+      <point x="2702" y="2868" type="line"/>
+      <point x="541" y="2868" type="line"/>
+      <point x="576" y="2671" type="line"/>
+      <point x="1438" y="2671" type="line"/>
+      <point x="1474.786" y="2634.077"/>
+      <point x="1487.797" y="2719.777"/>
+      <point x="1387.249" y="2053.247" type="curve" smooth="yes"/>
+      <point x="1303.225" y="1496.262"/>
+      <point x="1228.009" y="1115.076"/>
+      <point x="1193.48" y="944.27" type="curve" smooth="yes"/>
+      <point x="1166.821" y="812.392"/>
+      <point x="1128.085" y="628.597"/>
+      <point x="1078" y="345" type="curve" smooth="yes"/>
+      <point x="1053.94" y="208.766"/>
+      <point x="1008.475" y="95.824"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1062.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1114.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1118.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1126.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1122.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/cap.T.italic.cursive</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o.cornered" format="2">
+  <advance width="1993"/>
+  <outline>
+    <contour>
+      <point x="958" y="-45" type="curve" smooth="yes"/>
+      <point x="1497.511" y="-45"/>
+      <point x="1985.059" y="540.85"/>
+      <point x="1985.059" y="1134.612" type="curve" smooth="yes"/>
+      <point x="1985.059" y="1581.494"/>
+      <point x="1703.366" y="1917"/>
+      <point x="1304" y="1917" type="curve" smooth="yes"/>
+      <point x="767.451" y="1917"/>
+      <point x="277.378" y="1336.853"/>
+      <point x="277.378" y="733.186" type="curve" smooth="yes"/>
+      <point x="277.378" y="329.021"/>
+      <point x="527.635" y="-45"/>
+    </contour>
+    <contour>
+      <point x="1035" y="61" type="curve"/>
+      <point x="692.746" y="189.631"/>
+      <point x="412.833" y="480.958"/>
+      <point x="412.833" y="856.92" type="curve" smooth="yes"/>
+      <point x="412.833" y="1335.429"/>
+      <point x="814.236" y="1652.677"/>
+      <point x="1228" y="1811" type="curve"/>
+      <point x="1585.805" y="1677.857"/>
+      <point x="1849.84" y="1371.477"/>
+      <point x="1849.84" y="1019.503" type="curve" smooth="yes"/>
+      <point x="1849.84" y="522.057"/>
+      <point x="1422.777" y="203.445"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/o.italic.cornered</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

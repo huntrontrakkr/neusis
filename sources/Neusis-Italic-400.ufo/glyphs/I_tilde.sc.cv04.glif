@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Itilde.sc.cv04" format="2">
+  <advance width="745"/>
+  <outline>
+    <contour>
+      <point x="173" y="0" type="curve"/>
+      <point x="564" y="0" type="line"/>
+      <point x="565.891" y="234.418"/>
+      <point x="632.224" y="729.244"/>
+      <point x="720" y="1265" type="curve" smooth="yes"/>
+      <point x="784.342" y="1657.725"/>
+      <point x="848.879" y="1941.722"/>
+      <point x="918" y="2137" type="curve"/>
+      <point x="512" y="1989" type="line"/>
+      <point x="510.279" y="1756.454"/>
+      <point x="455.084" y="1353.744"/>
+      <point x="377" y="892" type="curve" smooth="yes"/>
+      <point x="312.086" y="508.135"/>
+      <point x="249.614" y="215.748"/>
+    </contour>
+    <contour>
+      <point x="326" y="2285" type="curve"/>
+      <point x="456" y="2285" type="line"/>
+      <point x="473.363" y="2300.896"/>
+      <point x="516.671" y="2372.619"/>
+      <point x="641" y="2382" type="curve" smooth="yes"/>
+      <point x="730.34" y="2388.741"/>
+      <point x="742.703" y="2350.6"/>
+      <point x="830.96" y="2350.6" type="curve" smooth="yes"/>
+      <point x="928.173" y="2350.6"/>
+      <point x="991.689" y="2395.4"/>
+      <point x="1026" y="2423" type="curve" smooth="yes"/>
+      <point x="1113.423" y="2493.323"/>
+      <point x="1212.182" y="2589.334"/>
+      <point x="1276" y="2679" type="curve"/>
+      <point x="1146" y="2679" type="line"/>
+      <point x="1092.853" y="2605.078"/>
+      <point x="1016.057" y="2584.083"/>
+      <point x="962" y="2582" type="curve" smooth="yes"/>
+      <point x="855.373" y="2577.891"/>
+      <point x="866.397" y="2613.4"/>
+      <point x="770.38" y="2613.4" type="curve" smooth="yes"/>
+      <point x="672.103" y="2613.4"/>
+      <point x="605.793" y="2564.361"/>
+      <point x="576" y="2541" type="curve" smooth="yes"/>
+      <point x="431.381" y="2427.601"/>
+      <point x="356.743" y="2322.088"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

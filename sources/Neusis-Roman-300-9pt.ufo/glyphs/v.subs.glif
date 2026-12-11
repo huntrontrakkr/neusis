@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="v.subs" format="2">
+  <advance width="1020"/>
+  <outline>
+    <contour>
+      <point x="78" y="269" type="line"/>
+      <point x="166.119" y="116.406"/>
+      <point x="412.875" y="-554.729"/>
+      <point x="446" y="-739" type="curve"/>
+      <point x="561" y="-739" type="line"/>
+      <point x="592.107" y="-562.344"/>
+      <point x="844.201" y="127.283"/>
+      <point x="933" y="285" type="curve"/>
+      <point x="820" y="325" type="line"/>
+      <point x="810.068" y="266.688"/>
+      <point x="796.17" y="221.467"/>
+      <point x="786" y="190" type="curve" smooth="yes"/>
+      <point x="640.93" y="-258.846"/>
+      <point x="565.621" y="-402.24"/>
+      <point x="525" y="-473" type="curve"/>
+      <point x="439.369" y="-321.514"/>
+      <point x="260.925" y="180.614"/>
+      <point x="235" y="325" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>461.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>493.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>526.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>574.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>599.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>v.subs</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

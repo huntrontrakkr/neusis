@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="therefore" format="2">
+  <advance width="2140"/>
+  <unicode hex="2234"/>
+  <outline>
+    <contour>
+      <point x="630" y="0" type="line"/>
+      <point x="783" y="128" type="line"/>
+      <point x="817" y="325" type="line"/>
+      <point x="717" y="498" type="line"/>
+      <point x="530" y="566" type="line"/>
+      <point x="342" y="498" type="line"/>
+      <point x="242" y="325" type="line"/>
+      <point x="277" y="128" type="line"/>
+      <point x="430" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1710" y="0" type="line"/>
+      <point x="1863" y="128" type="line"/>
+      <point x="1898" y="325" type="line"/>
+      <point x="1798" y="498" type="line"/>
+      <point x="1610" y="566" type="line"/>
+      <point x="1423" y="498" type="line"/>
+      <point x="1323" y="325" type="line"/>
+      <point x="1358" y="128" type="line"/>
+      <point x="1511" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1170" y="936" type="line"/>
+      <point x="1323" y="1064" type="line"/>
+      <point x="1358" y="1261" type="line"/>
+      <point x="1258" y="1434" type="line"/>
+      <point x="1070" y="1502" type="line"/>
+      <point x="882" y="1434" type="line"/>
+      <point x="783" y="1261" type="line"/>
+      <point x="817" y="1064" type="line"/>
+      <point x="970" y="936" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>785.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>852.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>919.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1018.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1070.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.therefore</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

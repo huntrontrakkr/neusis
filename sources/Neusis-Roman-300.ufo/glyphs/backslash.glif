@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backslash" format="2">
+  <advance width="1407"/>
+  <unicode hex="005C"/>
+  <outline>
+    <contour>
+      <point x="1082" y="0" type="curve"/>
+      <point x="1369" y="0" type="line"/>
+      <point x="1312.916" y="98.331"/>
+      <point x="1281.628" y="173.61"/>
+      <point x="1267" y="210" type="curve" smooth="yes"/>
+      <point x="873.851" y="1188.049"/>
+      <point x="589.059" y="2006.717"/>
+      <point x="382" y="2641" type="curve" smooth="yes"/>
+      <point x="365.206" y="2692.445"/>
+      <point x="342.055" y="2770.901"/>
+      <point x="325" y="2868" type="curve"/>
+      <point x="38" y="2868" type="line"/>
+      <point x="84.076" y="2787.313"/>
+      <point x="166.5" y="2627.695"/>
+      <point x="515.561" y="1687.067" type="curve" smooth="yes"/>
+      <point x="701.779" y="1185.261"/>
+      <point x="1032.699" y="269.707"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>794.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>905.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1069.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1156.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.backslash</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

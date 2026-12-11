@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotright" format="2">
+  <advance width="1693"/>
+  <unicode hex="00BB"/>
+  <outline>
+    <contour>
+      <point x="768" y="1556" type="line"/>
+      <point x="723" y="1303" type="line"/>
+      <point x="1161" y="936" type="line"/>
+      <point x="723" y="568" type="line"/>
+      <point x="768" y="316" type="line"/>
+      <point x="1507" y="936" type="line"/>
+    </contour>
+    <contour>
+      <point x="262" y="1556" type="line"/>
+      <point x="218" y="1303" type="line"/>
+      <point x="656" y="936" type="line"/>
+      <point x="218" y="568" type="line"/>
+      <point x="262" y="316" type="line"/>
+      <point x="1002" y="936" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>974.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1056.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1138.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1259.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1324.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.guillemotright</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

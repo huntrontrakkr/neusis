@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis" format="2">
+  <advance width="2814"/>
+  <unicode hex="2026"/>
+  <outline>
+    <contour>
+      <point x="473" y="0" type="line"/>
+      <point x="561" y="74" type="line"/>
+      <point x="581" y="188" type="line"/>
+      <point x="524" y="287" type="line"/>
+      <point x="416" y="327" type="line"/>
+      <point x="307" y="287" type="line"/>
+      <point x="250" y="188" type="line"/>
+      <point x="270" y="74" type="line"/>
+      <point x="358" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1464" y="0" type="line"/>
+      <point x="1553" y="74" type="line"/>
+      <point x="1573" y="188" type="line"/>
+      <point x="1515" y="287" type="line"/>
+      <point x="1407" y="327" type="line"/>
+      <point x="1299" y="287" type="line"/>
+      <point x="1241" y="188" type="line"/>
+      <point x="1261" y="74" type="line"/>
+      <point x="1349" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="2456" y="0" type="line"/>
+      <point x="2544" y="74" type="line"/>
+      <point x="2564" y="188" type="line"/>
+      <point x="2507" y="287" type="line"/>
+      <point x="2398" y="327" type="line"/>
+      <point x="2290" y="287" type="line"/>
+      <point x="2233" y="188" type="line"/>
+      <point x="2252" y="74" type="line"/>
+      <point x="2341" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

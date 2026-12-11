@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="1468"/>
+  <unicode hex="02C6"/>
+  <outline>
+    <contour>
+      <point x="180" y="2303.217" type="curve"/>
+      <point x="238" y="2203" type="line"/>
+      <point x="390.299" y="2300.393"/>
+      <point x="553.222" y="2382.418"/>
+      <point x="735" y="2448.531" type="curve"/>
+      <point x="904.974" y="2386.342"/>
+      <point x="1068.733" y="2306.671"/>
+      <point x="1231" y="2203" type="curve"/>
+      <point x="1288" y="2303.217" type="line"/>
+      <point x="1079.815" y="2405.529"/>
+      <point x="898.907" y="2526.409"/>
+      <point x="735" y="2665" type="curve"/>
+      <point x="557.425" y="2515.727"/>
+      <point x="373.656" y="2398.283"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>648.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>705.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>763.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>848.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>892.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.circumflex</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

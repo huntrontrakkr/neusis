@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron" format="2">
+  <advance width="2286"/>
+  <unicode hex="0164"/>
+  <outline>
+    <contour>
+      <point x="805" y="0" type="curve"/>
+      <point x="1480" y="0" type="line"/>
+      <point x="1449.086" y="161.59"/>
+      <point x="1441.955" y="266.08"/>
+      <point x="1435" y="363" type="curve" smooth="yes"/>
+      <point x="1410.159" y="709.138"/>
+      <point x="1373.714" y="1429.028"/>
+      <point x="1373.714" y="1854.143" type="curve" smooth="yes"/>
+      <point x="1373.714" y="2142.878"/>
+      <point x="1387.016" y="2315.355"/>
+      <point x="1397" y="2500" type="curve"/>
+      <point x="2158" y="2500" type="line"/>
+      <point x="2223" y="2868" type="line"/>
+      <point x="62" y="2868" type="line"/>
+      <point x="127" y="2500" type="line"/>
+      <point x="808" y="2500" type="line"/>
+      <point x="821.399" y="2405.242"/>
+      <point x="828.618" y="2324.136"/>
+      <point x="832" y="2277" type="curve" smooth="yes"/>
+      <point x="854.62" y="1961.762"/>
+      <point x="876.471" y="1430.824"/>
+      <point x="876.471" y="1092.602" type="curve" smooth="yes"/>
+      <point x="876.471" y="436.119"/>
+      <point x="827.395" y="125.976"/>
+    </contour>
+    <contour>
+      <point x="583" y="3717" type="curve"/>
+      <point x="475" y="3531" type="line"/>
+      <point x="717.534" y="3393.998"/>
+      <point x="936.42" y="3240.654"/>
+      <point x="1142" y="3067" type="curve"/>
+      <point x="1352.818" y="3244.395"/>
+      <point x="1572.681" y="3396.807"/>
+      <point x="1810" y="3531" type="curve"/>
+      <point x="1702" y="3717" type="line"/>
+      <point x="1520.03" y="3622.411"/>
+      <point x="1336.143" y="3542.218"/>
+      <point x="1142" y="3473" type="curve"/>
+      <point x="949.007" y="3541.978"/>
+      <point x="765.412" y="3622.061"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1143.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Tcaron</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth.sc" format="2">
+  <advance width="2382"/>
+  <outline>
+    <contour>
+      <point x="331" y="0" type="curve"/>
+      <point x="1102" y="0" type="line" smooth="yes"/>
+      <point x="1716.356" y="0"/>
+      <point x="2183" y="494.809"/>
+      <point x="2183" y="1064" type="curve" smooth="yes"/>
+      <point x="2183" y="1633.581"/>
+      <point x="1714.023" y="2129"/>
+      <point x="1102" y="2129" type="curve" smooth="yes"/>
+      <point x="513" y="2129" type="line"/>
+      <point x="325" y="2060" type="line"/>
+      <point x="340.308" y="1968.429"/>
+      <point x="353.791" y="1841.363"/>
+      <point x="357" y="1123" type="curve"/>
+      <point x="146" y="1123" type="line"/>
+      <point x="167" y="1005" type="line"/>
+      <point x="358" y="1005" type="line"/>
+      <point x="360.595" y="541.443"/>
+      <point x="360.592" y="169.718"/>
+    </contour>
+    <contour>
+      <point x="521" y="2010" type="curve"/>
+      <point x="1080" y="2010" type="line" smooth="yes"/>
+      <point x="1622.33" y="2010"/>
+      <point x="2020.516" y="1543.457"/>
+      <point x="2020.516" y="1036.517" type="curve" smooth="yes"/>
+      <point x="2020.516" y="542.657"/>
+      <point x="1645.126" y="118"/>
+      <point x="1125" y="118" type="curve" smooth="yes"/>
+      <point x="533" y="118" type="line"/>
+      <point x="526.931" y="217.49"/>
+      <point x="515.4" y="569.932"/>
+      <point x="513" y="1005" type="curve"/>
+      <point x="700" y="1005" type="line"/>
+      <point x="720" y="1123" type="line"/>
+      <point x="511" y="1123" type="line"/>
+      <point x="497.847" y="1654.633"/>
+      <point x="521.405" y="1916.359"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

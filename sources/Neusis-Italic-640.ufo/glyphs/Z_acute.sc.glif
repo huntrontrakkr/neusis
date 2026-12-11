@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zacute.sc" format="2">
+  <advance width="1877"/>
+  <outline>
+    <contour>
+      <point x="562" y="1788" type="line"/>
+      <point x="1486" y="1788" type="line"/>
+      <point x="1072.982" y="1322.609"/>
+      <point x="655.505" y="914.315"/>
+      <point x="222" y="542" type="curve"/>
+      <point x="126" y="0" type="line"/>
+      <point x="1358" y="0" type="line" smooth="yes"/>
+      <point x="1547.519" y="0"/>
+      <point x="1716.924" y="115.698"/>
+      <point x="1783" y="297" type="curve"/>
+      <point x="1463" y="413" type="line"/>
+      <point x="1447.373" y="371.321"/>
+      <point x="1408.049" y="341"/>
+      <point x="1358" y="341" type="curve" smooth="yes"/>
+      <point x="745" y="341" type="line"/>
+      <point x="1043.308" y="803.078"/>
+      <point x="1453.579" y="1239.641"/>
+      <point x="2010" y="1586" type="curve"/>
+      <point x="2105" y="2129" type="line"/>
+      <point x="502" y="2129" type="line"/>
+    </contour>
+    <contour>
+      <point x="1208" y="2277" type="line"/>
+      <point x="1316.187" y="2351.615"/>
+      <point x="1448.238" y="2443.043"/>
+      <point x="1716" y="2635" type="curve"/>
+      <point x="1471" y="2876" type="line"/>
+      <point x="1231.525" y="2557.907"/>
+      <point x="1078.351" y="2365.323"/>
+      <point x="1008" y="2277" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

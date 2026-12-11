@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brokenbar" format="2">
+  <advance width="843"/>
+  <unicode hex="00A6"/>
+  <outline>
+    <contour>
+      <point x="345" y="1448" type="curve"/>
+      <point x="498" y="1448" type="line"/>
+      <point x="482.827" y="1548.074"/>
+      <point x="472" y="1749.63"/>
+      <point x="472" y="2354.5" type="curve" smooth="yes"/>
+      <point x="472" y="3053.695"/>
+      <point x="483.711" y="3178.989"/>
+      <point x="498" y="3261" type="curve"/>
+      <point x="345" y="3261" type="line"/>
+      <point x="360.112" y="3160.893"/>
+      <point x="371" y="2960.024"/>
+      <point x="371" y="2354.5" type="curve" smooth="yes"/>
+      <point x="371" y="1748.083"/>
+      <point x="359.778" y="1546.188"/>
+    </contour>
+    <contour>
+      <point x="345" y="-739" type="curve"/>
+      <point x="498" y="-739" type="line"/>
+      <point x="482.827" y="-638.981"/>
+      <point x="472" y="-437.536"/>
+      <point x="472" y="167" type="curve" smooth="yes"/>
+      <point x="472" y="865.81"/>
+      <point x="483.711" y="991.034"/>
+      <point x="498" y="1073" type="curve"/>
+      <point x="345" y="1073" type="line"/>
+      <point x="360.112" y="972.948"/>
+      <point x="371" y="772.19"/>
+      <point x="371" y="167" type="curve" smooth="yes"/>
+      <point x="371" y="-439.083"/>
+      <point x="359.778" y="-640.866"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>421.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>478.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>535.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>619.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>662.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.brokenbar</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

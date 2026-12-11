@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oneinferior" format="2">
+  <advance width="894"/>
+  <unicode hex="2081"/>
+  <outline>
+    <contour>
+      <point x="377" y="-739" type="curve"/>
+      <point x="669" y="-739" type="line"/>
+      <point x="625.798" y="-495.809"/>
+      <point x="620.471" y="193.832"/>
+      <point x="620.471" y="306.412" type="curve" smooth="yes"/>
+      <point x="620.471" y="401.619"/>
+      <point x="622.721" y="499.687"/>
+      <point x="625.877" y="579.346" type="curve" smooth="yes"/>
+      <point x="633.031" y="759.955"/>
+      <point x="641.207" y="826.307"/>
+      <point x="653" y="888" type="curve"/>
+      <point x="225" y="733" type="line"/>
+      <point x="355.696" y="684.866"/>
+      <point x="378.946" y="579.071"/>
+      <point x="390" y="379" type="curve" smooth="yes"/>
+      <point x="404.917" y="108.997"/>
+      <point x="407.308" y="-135.229"/>
+      <point x="407.308" y="-222.615" type="curve" smooth="yes"/>
+      <point x="407.308" y="-583.67"/>
+      <point x="385.706" y="-690.863"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>233.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>294.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>356.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>447.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>495.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.oneinferior</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

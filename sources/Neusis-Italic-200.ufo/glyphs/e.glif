@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="e" format="2">
+  <advance width="1945"/>
+  <unicode hex="0065"/>
+  <outline>
+    <contour>
+      <point x="1922" y="1187" type="line" smooth="yes"/>
+      <point x="1937.489" y="1192.643"/>
+      <point x="1943.53" y="1204.394"/>
+      <point x="1945" y="1215" type="curve" smooth="yes"/>
+      <point x="1994.556" y="1572.624"/>
+      <point x="1698.262" y="1917"/>
+      <point x="1304" y="1917" type="curve" smooth="yes"/>
+      <point x="767.451" y="1917"/>
+      <point x="277.378" y="1336.853"/>
+      <point x="277.378" y="733.186" type="curve" smooth="yes"/>
+      <point x="277.378" y="329.021"/>
+      <point x="527.635" y="-45"/>
+      <point x="958" y="-45" type="curve" smooth="yes"/>
+      <point x="1259.342" y="-45"/>
+      <point x="1601.086" y="150.239"/>
+      <point x="1814" y="518" type="curve"/>
+      <point x="1776" y="585" type="line"/>
+      <point x="1667.457" y="396.836"/>
+      <point x="1539.283" y="284.111"/>
+      <point x="1484" y="238" type="curve" smooth="yes"/>
+      <point x="1430.867" y="193.682"/>
+      <point x="1268.572" y="61"/>
+      <point x="1035" y="61" type="curve" smooth="yes"/>
+      <point x="769.542" y="61"/>
+      <point x="505.671" y="244.859"/>
+      <point x="426" y="642" type="curve"/>
+    </contour>
+    <contour>
+      <point x="416" y="712" type="line"/>
+      <point x="385.561" y="1017.099"/>
+      <point x="499.919" y="1318.277"/>
+      <point x="657.5" y="1512" type="curve" smooth="yes"/>
+      <point x="831.411" y="1725.799"/>
+      <point x="1049.414" y="1811"/>
+      <point x="1228" y="1811" type="curve" smooth="yes"/>
+      <point x="1527.054" y="1811"/>
+      <point x="1770.938" y="1571.124"/>
+      <point x="1835" y="1244" type="curve" smooth="yes"/>
+      <point x="1838.035" y="1228.502"/>
+      <point x="1824.434" y="1225.158"/>
+      <point x="1824" y="1225" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>966.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/e.italic</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

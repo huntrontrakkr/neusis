@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="multiply" format="2">
+  <advance width="2452"/>
+  <unicode hex="00D7"/>
+  <outline>
+    <contour>
+      <point x="463" y="871" type="line"/>
+      <point x="555" y="794" type="line"/>
+      <point x="1226" y="1357" type="line"/>
+      <point x="1897" y="794" type="line"/>
+      <point x="1989" y="871" type="line"/>
+      <point x="1318" y="1434" type="line"/>
+      <point x="1989" y="1997" type="line"/>
+      <point x="1897" y="2074" type="line"/>
+      <point x="1226" y="1511" type="line"/>
+      <point x="555" y="2074" type="line"/>
+      <point x="463" y="1997" type="line"/>
+      <point x="1134" y="1434" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

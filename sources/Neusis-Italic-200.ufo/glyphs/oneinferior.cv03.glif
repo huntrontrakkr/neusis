@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oneinferior.cv03" format="2">
+  <advance width="466"/>
+  <outline>
+    <contour>
+      <point x="32" y="-739" type="curve"/>
+      <point x="154.52" y="-739" type="line"/>
+      <point x="154.976" y="-689.364"/>
+      <point x="159.166" y="-658.98"/>
+      <point x="161.86" y="-641.233" type="curve" smooth="yes"/>
+      <point x="283.256" y="158.46"/>
+      <point x="367.489" y="592.324"/>
+      <point x="407.463" y="793.059" type="curve" smooth="yes"/>
+      <point x="416.03" y="836.075"/>
+      <point x="427.032" y="868.936"/>
+      <point x="434" y="888" type="curve"/>
+      <point x="225.66" y="811.708" type="line"/>
+      <point x="288.812" y="786.686"/>
+      <point x="301.979" y="760.011"/>
+      <point x="296.801" y="726.939" type="curve" smooth="yes"/>
+      <point x="243.483" y="386.419"/>
+      <point x="169.075" y="-89.471"/>
+      <point x="57.972" y="-644.624" type="curve" smooth="yes"/>
+      <point x="55.061" y="-659.171"/>
+      <point x="47.735" y="-693.719"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn.sc.cv04" format="2">
+  <advance width="1748"/>
+  <outline>
+    <contour>
+      <point x="211" y="0" type="curve"/>
+      <point x="429" y="0" type="line"/>
+      <point x="433.336" y="129.753"/>
+      <point x="449.291" y="231.698"/>
+      <point x="466" y="340" type="curve" smooth="yes"/>
+      <point x="493" y="515" type="line"/>
+      <point x="1074" y="515" type="line" smooth="yes"/>
+      <point x="1407.053" y="515"/>
+      <point x="1736" y="809.959"/>
+      <point x="1736" y="1158" type="curve" smooth="yes"/>
+      <point x="1736" y="1428.135"/>
+      <point x="1527.908" y="1613"/>
+      <point x="1267" y="1613" type="curve" smooth="yes"/>
+      <point x="676" y="1613" type="line"/>
+      <point x="723.252" y="1887.135"/>
+      <point x="759.237" y="2028.35"/>
+      <point x="793" y="2137" type="curve"/>
+      <point x="568" y="2060" type="line"/>
+      <point x="561.93" y="1850.834"/>
+      <point x="497.034" y="1471.117"/>
+      <point x="404" y="934" type="curve" smooth="yes"/>
+      <point x="286.612" y="256.279"/>
+      <point x="233.917" y="55.62"/>
+    </contour>
+    <contour>
+      <point x="655" y="1495" type="curve"/>
+      <point x="1219" y="1495" type="line" smooth="yes"/>
+      <point x="1435.612" y="1495"/>
+      <point x="1573.305" y="1317.696"/>
+      <point x="1570" y="1117" type="curve" smooth="yes"/>
+      <point x="1569.294" y="1074.143"/>
+      <point x="1563.187" y="1008.643"/>
+      <point x="1534.875" y="937.375" type="curve" smooth="yes"/>
+      <point x="1508.899" y="871.988"/>
+      <point x="1380.831" y="634"/>
+      <point x="1121" y="634" type="curve" smooth="yes"/>
+      <point x="511" y="634" type="line"/>
+      <point x="577.504" y="1068.577"/>
+      <point x="630.042" y="1371.9"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

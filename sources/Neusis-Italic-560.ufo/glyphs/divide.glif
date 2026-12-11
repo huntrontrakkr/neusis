@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="2612"/>
+  <unicode hex="00F7"/>
+  <outline>
+    <contour>
+      <point x="423" y="1284" type="line"/>
+      <point x="2189" y="1284" type="line"/>
+      <point x="2242" y="1584" type="line"/>
+      <point x="370" y="1584" type="line"/>
+    </contour>
+    <contour>
+      <point x="1394" y="1690" type="line"/>
+      <point x="1528" y="1803" type="line"/>
+      <point x="1559" y="1976" type="line"/>
+      <point x="1471" y="2128" type="line"/>
+      <point x="1306" y="2188" type="line"/>
+      <point x="1141" y="2128" type="line"/>
+      <point x="1053" y="1976" type="line"/>
+      <point x="1084" y="1803" type="line"/>
+      <point x="1218" y="1690" type="line"/>
+    </contour>
+    <contour>
+      <point x="1394" y="679" type="line"/>
+      <point x="1528" y="792" type="line"/>
+      <point x="1559" y="965" type="line"/>
+      <point x="1471" y="1117" type="line"/>
+      <point x="1306" y="1177" type="line"/>
+      <point x="1141" y="1117" type="line"/>
+      <point x="1053" y="965" type="line"/>
+      <point x="1084" y="792" type="line"/>
+      <point x="1218" y="679" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

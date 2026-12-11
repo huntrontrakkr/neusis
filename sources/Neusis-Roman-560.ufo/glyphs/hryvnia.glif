@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hryvnia" format="2">
+  <advance width="2591"/>
+  <unicode hex="20B4"/>
+  <outline>
+    <contour>
+      <point x="460" y="2737" type="curve"/>
+      <point x="651" y="2405" type="line"/>
+      <point x="1236" y="2618" type="line" smooth="yes"/>
+      <point x="1273.382" y="2631.611"/>
+      <point x="1324.887" y="2644"/>
+      <point x="1380" y="2644" type="curve" smooth="yes"/>
+      <point x="1612.131" y="2644"/>
+      <point x="1798.75" y="2452.479"/>
+      <point x="1798.75" y="2224.125" type="curve" smooth="yes"/>
+      <point x="1798.75" y="2024.118"/>
+      <point x="1679.446" y="1898.881"/>
+      <point x="1456" y="1767" type="curve"/>
+      <point x="160" y="1767" type="line"/>
+      <point x="199" y="1545" type="line"/>
+      <point x="970" y="1545" type="line"/>
+      <point x="851.846" y="1481.044"/>
+      <point x="731.533" y="1400.177"/>
+      <point x="641" y="1323" type="curve"/>
+      <point x="160" y="1323" type="line"/>
+      <point x="199" y="1100" type="line"/>
+      <point x="456" y="1100" type="line"/>
+      <point x="412.606" y="1029.449"/>
+      <point x="359.874" y="891.484"/>
+      <point x="359.874" y="725.589" type="curve" smooth="yes"/>
+      <point x="359.874" y="321.966"/>
+      <point x="682.371" y="-45"/>
+      <point x="1132" y="-45" type="curve" smooth="yes"/>
+      <point x="1523.665" y="-45"/>
+      <point x="1896.059" y="20.386"/>
+      <point x="2264" y="154" type="curve"/>
+      <point x="2062" y="505" type="line"/>
+      <point x="1365" y="252" type="line" smooth="yes"/>
+      <point x="1325.116" y="237.523"/>
+      <point x="1269.666" y="224"/>
+      <point x="1208" y="224" type="curve" smooth="yes"/>
+      <point x="952.844" y="224"/>
+      <point x="747" y="432.685"/>
+      <point x="747" y="684" type="curve" smooth="yes"/>
+      <point x="747" y="906.824"/>
+      <point x="886.749" y="1023.878"/>
+      <point x="992" y="1100" type="curve"/>
+      <point x="2392" y="1100" type="line"/>
+      <point x="2431" y="1323" type="line"/>
+      <point x="1428" y="1323" type="line"/>
+      <point x="1512.166" y="1357.522"/>
+      <point x="1554.213" y="1378.041"/>
+      <point x="1610" y="1408" type="curve" smooth="yes"/>
+      <point x="1662.331" y="1436.104"/>
+      <point x="1737.373" y="1479.35"/>
+      <point x="1827" y="1545" type="curve"/>
+      <point x="2392" y="1545" type="line"/>
+      <point x="2431" y="1767" type="line"/>
+      <point x="2057" y="1767" type="line"/>
+      <point x="2090.001" y="1818.452"/>
+      <point x="2186.75" y="1961.772"/>
+      <point x="2186.75" y="2182" type="curve" smooth="yes"/>
+      <point x="2186.75" y="2558.125"/>
+      <point x="1884.158" y="2913"/>
+      <point x="1455" y="2913" type="curve" smooth="yes"/>
+      <point x="1093.961" y="2913"/>
+      <point x="766.753" y="2849.069"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1216.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1239.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1262.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1296.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1313.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.hryvnia</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

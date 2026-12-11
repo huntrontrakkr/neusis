@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="2489"/>
+  <unicode hex="0394"/>
+  <unicode hex="2206"/>
+  <outline>
+    <contour>
+      <point x="103" y="0" type="curve"/>
+      <point x="2386" y="0" type="line"/>
+      <point x="2357.149" y="67.864"/>
+      <point x="2337.836" y="135.176"/>
+      <point x="2321" y="210" type="curve" smooth="yes"/>
+      <point x="2197.114" y="760.601"/>
+      <point x="2015.086" y="1618.766"/>
+      <point x="1856" y="2686" type="curve" smooth="yes"/>
+      <point x="1850.962" y="2719.797"/>
+      <point x="1839.566" y="2801.344"/>
+      <point x="1840" y="2913" type="curve"/>
+      <point x="1640" y="2844" type="line"/>
+      <point x="1628.643" y="2811.428"/>
+      <point x="1599.586" y="2730.547"/>
+      <point x="1543" y="2618" type="curve" smooth="yes"/>
+      <point x="1079.044" y="1695.21"/>
+      <point x="616.151" y="858.775"/>
+      <point x="242" y="210" type="curve" smooth="yes"/>
+      <point x="217.864" y="168.148"/>
+      <point x="176.298" y="98.241"/>
+    </contour>
+    <contour>
+      <point x="393" y="170" type="line"/>
+      <point x="438.198" y="264.913"/>
+      <point x="621.302" y="623.635"/>
+      <point x="767.708" y="901.493" type="curve" smooth="yes"/>
+      <point x="1145.848" y="1619.152"/>
+      <point x="1449.39" y="2138.209"/>
+      <point x="1502" y="2229" type="curve" smooth="yes"/>
+      <point x="1525.857" y="2270.17"/>
+      <point x="1571.315" y="2347.309"/>
+      <point x="1641" y="2439" type="curve"/>
+      <point x="1678.345" y="2341.508"/>
+      <point x="1738.733" y="2137.391"/>
+      <point x="1890.889" y="1344.735" type="curve" smooth="yes"/>
+      <point x="1990.568" y="825.459"/>
+      <point x="2068.451" y="316.28"/>
+      <point x="2089" y="170" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

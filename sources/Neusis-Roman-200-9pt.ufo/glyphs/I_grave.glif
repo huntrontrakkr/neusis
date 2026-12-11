@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Igrave" format="2">
+  <advance width="952"/>
+  <unicode hex="00CC"/>
+  <outline>
+    <contour>
+      <point x="311" y="0" type="curve"/>
+      <point x="648" y="0" type="line"/>
+      <point x="630.729" y="93.186"/>
+      <point x="624.353" y="181.471"/>
+      <point x="622" y="246" type="curve" smooth="yes"/>
+      <point x="607.919" y="632.112"/>
+      <point x="589.238" y="1417.113"/>
+      <point x="589.238" y="1876.905" type="curve" smooth="yes"/>
+      <point x="589.238" y="2606.393"/>
+      <point x="612.432" y="2784.099"/>
+      <point x="629" y="2879" type="curve"/>
+      <point x="301" y="2759" type="line"/>
+      <point x="307.395" y="2723.536"/>
+      <point x="322.735" y="2632.249"/>
+      <point x="327" y="2513" type="curve" smooth="yes"/>
+      <point x="330.588" y="2412.667"/>
+      <point x="353.2" y="1722.987"/>
+      <point x="353.2" y="1149.6" type="curve" smooth="yes"/>
+      <point x="353.2" y="292.789"/>
+      <point x="327.847" y="98.143"/>
+    </contour>
+    <contour>
+      <point x="748" y="3067" type="line"/>
+      <point x="604.477" y="3240.398"/>
+      <point x="478.939" y="3420.749"/>
+      <point x="366" y="3615" type="curve"/>
+      <point x="211" y="3485" type="line"/>
+      <point x="365.989" y="3354.188"/>
+      <point x="507.111" y="3216.829"/>
+      <point x="640" y="3067" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>453.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>479.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>507.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>553.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>573.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Igrave</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

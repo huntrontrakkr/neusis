@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.dnom" format="2">
+  <advance width="1369"/>
+  <outline>
+    <contour>
+      <point x="614.656" y="0" type="curve"/>
+      <point x="905.998" y="0" type="line"/>
+      <point x="862.894" y="243.191"/>
+      <point x="857.578" y="932.832"/>
+      <point x="857.578" y="1045.412" type="curve" smooth="yes"/>
+      <point x="857.578" y="1140.619"/>
+      <point x="859.823" y="1238.687"/>
+      <point x="862.972" y="1318.346" type="curve" smooth="yes"/>
+      <point x="870.11" y="1498.955"/>
+      <point x="878.267" y="1565.307"/>
+      <point x="890.034" y="1627" type="curve"/>
+      <point x="462.998" y="1472" type="line"/>
+      <point x="593.4" y="1423.866"/>
+      <point x="616.598" y="1318.071"/>
+      <point x="627.627" y="1118" type="curve" smooth="yes"/>
+      <point x="642.51" y="847.997"/>
+      <point x="644.895" y="603.771"/>
+      <point x="644.895" y="516.385" type="curve" smooth="yes"/>
+      <point x="644.895" y="155.33"/>
+      <point x="623.342" y="48.137"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>685.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>685.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>685.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>685.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>684.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>one.dnom</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sevensuperior" format="2">
+  <advance width="1400"/>
+  <unicode hex="2077"/>
+  <outline>
+    <contour>
+      <point x="180" y="3261" type="line"/>
+      <point x="198" y="3157" type="line"/>
+      <point x="1024" y="3157" type="line"/>
+      <point x="1011.477" y="3090.294"/>
+      <point x="974.904" y="2944.065"/>
+      <point x="772.5" y="2389" type="curve" smooth="yes"/>
+      <point x="583.523" y="1870.756"/>
+      <point x="509.963" y="1707.093"/>
+      <point x="472" y="1640" type="curve"/>
+      <point x="648" y="1640" type="line"/>
+      <point x="686.507" y="1854.936"/>
+      <point x="1110.141" y="3018.252"/>
+      <point x="1220" y="3211" type="curve"/>
+      <point x="1082" y="3261" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>669.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>689.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>710.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>739.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>754.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.sevensuperior</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

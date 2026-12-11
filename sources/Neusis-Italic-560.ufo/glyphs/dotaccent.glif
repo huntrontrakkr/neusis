@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccent" format="2">
+  <advance width="1462"/>
+  <unicode hex="02D9"/>
+  <outline>
+    <contour>
+      <point x="819" y="2377" type="line"/>
+      <point x="953" y="2490" type="line"/>
+      <point x="984" y="2663" type="line"/>
+      <point x="896" y="2815" type="line"/>
+      <point x="731" y="2875" type="line"/>
+      <point x="566" y="2815" type="line"/>
+      <point x="478" y="2663" type="line"/>
+      <point x="509" y="2490" type="line"/>
+      <point x="643" y="2377" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

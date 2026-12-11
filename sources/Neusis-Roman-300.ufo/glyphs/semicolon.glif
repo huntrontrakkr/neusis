@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon" format="2">
+  <advance width="794"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="523" y="64.347" type="curve" smooth="yes"/>
+      <point x="541" y="162.192" type="line"/>
+      <point x="491" y="248.055" type="line"/>
+      <point x="397" y="283" type="line"/>
+      <point x="303" y="248.055" type="line"/>
+      <point x="253" y="162.192" type="line"/>
+      <point x="271" y="64.347" type="line"/>
+      <point x="347" y="-0.55" type="line"/>
+      <point x="350.032" y="-17.561"/>
+      <point x="355" y="-49.916"/>
+      <point x="355" y="-89.658" type="curve" smooth="yes"/>
+      <point x="355" y="-161.041"/>
+      <point x="338.449" y="-255.695"/>
+      <point x="286" y="-347" type="curve"/>
+      <point x="430.667" y="-225.662"/>
+      <point x="497.753" y="-72.892"/>
+    </contour>
+    <contour>
+      <point x="447" y="1589" type="line"/>
+      <point x="523" y="1653" type="line"/>
+      <point x="541" y="1751" type="line"/>
+      <point x="491" y="1837" type="line"/>
+      <point x="397" y="1872" type="line"/>
+      <point x="303" y="1837" type="line"/>
+      <point x="253" y="1751" type="line"/>
+      <point x="270" y="1653" type="line"/>
+      <point x="347" y="1589" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>363.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>397.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>433.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>481.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>506.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.semicolon</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

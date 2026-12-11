@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar.sc.cv04" format="2">
+  <advance width="1794"/>
+  <outline>
+    <contour>
+      <point x="707" y="0" type="curve"/>
+      <point x="1053" y="0" type="line"/>
+      <point x="1053.278" y="180.09"/>
+      <point x="1109.014" y="623.739"/>
+      <point x="1215" y="1264" type="curve" smooth="yes"/>
+      <point x="1261.378" y="1544.166"/>
+      <point x="1307.821" y="1762.946"/>
+      <point x="1348" y="1932" type="curve"/>
+      <point x="2023" y="1932" type="line"/>
+      <point x="2057" y="2129" type="line"/>
+      <point x="453" y="2129" type="line"/>
+      <point x="487" y="1932" type="line"/>
+      <point x="1049" y="1932" type="line"/>
+      <point x="1040.569" y="1711.096"/>
+      <point x="938.244" y="1080.029"/>
+      <point x="908" y="902" type="curve" smooth="yes"/>
+      <point x="834.323" y="468.309"/>
+      <point x="773.108" y="193.142"/>
+    </contour>
+    <contour>
+      <point x="696" y="966" type="line"/>
+      <point x="1353" y="966" type="line"/>
+      <point x="1422" y="1163" type="line"/>
+      <point x="765" y="1163" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

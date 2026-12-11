@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute" format="2">
+  <advance width="1496"/>
+  <unicode hex="00B4"/>
+  <outline>
+    <contour>
+      <point x="544" y="2447" type="line"/>
+      <point x="679.169" y="2551.852"/>
+      <point x="883.972" y="2707.491"/>
+      <point x="1151" y="2901" type="curve"/>
+      <point x="906" y="3142" type="line"/>
+      <point x="686.575" y="2850.51"/>
+      <point x="494.096" y="2619.781"/>
+      <point x="344" y="2447" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

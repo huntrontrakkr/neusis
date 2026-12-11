@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="2562"/>
+  <unicode hex="2122"/>
+  <outline>
+    <contour>
+      <point x="458" y="1607" type="curve"/>
+      <point x="649" y="1607" type="line"/>
+      <point x="629.658" y="1706.693"/>
+      <point x="617.333" y="2092.141"/>
+      <point x="617.333" y="2441.444" type="curve" smooth="yes"/>
+      <point x="617.333" y="2593.478"/>
+      <point x="622.675" y="2705.562"/>
+      <point x="625" y="2763" type="curve"/>
+      <point x="1010" y="2763" type="line"/>
+      <point x="1029" y="2868" type="line"/>
+      <point x="79" y="2868" type="line"/>
+      <point x="97" y="2763" type="line"/>
+      <point x="459" y="2763" type="line"/>
+      <point x="478.737" y="2616.982"/>
+      <point x="480.333" y="2175.656"/>
+      <point x="480.333" y="2080" type="curve" smooth="yes"/>
+      <point x="480.333" y="1771.052"/>
+      <point x="466.554" y="1658.66"/>
+    </contour>
+    <contour>
+      <point x="1135" y="1607" type="curve"/>
+      <point x="1282" y="1607" type="line"/>
+      <point x="1272.202" y="1667.342"/>
+      <point x="1259.005" y="1776.778"/>
+      <point x="1253" y="2208" type="curve" smooth="yes"/>
+      <point x="1249.837" y="2435.1"/>
+      <point x="1261.161" y="2511.913"/>
+      <point x="1272" y="2589" type="curve"/>
+      <point x="1385.91" y="2494.411"/>
+      <point x="1629.66" y="2205.634"/>
+      <point x="1710" y="2068" type="curve"/>
+      <point x="1817" y="2068" type="line"/>
+      <point x="1896.854" y="2204.727"/>
+      <point x="2140.712" y="2494.286"/>
+      <point x="2258" y="2592" type="curve"/>
+      <point x="2275.325" y="2489.161"/>
+      <point x="2278.358" y="2386.699"/>
+      <point x="2276" y="2214" type="curve" smooth="yes"/>
+      <point x="2270.069" y="1779.693"/>
+      <point x="2257.142" y="1669.908"/>
+      <point x="2247" y="1607" type="curve"/>
+      <point x="2439" y="1607" type="line"/>
+      <point x="2427.273" y="1680.893"/>
+      <point x="2415.909" y="1823.067"/>
+      <point x="2415.909" y="2129.545" type="curve" smooth="yes"/>
+      <point x="2415.909" y="2437.478"/>
+      <point x="2422.662" y="2721.851"/>
+      <point x="2444" y="2846" type="curve"/>
+      <point x="2329" y="2887" type="line"/>
+      <point x="2299.31" y="2836.552"/>
+      <point x="2271.974" y="2799.653"/>
+      <point x="2257" y="2780" type="curve" smooth="yes"/>
+      <point x="2148.646" y="2637.792"/>
+      <point x="1910.985" y="2346.327"/>
+      <point x="1787" y="2241" type="curve"/>
+      <point x="1655.786" y="2350.633"/>
+      <point x="1330.387" y="2741.113"/>
+      <point x="1245" y="2887" type="curve"/>
+      <point x="1129" y="2846" type="line"/>
+      <point x="1151.01" y="2732.755"/>
+      <point x="1158.091" y="2380.869"/>
+      <point x="1158.091" y="2129.545" type="curve" smooth="yes"/>
+      <point x="1158.091" y="1823.067"/>
+      <point x="1146.727" y="1680.893"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1096.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1119.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1142.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1176.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1193.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.trademark</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

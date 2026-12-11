@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcommaaccent.sc.cv04" format="2">
+  <advance width="1796"/>
+  <outline>
+    <contour>
+      <point x="728" y="0" type="curve"/>
+      <point x="1028" y="0" type="line"/>
+      <point x="1029.277" y="180.074"/>
+      <point x="1090.315" y="622.898"/>
+      <point x="1197" y="1263" type="curve" smooth="yes"/>
+      <point x="1245.555" y="1554.327"/>
+      <point x="1292.548" y="1782.1"/>
+      <point x="1334" y="1958" type="curve"/>
+      <point x="2026" y="1958" type="line"/>
+      <point x="2055" y="2129" type="line"/>
+      <point x="451" y="2129" type="line"/>
+      <point x="481" y="1958" type="line"/>
+      <point x="1075" y="1958" type="line"/>
+      <point x="1066.489" y="1745.422"/>
+      <point x="954.624" y="1071.539"/>
+      <point x="927" y="911" type="curve" smooth="yes"/>
+      <point x="851.727" y="473.545"/>
+      <point x="793.888" y="195.167"/>
+    </contour>
+    <contour>
+      <point x="974" y="-175" type="curve"/>
+      <point x="951" y="-119" type="line"/>
+      <point x="894" y="-97" type="line"/>
+      <point x="828" y="-119" type="line"/>
+      <point x="786" y="-175" type="line"/>
+      <point x="786" y="-240" type="line"/>
+      <point x="828" y="-281" type="line"/>
+      <point x="828.326" y="-358.827"/>
+      <point x="800.902" y="-438.923"/>
+      <point x="749" y="-509" type="curve"/>
+      <point x="905.082" y="-394.703"/>
+      <point x="943.958" y="-261.795"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

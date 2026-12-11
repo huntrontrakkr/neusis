@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlaut" format="2">
+  <advance width="2054"/>
+  <unicode hex="02DD"/>
+  <outline>
+    <contour>
+      <point x="525.209" y="2203" type="line"/>
+      <point x="660.402" y="2353.116"/>
+      <point x="803.809" y="2491.663"/>
+      <point x="962" y="2624" type="curve"/>
+      <point x="796.701" y="2763" type="line"/>
+      <point x="680.942" y="2562.327"/>
+      <point x="553.591" y="2378.427"/>
+      <point x="410" y="2203" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1207.209" y="2203" type="line"/>
+      <point x="1342.402" y="2353.116"/>
+      <point x="1485.809" y="2491.663"/>
+      <point x="1644" y="2624" type="curve"/>
+      <point x="1478.701" y="2763" type="line"/>
+      <point x="1362.942" y="2562.327"/>
+      <point x="1235.591" y="2378.427"/>
+      <point x="1092" y="2203" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>945.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>999.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1054.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1134.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1176.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.hungarumlaut</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

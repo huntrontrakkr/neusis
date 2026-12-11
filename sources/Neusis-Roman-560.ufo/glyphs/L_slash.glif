@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash" format="2">
+  <advance width="2268"/>
+  <unicode hex="0141"/>
+  <outline>
+    <contour>
+      <point x="368" y="0" type="curve"/>
+      <point x="2189" y="0" type="line"/>
+      <point x="2132" y="323" type="line"/>
+      <point x="921" y="323" type="line"/>
+      <point x="908.633" y="513.832"/>
+      <point x="893.342" y="802.33"/>
+      <point x="881" y="1122" type="curve" smooth="yes"/>
+      <point x="879.265" y="1166.94"/>
+      <point x="873.701" y="1328.496"/>
+      <point x="871" y="1479" type="curve"/>
+      <point x="1031" y="1614" type="line"/>
+      <point x="1098" y="1993" type="line"/>
+      <point x="865" y="1798" type="line"/>
+      <point x="869.442" y="2304.847"/>
+      <point x="882.711" y="2616.241"/>
+      <point x="928" y="2879" type="curve"/>
+      <point x="351" y="2669" type="line"/>
+      <point x="361.04" y="2618.338"/>
+      <point x="382.183" y="2489.409"/>
+      <point x="393" y="2322" type="curve" smooth="yes"/>
+      <point x="399.96" y="2214.291"/>
+      <point x="422.258" y="1838.511"/>
+      <point x="430" y="1432" type="curve"/>
+      <point x="217" y="1254" type="line"/>
+      <point x="150" y="874" type="line"/>
+      <point x="433" y="1112" type="line"/>
+      <point x="430.606" y="405.235"/>
+      <point x="390.561" y="128.615"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>995.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1013.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1031.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1052.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1066.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Lslash</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Icircumflex.sc" format="2">
+  <advance width="846"/>
+  <outline>
+    <contour>
+      <point x="308.973" y="0" type="curve"/>
+      <point x="526" y="0" type="line"/>
+      <point x="514.43" y="58.974"/>
+      <point x="510.452" y="120.395"/>
+      <point x="509.076" y="164" type="curve" smooth="yes"/>
+      <point x="501.669" y="398.672"/>
+      <point x="487.863" y="987.882"/>
+      <point x="487.863" y="1370.538" type="curve" smooth="yes"/>
+      <point x="487.863" y="1854.003"/>
+      <point x="500.788" y="2051.901"/>
+      <point x="513.058" y="2137" type="curve"/>
+      <point x="303" y="2060" type="line"/>
+      <point x="335.847" y="1868.8"/>
+      <point x="336.925" y="1241.61"/>
+      <point x="336.925" y="874.769" type="curve" smooth="yes"/>
+      <point x="336.925" y="361.568"/>
+      <point x="327.108" y="125.552"/>
+    </contour>
+    <contour>
+      <point x="24" y="2337" type="curve"/>
+      <point x="58.956" y="2276" type="line"/>
+      <point x="174.796" y="2352.655"/>
+      <point x="293.077" y="2411.79"/>
+      <point x="417.499" y="2458" type="curve"/>
+      <point x="540.814" y="2412.05"/>
+      <point x="658.862" y="2352.962"/>
+      <point x="775.044" y="2276" type="curve"/>
+      <point x="810" y="2337" type="line"/>
+      <point x="667.927" y="2405.385"/>
+      <point x="538.648" y="2488.298"/>
+      <point x="417.499" y="2589" type="curve"/>
+      <point x="295.013" y="2487.721"/>
+      <point x="165.272" y="2404.971"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

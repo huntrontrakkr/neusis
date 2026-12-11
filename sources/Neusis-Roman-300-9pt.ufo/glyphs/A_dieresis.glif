@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Adieresis" format="2">
+  <advance width="2443"/>
+  <unicode hex="00C4"/>
+  <outline>
+    <contour>
+      <point x="60" y="0" type="curve"/>
+      <point x="334" y="0" type="line"/>
+      <point x="354.371" y="117.682"/>
+      <point x="386.872" y="239.371"/>
+      <point x="557" y="744" type="curve"/>
+      <point x="1802" y="744" type="line"/>
+      <point x="1968.5" y="255.485"/>
+      <point x="2003.548" y="120.763"/>
+      <point x="2025" y="0" type="curve"/>
+      <point x="2383" y="0" type="line"/>
+      <point x="2213.878" y="293.422"/>
+      <point x="1832.501" y="1344.091"/>
+      <point x="1714.758" y="1676.525" type="curve" smooth="yes"/>
+      <point x="1385.242" y="2606.879"/>
+      <point x="1341.371" y="2810.43"/>
+      <point x="1323" y="2913" type="curve"/>
+      <point x="1089" y="2828" type="line"/>
+      <point x="1029.894" y="2492.42"/>
+      <point x="656.775" y="1474.393"/>
+      <point x="539.207" y="1159.521" type="curve" smooth="yes"/>
+      <point x="201.03" y="253.815"/>
+      <point x="109.851" y="86.057"/>
+    </contour>
+    <contour>
+      <point x="631" y="956" type="line"/>
+      <point x="734" y="1243" type="line" smooth="yes"/>
+      <point x="814.984" y="1468.655"/>
+      <point x="1048.08" y="2096.956"/>
+      <point x="1180" y="2323" type="curve"/>
+      <point x="1314.277" y="2088.589"/>
+      <point x="1558.625" y="1427.949"/>
+      <point x="1625" y="1243" type="curve" smooth="yes"/>
+      <point x="1728" y="956" type="line"/>
+    </contour>
+    <contour>
+      <point x="917" y="3067" type="line"/>
+      <point x="1012" y="3148" type="line"/>
+      <point x="1034" y="3270" type="line"/>
+      <point x="972" y="3377" type="line"/>
+      <point x="855" y="3420" type="line"/>
+      <point x="738" y="3377" type="line"/>
+      <point x="676" y="3270" type="line"/>
+      <point x="698" y="3148" type="line"/>
+      <point x="792" y="3067" type="line"/>
+    </contour>
+    <contour>
+      <point x="1650" y="3067" type="line"/>
+      <point x="1746" y="3148" type="line"/>
+      <point x="1767" y="3270" type="line"/>
+      <point x="1705" y="3377" type="line"/>
+      <point x="1588" y="3420" type="line"/>
+      <point x="1471" y="3377" type="line"/>
+      <point x="1409" y="3270" type="line"/>
+      <point x="1431" y="3148" type="line"/>
+      <point x="1526" y="3067" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1182.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1198.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1214.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1238.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1251.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Adieresis</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

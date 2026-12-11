@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kgreenlandic" format="2">
+  <advance width="1957"/>
+  <unicode hex="0138"/>
+  <outline>
+    <contour>
+      <point x="243" y="0" type="curve"/>
+      <point x="748" y="0" type="line"/>
+      <point x="719.43" y="163.538"/>
+      <point x="711.869" y="279.81"/>
+      <point x="709" y="335" type="curve" smooth="yes"/>
+      <point x="688" y="739" type="line"/>
+      <point x="932.114" y="534.678"/>
+      <point x="1146.95" y="278.803"/>
+      <point x="1309" y="0" type="curve"/>
+      <point x="1949" y="0" type="line"/>
+      <point x="1820.973" y="107.009"/>
+      <point x="1737.724" y="195.162"/>
+      <point x="1704" y="231" type="curve" smooth="yes"/>
+      <point x="1345.271" y="612.22"/>
+      <point x="1070.995" y="966.658"/>
+      <point x="952" y="1124" type="curve"/>
+      <point x="1229.748" y="1476.81"/>
+      <point x="1437.257" y="1664.815"/>
+      <point x="1530" y="1742" type="curve"/>
+      <point x="1142" y="1883" type="line"/>
+      <point x="1010.354" y="1656.262"/>
+      <point x="853.092" y="1460.749"/>
+      <point x="672" y="1242" type="curve"/>
+      <point x="672.248" y="1382.557"/>
+      <point x="670.424" y="1595.837"/>
+      <point x="718" y="1872" type="curve"/>
+      <point x="227" y="1693" type="line"/>
+      <point x="256.136" y="1529.643"/>
+      <point x="262.842" y="1414.146"/>
+      <point x="266" y="1359" type="curve" smooth="yes"/>
+      <point x="271.203" y="1268.124"/>
+      <point x="290.643" y="992.864"/>
+      <point x="290.643" y="635.143" type="curve" smooth="yes"/>
+      <point x="290.643" y="292.296"/>
+      <point x="260.042" y="96.169"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>805.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>831.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>849.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>883.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>898.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>kgreenlandic</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

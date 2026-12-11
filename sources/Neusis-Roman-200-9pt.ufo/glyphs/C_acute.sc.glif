@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Cacute.sc" format="2">
+  <advance width="2377"/>
+  <outline>
+    <contour>
+      <point x="2202" y="1620" type="line"/>
+      <point x="1991.392" y="1985.445"/>
+      <point x="1614.278" y="2162"/>
+      <point x="1269.5" y="2162" type="curve" smooth="yes"/>
+      <point x="674.385" y="2162"/>
+      <point x="189" y="1668.572"/>
+      <point x="189" y="1064.25" type="curve" smooth="yes"/>
+      <point x="189" y="463.004"/>
+      <point x="669.879" y="-33"/>
+      <point x="1270" y="-33" type="curve" smooth="yes"/>
+      <point x="1618.951" y="-33"/>
+      <point x="1989.243" y="143.123"/>
+      <point x="2202" y="508" type="curve"/>
+      <point x="2120" y="650" type="line"/>
+      <point x="2007.726" y="456.649"/>
+      <point x="1872.989" y="337.341"/>
+      <point x="1819" y="292" type="curve" smooth="yes"/>
+      <point x="1689.126" y="182.93"/>
+      <point x="1528.594" y="119"/>
+      <point x="1344" y="119" type="curve" smooth="yes"/>
+      <point x="836.226" y="119"/>
+      <point x="418.485" y="597.407"/>
+      <point x="418.485" y="1148.513" type="curve" smooth="yes"/>
+      <point x="418.485" y="1615.328"/>
+      <point x="739.52" y="2009"/>
+      <point x="1195" y="2009" type="curve" smooth="yes"/>
+      <point x="1630.661" y="2009"/>
+      <point x="1995.261" y="1627.093"/>
+      <point x="2041" y="1341" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1075.228" y="2276" type="line"/>
+      <point x="1185.289" y="2390.975"/>
+      <point x="1297.097" y="2495.624"/>
+      <point x="1415" y="2595" type="curve"/>
+      <point x="1270.672" y="2715" type="line"/>
+      <point x="1182.949" y="2563.558"/>
+      <point x="1086.033" y="2418.892"/>
+      <point x="975" y="2276" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

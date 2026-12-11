@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="I" format="2">
+  <advance width="855"/>
+  <unicode hex="0049"/>
+  <outline>
+    <contour>
+      <point x="206" y="0" type="curve"/>
+      <point x="576" y="0" type="line"/>
+      <point x="1039" y="2626" type="line" smooth="yes"/>
+      <point x="1061.546" y="2753.875"/>
+      <point x="1080.803" y="2854.579"/>
+      <point x="1094" y="2879" type="curve"/>
+      <point x="662" y="2722" type="line"/>
+      <point x="675" y="2651" type="line"/>
+      <point x="743.737" y="2625.502"/>
+      <point x="725.972" y="2597.892"/>
+      <point x="670.667" y="2197.556" type="curve" smooth="yes"/>
+      <point x="569.48" y="1465.099"/>
+      <point x="475.198" y="1032.018"/>
+      <point x="439.227" y="860.682" type="curve" smooth="yes"/>
+      <point x="339.287" y="384.653"/>
+      <point x="342.425" y="238.472"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>367.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>379.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>391.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>403.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>403.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/cap.I.italic.cursive</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

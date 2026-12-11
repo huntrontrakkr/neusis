@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sterling" format="2">
+  <advance width="1988"/>
+  <unicode hex="00A3"/>
+  <outline>
+    <contour>
+      <point x="-34" y="0" type="line"/>
+      <point x="1664" y="0" type="line"/>
+      <point x="1664" y="118" type="line"/>
+      <point x="478" y="118" type="line"/>
+      <point x="538.966" y="173.329"/>
+      <point x="694.559" y="311.11"/>
+      <point x="737" y="552" type="curve" smooth="yes"/>
+      <point x="882" y="1375" type="line"/>
+      <point x="1359" y="1375" type="line"/>
+      <point x="1400" y="1493" type="line"/>
+      <point x="903" y="1493" type="line"/>
+      <point x="1054" y="2360" type="line" smooth="yes"/>
+      <point x="1096.966" y="2606.699"/>
+      <point x="1336.379" y="2807"/>
+      <point x="1578" y="2807" type="curve" smooth="yes"/>
+      <point x="1854.238" y="2807"/>
+      <point x="1941.738" y="2569.951"/>
+      <point x="1956" y="2538" type="curve"/>
+      <point x="2022" y="2625" type="line"/>
+      <point x="1947.344" y="2813.835"/>
+      <point x="1767.194" y="2913"/>
+      <point x="1575" y="2913" type="curve" smooth="yes"/>
+      <point x="1266.44" y="2913"/>
+      <point x="957.081" y="2663.025"/>
+      <point x="899" y="2338" type="curve" smooth="yes"/>
+      <point x="748" y="1493" type="line"/>
+      <point x="250" y="1493" type="line"/>
+      <point x="250" y="1375" type="line"/>
+      <point x="727" y="1375" type="line"/>
+      <point x="587" y="579" type="line" smooth="yes"/>
+      <point x="550.404" y="370.924"/>
+      <point x="410.288" y="229.453"/>
+      <point x="257.883" y="163.722" type="curve" smooth="yes"/>
+      <point x="169.332" y="125.53"/>
+      <point x="96.125" y="121.163"/>
+      <point x="8" y="118" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

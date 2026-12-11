@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECA.sc.cv04" format="2">
+  <advance width="724"/>
+  <outline>
+    <contour>
+      <point x="200" y="0" type="curve"/>
+      <point x="500" y="0" type="line"/>
+      <point x="498.49" y="111.761"/>
+      <point x="536.601" y="466.756"/>
+      <point x="669" y="1263" type="curve" smooth="yes"/>
+      <point x="767.552" y="1855.691"/>
+      <point x="831.699" y="2064.68"/>
+      <point x="859" y="2137" type="curve"/>
+      <point x="548" y="2023" type="line"/>
+      <point x="549.905" y="1960.765"/>
+      <point x="544.512" y="1756.658"/>
+      <point x="399" y="911" type="curve" smooth="yes"/>
+      <point x="280.279" y="221.04"/>
+      <point x="219.322" y="49.322"/>
+    </contour>
+    <contour>
+      <point x="325" y="-305" type="line"/>
+      <point x="389" y="-258" type="line"/>
+      <point x="414" y="-186" type="line"/>
+      <point x="389" y="-122" type="line"/>
+      <point x="325" y="-97" type="line"/>
+      <point x="251" y="-122" type="line"/>
+      <point x="204" y="-186" type="line"/>
+      <point x="204" y="-258" type="line"/>
+      <point x="251" y="-305" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

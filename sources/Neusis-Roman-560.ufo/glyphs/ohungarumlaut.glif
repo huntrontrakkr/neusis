@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohungarumlaut" format="2">
+  <advance width="2202"/>
+  <unicode hex="0151"/>
+  <outline>
+    <contour>
+      <point x="1101" y="-45" type="curve" smooth="yes"/>
+      <point x="1629.466" y="-45"/>
+      <point x="2037" y="409.657"/>
+      <point x="2037" y="935.75" type="curve" smooth="yes"/>
+      <point x="2037" y="1472.728"/>
+      <point x="1617.573" y="1917"/>
+      <point x="1101.5" y="1917" type="curve" smooth="yes"/>
+      <point x="604.738" y="1917"/>
+      <point x="165" y="1499.108"/>
+      <point x="165" y="936" type="curve" smooth="yes"/>
+      <point x="165" y="393.954"/>
+      <point x="585.633" y="-45"/>
+    </contour>
+    <contour>
+      <point x="1234" y="224" type="curve" smooth="yes"/>
+      <point x="892.531" y="224"/>
+      <point x="570.345" y="676.547"/>
+      <point x="570.345" y="1116.127" type="curve" smooth="yes"/>
+      <point x="570.345" y="1388.655"/>
+      <point x="711.275" y="1648"/>
+      <point x="969" y="1648" type="curve" smooth="yes"/>
+      <point x="1306.309" y="1648"/>
+      <point x="1632.645" y="1200.162"/>
+      <point x="1632.645" y="755.913" type="curve" smooth="yes"/>
+      <point x="1632.645" y="481.356"/>
+      <point x="1489.948" y="224"/>
+    </contour>
+    <contour>
+      <point x="535.999" y="2377" type="line"/>
+      <point x="704.165" y="2536.216"/>
+      <point x="868.871" y="2682.5"/>
+      <point x="1035.999" y="2822" type="curve"/>
+      <point x="783.999" y="3034" type="line"/>
+      <point x="653.828" y="2807.143"/>
+      <point x="514.476" y="2591.001"/>
+      <point x="359.999" y="2377" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1342.261" y="2377" type="line"/>
+      <point x="1510.676" y="2536.216"/>
+      <point x="1675.626" y="2682.5"/>
+      <point x="1843.001" y="2822" type="curve"/>
+      <point x="1590.628" y="3034" type="line"/>
+      <point x="1460.265" y="2807.143"/>
+      <point x="1320.706" y="2591.001"/>
+      <point x="1166.001" y="2377" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1130.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1122.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1113.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1101.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1094.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>ohungarumlaut</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

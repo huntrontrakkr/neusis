@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE.sc" format="2">
+  <advance width="2526"/>
+  <outline>
+    <contour>
+      <point x="87" y="0" type="curve"/>
+      <point x="374" y="0" type="line"/>
+      <point x="386.547" y="75.718"/>
+      <point x="409.1" y="179.599"/>
+      <point x="519" y="520" type="curve"/>
+      <point x="1353" y="520" type="line"/>
+      <point x="1445.713" y="241.849"/>
+      <point x="1479.537" y="101.585"/>
+      <point x="1498" y="0" type="curve"/>
+      <point x="2390" y="0" type="line"/>
+      <point x="2351" y="223" type="line"/>
+      <point x="1761" y="223" type="line"/>
+      <point x="1718.883" y="319.371"/>
+      <point x="1615.439" y="559.805"/>
+      <point x="1457" y="979" type="curve"/>
+      <point x="2101" y="979" type="line"/>
+      <point x="2140" y="1201" type="line"/>
+      <point x="1377" y="1201" type="line"/>
+      <point x="1259.725" y="1536.545"/>
+      <point x="1193.178" y="1756.714"/>
+      <point x="1147" y="1906" type="curve"/>
+      <point x="2312" y="1906" type="line"/>
+      <point x="2351" y="2129" type="line"/>
+      <point x="1080" y="2129" type="line"/>
+      <point x="835" y="2039" type="line"/>
+      <point x="786.388" y="1785.652"/>
+      <point x="601.615" y="1256.487"/>
+      <point x="515" y="1018" type="curve" smooth="yes"/>
+      <point x="349.311" y="561.788"/>
+      <point x="200.26" y="198.877"/>
+    </contour>
+    <contour>
+      <point x="596" y="742" type="line"/>
+      <point x="719.18" y="1064.834"/>
+      <point x="821.922" y="1335.936"/>
+      <point x="936" y="1543" type="curve"/>
+      <point x="1041.362" y="1349.866"/>
+      <point x="1117.646" y="1160.954"/>
+      <point x="1276" y="742" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="second" format="2">
+  <advance width="1030"/>
+  <unicode hex="2033"/>
+  <outline>
+    <contour>
+      <point x="145" y="1872" type="curve"/>
+      <point x="180" y="1872" type="line"/>
+      <point x="217.83" y="2087.099"/>
+      <point x="298.855" y="2379.868"/>
+      <point x="578" y="2868" type="curve"/>
+      <point x="472" y="2868" type="line"/>
+      <point x="368.869" y="2688.251"/>
+      <point x="242.848" y="2416.787"/>
+    </contour>
+    <contour>
+      <point x="451" y="1872" type="curve"/>
+      <point x="486" y="1872" type="line"/>
+      <point x="523.83" y="2087.099"/>
+      <point x="604.855" y="2379.868"/>
+      <point x="884" y="2868" type="curve"/>
+      <point x="778" y="2868" type="line"/>
+      <point x="674.869" y="2688.251"/>
+      <point x="548.848" y="2416.787"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>344.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>375.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>405.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>450.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>473.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.second</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

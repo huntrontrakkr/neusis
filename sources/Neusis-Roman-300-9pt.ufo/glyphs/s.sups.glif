@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s.sups" format="2">
+  <advance width="896"/>
+  <outline>
+    <contour>
+      <point x="723" y="2667" type="line"/>
+      <point x="614.492" y="2706.203"/>
+      <point x="508.581" y="2723"/>
+      <point x="403" y="2723" type="curve" smooth="yes"/>
+      <point x="229.887" y="2723"/>
+      <point x="123.371" y="2579.461"/>
+      <point x="123.371" y="2442.732" type="curve" smooth="yes"/>
+      <point x="123.371" y="2245.381"/>
+      <point x="332.583" y="2148.441"/>
+      <point x="420" y="2117" type="curve" smooth="yes"/>
+      <point x="521.381" y="2080.537"/>
+      <point x="639" y="2009.409"/>
+      <point x="639" y="1889" type="curve" smooth="yes"/>
+      <point x="639" y="1780.006"/>
+      <point x="525.22" y="1671.648"/>
+      <point x="395" y="1719" type="curve" smooth="yes"/>
+      <point x="278.031" y="1761.533"/>
+      <point x="235.765" y="1777.109"/>
+      <point x="209" y="1787" type="curve"/>
+      <point x="142" y="1671" type="line"/>
+      <point x="241.191" y="1634.523"/>
+      <point x="346.514" y="1614"/>
+      <point x="462" y="1614" type="curve" smooth="yes"/>
+      <point x="648.433" y="1614"/>
+      <point x="773.25" y="1771.135"/>
+      <point x="773.25" y="1926.125" type="curve" smooth="yes"/>
+      <point x="773.25" y="2053.082"/>
+      <point x="703.699" y="2144.696"/>
+      <point x="596.005" y="2213.689" type="curve" smooth="yes"/>
+      <point x="474.549" y="2291.498"/>
+      <point x="258.25" y="2325.03"/>
+      <point x="258.25" y="2481.125" type="curve" smooth="yes"/>
+      <point x="258.25" y="2552.44"/>
+      <point x="333.238" y="2666.158"/>
+      <point x="457" y="2621" type="curve" smooth="yes"/>
+      <point x="549.371" y="2587.295"/>
+      <point x="602.074" y="2567.912"/>
+      <point x="655" y="2549" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>414.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>437.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>460.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>494.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>511.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>s.sups</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

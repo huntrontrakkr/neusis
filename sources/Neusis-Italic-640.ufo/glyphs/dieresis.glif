@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance width="2010"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="630" y="2447" type="line"/>
+      <point x="783" y="2575" type="line"/>
+      <point x="817" y="2772" type="line"/>
+      <point x="717" y="2945" type="line"/>
+      <point x="530" y="3013" type="line"/>
+      <point x="342" y="2945" type="line"/>
+      <point x="242" y="2772" type="line"/>
+      <point x="277" y="2575" type="line"/>
+      <point x="430" y="2447" type="line"/>
+    </contour>
+    <contour>
+      <point x="1580" y="2447" type="line"/>
+      <point x="1733" y="2575" type="line"/>
+      <point x="1768" y="2772" type="line"/>
+      <point x="1668" y="2945" type="line"/>
+      <point x="1480" y="3013" type="line"/>
+      <point x="1292" y="2945" type="line"/>
+      <point x="1193" y="2772" type="line"/>
+      <point x="1227" y="2575" type="line"/>
+      <point x="1380" y="2447" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="foursuperior" format="2">
+  <advance width="1349"/>
+  <unicode hex="2074"/>
+  <outline>
+    <contour>
+      <point x="146" y="2154" type="curve"/>
+      <point x="134" y="2087" type="line"/>
+      <point x="783" y="2087" type="line"/>
+      <point x="727.446" y="1770.784"/>
+      <point x="708.7" y="1700.798"/>
+      <point x="688" y="1640" type="curve"/>
+      <point x="811" y="1685" type="line"/>
+      <point x="786.425" y="1830.519"/>
+      <point x="842.145" y="1895.06"/>
+      <point x="872" y="2087" type="curve"/>
+      <point x="1192" y="2087" type="line"/>
+      <point x="1214" y="2212" type="line"/>
+      <point x="1111.761" y="2174.837"/>
+      <point x="1002.776" y="2153.897"/>
+      <point x="883" y="2154" type="curve"/>
+      <point x="1009.541" y="2962.528"/>
+      <point x="1069.163" y="3206.45"/>
+      <point x="1090" y="3267" type="curve"/>
+      <point x="963" y="3221" type="line"/>
+      <point x="736.656" y="2828.374"/>
+      <point x="467.83" y="2476.752"/>
+    </contour>
+    <contour>
+      <point x="230" y="2154" type="line"/>
+      <point x="509.518" y="2441.201"/>
+      <point x="745.397" y="2746.225"/>
+      <point x="949" y="3079" type="curve"/>
+      <point x="896.17" y="2724.103"/>
+      <point x="844.362" y="2423.828"/>
+      <point x="794.686" y="2154" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

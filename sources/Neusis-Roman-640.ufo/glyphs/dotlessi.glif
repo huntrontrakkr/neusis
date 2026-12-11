@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi" format="2">
+  <advance width="1034"/>
+  <unicode hex="0131"/>
+  <outline>
+    <contour>
+      <point x="238" y="0" type="curve"/>
+      <point x="813" y="0" type="line"/>
+      <point x="792.046" y="105.752"/>
+      <point x="778.73" y="222.834"/>
+      <point x="770" y="354" type="curve" smooth="yes"/>
+      <point x="754.407" y="588.283"/>
+      <point x="727.438" y="1072.002"/>
+      <point x="727.438" y="1303.5" type="curve" smooth="yes"/>
+      <point x="727.438" y="1634.14"/>
+      <point x="760.638" y="1794.595"/>
+      <point x="778" y="1883" type="curve"/>
+      <point x="221" y="1680" type="line"/>
+      <point x="283.227" y="1334.773"/>
+      <point x="290" y="767.276"/>
+      <point x="290" y="621" type="curve" smooth="yes"/>
+      <point x="290" y="304.106"/>
+      <point x="253.148" y="84.756"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-844.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-822.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-799.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-764.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>-743.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>dotlessi</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

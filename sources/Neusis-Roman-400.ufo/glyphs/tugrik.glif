@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tugrik" format="2">
+  <advance width="2414"/>
+  <unicode hex="20AE"/>
+  <outline>
+    <contour>
+      <point x="1003" y="0" type="curve"/>
+      <point x="1411" y="0" type="line"/>
+      <point x="1388.735" y="126.793"/>
+      <point x="1371.886" y="291.832"/>
+      <point x="1351" y="1153" type="curve"/>
+      <point x="1819" y="1323" type="line"/>
+      <point x="1782" y="1532" type="line"/>
+      <point x="1347" y="1373" type="line"/>
+      <point x="1343" y="1595" type="line"/>
+      <point x="1819" y="1768" type="line"/>
+      <point x="1782" y="1977" type="line"/>
+      <point x="1341" y="1816" type="line"/>
+      <point x="1339.491" y="2209.543"/>
+      <point x="1352.315" y="2470.306"/>
+      <point x="1360" y="2645" type="curve"/>
+      <point x="2248" y="2645" type="line"/>
+      <point x="2287" y="2868" type="line"/>
+      <point x="126" y="2868" type="line"/>
+      <point x="165" y="2645" type="line"/>
+      <point x="1005" y="2645" type="line"/>
+      <point x="1013.522" y="2582.323"/>
+      <point x="1027.259" y="2456.336"/>
+      <point x="1046" y="1709" type="curve"/>
+      <point x="632" y="1558" type="line"/>
+      <point x="669" y="1349" type="line"/>
+      <point x="1050" y="1488" type="line"/>
+      <point x="1052" y="1266" type="line"/>
+      <point x="632" y="1113" type="line"/>
+      <point x="669" y="904" type="line"/>
+      <point x="1052" y="1044" type="line"/>
+      <point x="1046.729" y="287.095"/>
+      <point x="1019.344" y="95.271"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1161.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1184.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1207.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1241.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1258.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>pt.tugrik</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

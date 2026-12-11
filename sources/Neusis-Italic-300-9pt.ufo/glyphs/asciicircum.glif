@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="1855"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="180" y="1946" type="curve"/>
+      <point x="255" y="1872" type="line"/>
+      <point x="687.625" y="2293.674"/>
+      <point x="903.861" y="2479.38"/>
+      <point x="1040" y="2582" type="curve"/>
+      <point x="1102.694" y="2510.966"/>
+      <point x="1210.053" y="2415.593"/>
+      <point x="1574" y="1872" type="curve"/>
+      <point x="1675" y="1946" type="line"/>
+      <point x="1216.033" y="2641.289"/>
+      <point x="1134.002" y="2827.118"/>
+      <point x="1098" y="2913" type="curve"/>
+      <point x="1069.767" y="2875.902"/>
+      <point x="1022.433" y="2813.164"/>
+      <point x="936" y="2721" type="curve" smooth="yes"/>
+      <point x="583.818" y="2345.465"/>
+      <point x="295.863" y="2060.062"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

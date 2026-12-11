@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Igrave.sc.cv04" format="2">
+  <advance width="784"/>
+  <outline>
+    <contour>
+      <point x="137" y="0" type="curve"/>
+      <point x="665" y="0" type="line"/>
+      <point x="665.455" y="338.166"/>
+      <point x="758.701" y="984.196"/>
+      <point x="803" y="1267" type="curve" smooth="yes"/>
+      <point x="841.742" y="1514.33"/>
+      <point x="910.007" y="1857.202"/>
+      <point x="1011" y="2137" type="curve"/>
+      <point x="464" y="1937" type="line"/>
+      <point x="463.728" y="1597.317"/>
+      <point x="378.571" y="1062.691"/>
+      <point x="346" y="865" type="curve" smooth="yes"/>
+      <point x="317.566" y="692.423"/>
+      <point x="252.258" y="317.251"/>
+    </contour>
+    <contour>
+      <point x="1093.999" y="2284.998" type="line"/>
+      <point x="976.252" y="2533.835"/>
+      <point x="897.289" y="2726.735"/>
+      <point x="850.999" y="2845.998" type="curve"/>
+      <point x="559.999" y="2633.62" type="line"/>
+      <point x="674.104" y="2522.129"/>
+      <point x="794.878" y="2405.483"/>
+      <point x="918.999" y="2284.998" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

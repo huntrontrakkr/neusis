@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="angle" format="2">
+  <advance width="2357"/>
+  <unicode hex="2220"/>
+  <outline>
+    <contour>
+      <point x="145" y="0" type="line"/>
+      <point x="2038" y="0" type="line"/>
+      <point x="2017" y="118" type="line"/>
+      <point x="470" y="118" type="line"/>
+      <point x="2212" y="1580" type="line"/>
+      <point x="2028" y="1580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

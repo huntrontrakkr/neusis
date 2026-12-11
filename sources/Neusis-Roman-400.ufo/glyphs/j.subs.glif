@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j.subs" format="2">
+  <advance width="560"/>
+  <outline>
+    <contour>
+      <point x="174" y="255" type="line"/>
+      <point x="195.489" y="127.651"/>
+      <point x="205.125" y="-172.694"/>
+      <point x="205.125" y="-576.734" type="curve" smooth="yes"/>
+      <point x="205.125" y="-770.585"/>
+      <point x="199.095" y="-941.784"/>
+      <point x="196" y="-1008" type="curve" smooth="yes"/>
+      <point x="190.587" y="-1123.828"/>
+      <point x="57.582" y="-1179.533"/>
+      <point x="-29" y="-1107" type="curve"/>
+      <point x="-86" y="-1206" type="line"/>
+      <point x="-26.931" y="-1255.835"/>
+      <point x="38.993" y="-1269.655"/>
+      <point x="87.898" y="-1269.655" type="curve" smooth="yes"/>
+      <point x="234.209" y="-1269.655"/>
+      <point x="369.741" y="-1154.65"/>
+      <point x="363" y="-985" type="curve" smooth="yes"/>
+      <point x="352.157" y="-712.12"/>
+      <point x="343.636" y="-389.796"/>
+      <point x="343.636" y="-188.636" type="curve" smooth="yes"/>
+      <point x="343.636" y="165.444"/>
+      <point x="358.824" y="272.205"/>
+      <point x="368" y="325" type="curve"/>
+    </contour>
+    <contour>
+      <point x="309" y="518" type="line"/>
+      <point x="362" y="563" type="line"/>
+      <point x="374" y="631" type="line"/>
+      <point x="339" y="691" type="line"/>
+      <point x="274" y="715" type="line"/>
+      <point x="209" y="691" type="line"/>
+      <point x="174" y="631" type="line"/>
+      <point x="186" y="563" type="line"/>
+      <point x="239" y="518" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>234.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>257.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>280.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>314.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>331.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>j.subs</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

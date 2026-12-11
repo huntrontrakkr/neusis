@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endash" format="2">
+  <advance width="2610"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="259" y="949" type="line"/>
+      <point x="2351" y="949" type="line"/>
+      <point x="2386" y="1145" type="line"/>
+      <point x="224" y="1145" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

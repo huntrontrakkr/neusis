@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccaron.sc" format="2">
+  <advance width="2291"/>
+  <outline>
+    <contour>
+      <point x="2392" y="1732" type="line"/>
+      <point x="2209.413" y="2042.891"/>
+      <point x="1895.878" y="2162"/>
+      <point x="1610" y="2162" type="curve" smooth="yes"/>
+      <point x="923.262" y="2162"/>
+      <point x="317.941" y="1530.614"/>
+      <point x="317.941" y="868.062" type="curve" smooth="yes"/>
+      <point x="317.941" y="361.942"/>
+      <point x="688.772" y="-33"/>
+      <point x="1222" y="-33" type="curve" smooth="yes"/>
+      <point x="1624.795" y="-33"/>
+      <point x="2083.486" y="200.403"/>
+      <point x="2344" y="650" type="curve"/>
+      <point x="2229" y="849" type="line"/>
+      <point x="2125.163" y="670.993"/>
+      <point x="1829.35" y="235"/>
+      <point x="1397" y="235" type="curve" smooth="yes"/>
+      <point x="998.907" y="235"/>
+      <point x="666.483" y="586.664"/>
+      <point x="666.483" y="1038.484" type="curve" smooth="yes"/>
+      <point x="666.483" y="1510.764"/>
+      <point x="1020.824" y="1893"/>
+      <point x="1435" y="1893" type="curve" smooth="yes"/>
+      <point x="1782.486" y="1893"/>
+      <point x="2077.518" y="1618.432"/>
+      <point x="2136" y="1289" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1261" y="2822" type="curve"/>
+      <point x="1146" y="2670.297" type="line"/>
+      <point x="1357.016" y="2534.304"/>
+      <point x="1502.714" y="2402.873"/>
+      <point x="1595" y="2311" type="curve"/>
+      <point x="1822.551" y="2476.812"/>
+      <point x="2021.818" y="2592.273"/>
+      <point x="2172" y="2670.297" type="curve"/>
+      <point x="2110" y="2822" type="line"/>
+      <point x="1971.385" y="2757.79"/>
+      <point x="1818.458" y="2696.868"/>
+      <point x="1654" y="2640.355" type="curve"/>
+      <point x="1490.907" y="2703.03"/>
+      <point x="1359.46" y="2767.563"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

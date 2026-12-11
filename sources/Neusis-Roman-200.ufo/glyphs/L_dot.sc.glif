@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot.sc" format="2">
+  <advance width="2038"/>
+  <outline>
+    <contour>
+      <point x="282" y="0" type="curve"/>
+      <point x="1500" y="0" type="line"/>
+      <point x="1480" y="118" type="line"/>
+      <point x="484" y="118" type="line"/>
+      <point x="481.966" y="163.099"/>
+      <point x="475.465" y="367.107"/>
+      <point x="470.149" y="618.071" type="curve" smooth="yes"/>
+      <point x="464.101" y="903.606"/>
+      <point x="460.692" y="1174.314"/>
+      <point x="460.692" y="1370.538" type="curve" smooth="yes"/>
+      <point x="460.692" y="1940.796"/>
+      <point x="475.338" y="2069.983"/>
+      <point x="487" y="2137" type="curve"/>
+      <point x="276" y="2060" type="line"/>
+      <point x="304.555" y="1894.763"/>
+      <point x="309.286" y="1365.655"/>
+      <point x="309.286" y="824" type="curve" smooth="yes"/>
+      <point x="309.286" y="335.506"/>
+      <point x="298.922" y="115.029"/>
+    </contour>
+    <contour>
+      <point x="1929" y="596" type="line"/>
+      <point x="1981" y="641" type="line"/>
+      <point x="1994" y="709" type="line"/>
+      <point x="1959" y="769" type="line"/>
+      <point x="1894" y="793" type="line"/>
+      <point x="1829" y="769" type="line"/>
+      <point x="1794" y="709" type="line"/>
+      <point x="1806" y="641" type="line"/>
+      <point x="1859" y="596" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the font's TrueType outline</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
