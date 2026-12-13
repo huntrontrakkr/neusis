@@ -8,7 +8,7 @@ an italic, each in every weight from ExtraLight (200) to Bold (700), with an opt
 
 ![Proof - weights](documentation/Proof%20-%20weights.png)
 
-Version 1.000. Designed by Wade Hunter.
+Version 1.001. Designed by Wade Hunter.
 
 ## The fonts
 

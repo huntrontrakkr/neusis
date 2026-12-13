@@ -51,7 +51,7 @@
       <key>at</key>
       <integer>0</integer>
       <key>b</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>b.cv03</key>
       <integer>-40</integer>
       <key>baht</key>
@@ -628,14 +628,6 @@
       <integer>-64</integer>
       <key>oe.open</key>
       <integer>-64</integer>
-      <key>one</key>
-      <integer>0</integer>
-      <key>one.cv03</key>
-      <integer>0</integer>
-      <key>one.dnom</key>
-      <integer>0</integer>
-      <key>one.numr</key>
-      <integer>0</integer>
       <key>onesuperior</key>
       <integer>0</integer>
       <key>onesuperior.cv03</key>
@@ -1285,7 +1277,7 @@
       <key>numbersign</key>
       <integer>20</integer>
       <key>onesuperior</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>onesuperior.cv03</key>
       <integer>40</integer>
       <key>ordfeminine</key>
@@ -1514,7 +1506,7 @@
       <key>numbersign</key>
       <integer>20</integer>
       <key>onesuperior</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>onesuperior.cv03</key>
       <integer>40</integer>
       <key>ordfeminine</key>
@@ -4512,7 +4504,7 @@
       <key>P</key>
       <integer>0</integer>
       <key>R</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>S</key>
       <integer>-84</integer>
       <key>T</key>
@@ -4592,7 +4584,7 @@
       <key>guarani</key>
       <integer>8</integer>
       <key>h</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>h.cv03</key>
       <integer>0</integer>
       <key>hryvnia</key>
@@ -4600,7 +4592,7 @@
       <key>infinity</key>
       <integer>0</integer>
       <key>k</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>k.cv03</key>
       <integer>0</integer>
       <key>kip</key>
@@ -8333,17 +8325,17 @@
       <key>AE.cv04</key>
       <integer>0</integer>
       <key>B</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>B.cv04</key>
       <integer>-24</integer>
       <key>C</key>
       <integer>-100</integer>
       <key>D</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>D.cv04</key>
       <integer>-24</integer>
       <key>E</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>E.cv04</key>
       <integer>-24</integer>
       <key>Eng</key>
@@ -8351,17 +8343,17 @@
       <key>Eng.cv04</key>
       <integer>-20</integer>
       <key>F</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>F.cv04</key>
       <integer>-24</integer>
       <key>G</key>
       <integer>-100</integer>
       <key>H</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>H.cv04</key>
       <integer>-24</integer>
       <key>I</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>I.cv04</key>
       <integer>-24</integer>
       <key>J</key>
@@ -8369,11 +8361,11 @@
       <key>J.cv04</key>
       <integer>0</integer>
       <key>K</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>K.cv04</key>
       <integer>-24</integer>
       <key>L</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>L.cv04</key>
       <integer>-24</integer>
       <key>M</key>
@@ -8391,7 +8383,7 @@
       <key>OE.cv04</key>
       <integer>-92</integer>
       <key>P</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>P.cv04</key>
       <integer>-24</integer>
       <key>Q</key>
@@ -8967,8 +8959,6 @@
       <integer>0</integer>
       <key>Q.stick</key>
       <integer>0</integer>
-      <key>R</key>
-      <integer>0</integer>
       <key>R.cv04</key>
       <integer>0</integer>
       <key>T</key>
@@ -9403,8 +9393,6 @@
       <key>Q</key>
       <integer>0</integer>
       <key>Q.stick</key>
-      <integer>0</integer>
-      <key>R</key>
       <integer>0</integer>
       <key>T</key>
       <integer>-44</integer>
@@ -12227,6 +12215,8 @@
       <integer>-16</integer>
       <key>E</key>
       <integer>-16</integer>
+      <key>Eng</key>
+      <integer>0</integer>
       <key>Eng.cv04</key>
       <integer>-16</integer>
       <key>Euro</key>
@@ -12245,8 +12235,12 @@
       <integer>-16</integer>
       <key>L</key>
       <integer>-16</integer>
+      <key>M</key>
+      <integer>0</integer>
       <key>M.cv04</key>
       <integer>-16</integer>
+      <key>N</key>
+      <integer>0</integer>
       <key>N.cv04</key>
       <integer>-16</integer>
       <key>P</key>
@@ -17227,7 +17221,7 @@
       <key>asterisk</key>
       <integer>-120</integer>
       <key>b</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>b.cv03</key>
       <integer>-16</integer>
       <key>baht</key>
@@ -17392,7 +17386,7 @@
       <key>asterisk</key>
       <integer>-120</integer>
       <key>b</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>b.cv03</key>
       <integer>-16</integer>
       <key>baht</key>
@@ -17922,21 +17916,21 @@
       <key>AE</key>
       <integer>-64</integer>
       <key>AE.cv04</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>B</key>
       <integer>-16</integer>
       <key>B.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>C</key>
       <integer>-24</integer>
       <key>D</key>
       <integer>-16</integer>
       <key>D.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>E</key>
       <integer>-16</integer>
       <key>E.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>Eng</key>
       <integer>0</integer>
       <key>Eng.cv04</key>
@@ -17946,47 +17940,47 @@
       <key>F</key>
       <integer>-16</integer>
       <key>F.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>G</key>
       <integer>-24</integer>
       <key>H</key>
       <integer>-16</integer>
       <key>H.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>I</key>
       <integer>-16</integer>
       <key>I.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>J</key>
-      <integer>-64</integer>
+      <integer>-60</integer>
       <key>J.cv04</key>
       <integer>-48</integer>
       <key>K</key>
       <integer>-16</integer>
       <key>K.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>L</key>
       <integer>-16</integer>
       <key>L.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>M</key>
       <integer>0</integer>
       <key>M.cv04</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>N</key>
       <integer>0</integer>
       <key>N.cv04</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>O</key>
       <integer>-24</integer>
       <key>OE</key>
-      <integer>-32</integer>
-      <key>OE.cv04</key>
       <integer>-28</integer>
+      <key>OE.cv04</key>
+      <integer>-24</integer>
       <key>P</key>
       <integer>-16</integer>
       <key>P.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>Q</key>
       <integer>-24</integer>
       <key>Q.stick</key>
@@ -17994,11 +17988,11 @@
       <key>R</key>
       <integer>-20</integer>
       <key>R.cv04</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>S</key>
-      <integer>-36</integer>
+      <integer>-40</integer>
       <key>T</key>
-      <integer>-108</integer>
+      <integer>-116</integer>
       <key>T.cv04</key>
       <integer>-108</integer>
       <key>Thorn.cv04</key>
@@ -18028,21 +18022,21 @@
       <key>Z.cv04</key>
       <integer>-44</integer>
       <key>a</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>a.cv03</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>ae</key>
       <integer>-24</integer>
       <key>ampersand</key>
       <integer>-16</integer>
       <key>asterisk</key>
       <integer>-16</integer>
-      <key>at</key>
-      <integer>0</integer>
       <key>b</key>
       <integer>-16</integer>
       <key>b.cv03</key>
       <integer>-16</integer>
+      <key>braceleft</key>
+      <integer>28</integer>
       <key>braceright</key>
       <integer>-20</integer>
       <key>bracketleft</key>
@@ -18050,21 +18044,21 @@
       <key>bracketright</key>
       <integer>-20</integer>
       <key>c</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>colon</key>
       <integer>0</integer>
       <key>comma</key>
       <integer>-24</integer>
       <key>d</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>d.cv03</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>dollar</key>
-      <integer>0</integer>
+      <integer>-20</integer>
       <key>e</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>e.open</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>eight</key>
       <integer>-24</integer>
       <key>eight.dnom</key>
@@ -18082,7 +18076,7 @@
       <key>eng.cv03</key>
       <integer>0</integer>
       <key>exclam</key>
-      <integer>-20</integer>
+      <integer>-16</integer>
       <key>five</key>
       <integer>0</integer>
       <key>five.dnom</key>
@@ -18098,17 +18092,13 @@
       <key>four.numr</key>
       <integer>-28</integer>
       <key>g</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>g.openTail</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>germandbls</key>
       <integer>-16</integer>
       <key>germandbls.cv03</key>
       <integer>-16</integer>
-      <key>guillemotright</key>
-      <integer>0</integer>
-      <key>guilsinglright</key>
-      <integer>0</integer>
       <key>h</key>
       <integer>-16</integer>
       <key>h.cv03</key>
@@ -18132,19 +18122,19 @@
       <key>n.cv03</key>
       <integer>0</integer>
       <key>numbersign</key>
-      <integer>-36</integer>
+      <integer>-28</integer>
       <key>o</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>o.cornered</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>oe</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>oe.cornered</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>oe.cornered.open</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>oe.open</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>one</key>
       <integer>0</integer>
       <key>one.cv03</key>
@@ -18168,11 +18158,11 @@
       <key>periodcentered</key>
       <integer>0</integer>
       <key>q</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>q.curled</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>q.cv03</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>question</key>
       <integer>0</integer>
       <key>questiondown</key>
@@ -18200,9 +18190,9 @@
       <key>rupeeIndian</key>
       <integer>0</integer>
       <key>s</key>
-      <integer>-24</integer>
+      <integer>-20</integer>
       <key>semicolon</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>seven</key>
       <integer>0</integer>
       <key>seven.dnom</key>
@@ -18266,13 +18256,13 @@
       <key>z</key>
       <integer>-20</integer>
       <key>zero</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>zero.dnom</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>zero.numr</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>zero.slash</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
     </dict>
     <key>analemma</key>
     <dict>
@@ -18794,6 +18784,8 @@
       <integer>0</integer>
       <key>asterisk</key>
       <integer>-48</integer>
+      <key>b</key>
+      <integer>0</integer>
       <key>b.cv03</key>
       <integer>0</integer>
       <key>braceright</key>
@@ -18936,7 +18928,7 @@
       <key>S</key>
       <integer>-40</integer>
       <key>T</key>
-      <integer>-280</integer>
+      <integer>-284</integer>
       <key>T.cv04</key>
       <integer>-264</integer>
       <key>V</key>
@@ -19133,7 +19125,7 @@
       <key>S</key>
       <integer>-40</integer>
       <key>T</key>
-      <integer>-280</integer>
+      <integer>-284</integer>
       <key>T.cv04</key>
       <integer>-264</integer>
       <key>V</key>
@@ -21464,7 +21456,7 @@
       <key>at</key>
       <integer>0</integer>
       <key>b</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>b.cv03</key>
       <integer>0</integer>
       <key>braceleft</key>
@@ -21756,9 +21748,9 @@
       <key>at</key>
       <integer>-20</integer>
       <key>b</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>b.cv03</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>braceleft</key>
       <integer>0</integer>
       <key>bracketright</key>
@@ -21982,17 +21974,17 @@
       <key>W.cv04</key>
       <integer>0</integer>
       <key>Y</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>Y.cv04</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>arrowup</key>
       <integer>0</integer>
       <key>arrowupdn</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>asciicircum</key>
       <integer>0</integer>
       <key>asterisk</key>
-      <integer>104</integer>
+      <integer>96</integer>
       <key>backslash</key>
       <integer>40</integer>
       <key>baht</key>
@@ -22008,11 +22000,11 @@
       <key>capitulum</key>
       <integer>0</integer>
       <key>caron</key>
-      <integer>152</integer>
+      <integer>148</integer>
       <key>cedi</key>
       <integer>0</integer>
       <key>circumflex</key>
-      <integer>100</integer>
+      <integer>92</integer>
       <key>colonmonetary</key>
       <integer>0</integer>
       <key>comma</key>
@@ -22020,23 +22012,21 @@
       <key>dagger</key>
       <integer>0</integer>
       <key>degree</key>
-      <integer>80</integer>
+      <integer>72</integer>
       <key>dieresis</key>
-      <integer>124</integer>
+      <integer>120</integer>
       <key>eightsuperior</key>
-      <integer>60</integer>
-      <key>ellipsis</key>
-      <integer>0</integer>
+      <integer>56</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>fivesuperior</key>
-      <integer>108</integer>
+      <integer>100</integer>
       <key>four.numr</key>
       <integer>0</integer>
       <key>foursuperior</key>
-      <integer>24</integer>
+      <integer>20</integer>
       <key>foursuperior.cv03</key>
-      <integer>24</integer>
+      <integer>20</integer>
       <key>germandbls</key>
       <integer>0</integer>
       <key>germandbls.cv03</key>
@@ -22046,9 +22036,9 @@
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>macron</key>
-      <integer>128</integer>
+      <integer>124</integer>
       <key>minute</key>
-      <integer>56</integer>
+      <integer>52</integer>
       <key>naira</key>
       <integer>0</integer>
       <key>ninesuperior</key>
@@ -22062,39 +22052,37 @@
       <key>onesuperior.cv03</key>
       <integer>140</integer>
       <key>ordfeminine</key>
-      <integer>144</integer>
+      <integer>140</integer>
       <key>ordfeminine.cv03</key>
-      <integer>136</integer>
+      <integer>132</integer>
       <key>ordmasculine</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>paragraph</key>
-      <integer>96</integer>
+      <integer>88</integer>
       <key>parallel</key>
       <integer>0</integer>
       <key>parenleft</key>
       <integer>8</integer>
-      <key>period</key>
-      <integer>0</integer>
       <key>peso</key>
-      <integer>36</integer>
+      <integer>28</integer>
       <key>question</key>
-      <integer>164</integer>
+      <integer>156</integer>
       <key>quotedbl</key>
-      <integer>164</integer>
+      <integer>160</integer>
       <key>quotedblbase</key>
       <integer>0</integer>
       <key>quotedblleft</key>
-      <integer>68</integer>
+      <integer>64</integer>
       <key>quotedblright</key>
-      <integer>116</integer>
+      <integer>108</integer>
       <key>quoteleft</key>
-      <integer>68</integer>
+      <integer>64</integer>
       <key>quoteright</key>
-      <integer>116</integer>
+      <integer>108</integer>
       <key>quotesinglbase</key>
       <integer>0</integer>
       <key>quotesingle</key>
-      <integer>164</integer>
+      <integer>160</integer>
       <key>ring</key>
       <integer>16</integer>
       <key>ruble</key>
@@ -22104,7 +22092,7 @@
       <key>rupeeIndian</key>
       <integer>0</integer>
       <key>second</key>
-      <integer>56</integer>
+      <integer>52</integer>
       <key>section</key>
       <integer>0</integer>
       <key>sevensuperior</key>
@@ -22112,7 +22100,7 @@
       <key>sheqel</key>
       <integer>0</integer>
       <key>sixsuperior</key>
-      <integer>52</integer>
+      <integer>44</integer>
       <key>slash</key>
       <integer>100</integer>
       <key>tenge</key>
@@ -22120,7 +22108,7 @@
       <key>threesuperior</key>
       <integer>100</integer>
       <key>tilde</key>
-      <integer>116</integer>
+      <integer>108</integer>
       <key>trademark</key>
       <integer>264</integer>
       <key>tugrik</key>
@@ -22134,9 +22122,9 @@
       <key>uni2113</key>
       <integer>156</integer>
       <key>uni2196</key>
-      <integer>72</integer>
+      <integer>64</integer>
       <key>uni2198</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>uni220F</key>
       <integer>216</integer>
       <key>uni2211</key>
@@ -22144,13 +22132,13 @@
       <key>uni27E9</key>
       <integer>0</integer>
       <key>won</key>
-      <integer>184</integer>
+      <integer>180</integer>
       <key>yen</key>
-      <integer>200</integer>
+      <integer>196</integer>
       <key>zero.numr</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>zerosuperior</key>
-      <integer>84</integer>
+      <integer>76</integer>
     </dict>
     <key>d.cv03</key>
     <dict>
@@ -22169,9 +22157,9 @@
       <key>W.cv04</key>
       <integer>0</integer>
       <key>Y</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>Y.cv04</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>arrowup</key>
       <integer>0</integer>
       <key>arrowupdn</key>
@@ -22208,8 +22196,6 @@
       <integer>148</integer>
       <key>eightsuperior</key>
       <integer>88</integer>
-      <key>ellipsis</key>
-      <integer>0</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>fivesuperior</key>
@@ -22256,8 +22242,6 @@
       <integer>32</integer>
       <key>parenleft</key>
       <integer>4</integer>
-      <key>period</key>
-      <integer>0</integer>
       <key>peso</key>
       <integer>48</integer>
       <key>question</key>
@@ -23972,13 +23956,13 @@
       <key>Q.stick</key>
       <integer>-32</integer>
       <key>R</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>R.cv04</key>
       <integer>-32</integer>
       <key>S</key>
       <integer>-56</integer>
       <key>T</key>
-      <integer>-136</integer>
+      <integer>-132</integer>
       <key>T.cv04</key>
       <integer>-128</integer>
       <key>Thorn.cv04</key>
@@ -24018,9 +24002,9 @@
       <key>at</key>
       <integer>0</integer>
       <key>b</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>b.cv03</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>braceleft</key>
       <integer>0</integer>
       <key>braceright</key>
@@ -24349,13 +24333,13 @@
       <key>Q.stick</key>
       <integer>-32</integer>
       <key>R</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>R.cv04</key>
       <integer>-32</integer>
       <key>S</key>
       <integer>-56</integer>
       <key>T</key>
-      <integer>-136</integer>
+      <integer>-132</integer>
       <key>T.cv04</key>
       <integer>-128</integer>
       <key>Thorn.cv04</key>
@@ -24395,9 +24379,9 @@
       <key>at</key>
       <integer>0</integer>
       <key>b</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>b.cv03</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>braceleft</key>
       <integer>0</integer>
       <key>braceright</key>
@@ -24911,17 +24895,17 @@
       <key>AE.cv04</key>
       <integer>-52</integer>
       <key>B</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>B.cv04</key>
       <integer>-40</integer>
       <key>C</key>
       <integer>-60</integer>
       <key>D</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>D.cv04</key>
       <integer>-40</integer>
       <key>E</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>E.cv04</key>
       <integer>-40</integer>
       <key>Eng</key>
@@ -24929,17 +24913,17 @@
       <key>Eng.cv04</key>
       <integer>-36</integer>
       <key>F</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>F.cv04</key>
       <integer>-40</integer>
       <key>G</key>
       <integer>-60</integer>
       <key>H</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>H.cv04</key>
       <integer>-40</integer>
       <key>I</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>I.cv04</key>
       <integer>-40</integer>
       <key>J</key>
@@ -24947,11 +24931,11 @@
       <key>J.cv04</key>
       <integer>-60</integer>
       <key>K</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>K.cv04</key>
       <integer>-40</integer>
       <key>L</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>L.cv04</key>
       <integer>-40</integer>
       <key>M</key>
@@ -24969,7 +24953,7 @@
       <key>OE.cv04</key>
       <integer>-60</integer>
       <key>P</key>
-      <integer>-40</integer>
+      <integer>-44</integer>
       <key>P.cv04</key>
       <integer>-40</integer>
       <key>Q</key>
@@ -25025,9 +25009,9 @@
       <key>at</key>
       <integer>-24</integer>
       <key>b</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>b.cv03</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>braceleft</key>
       <integer>-16</integer>
       <key>braceright</key>
@@ -25884,14 +25868,6 @@
       <integer>-28</integer>
       <key>oe.open</key>
       <integer>-28</integer>
-      <key>one</key>
-      <integer>0</integer>
-      <key>one.cv03</key>
-      <integer>0</integer>
-      <key>one.dnom</key>
-      <integer>0</integer>
-      <key>one.numr</key>
-      <integer>0</integer>
       <key>period</key>
       <integer>0</integer>
       <key>q</key>
@@ -26447,11 +26423,11 @@
       <key>X</key>
       <integer>-40</integer>
       <key>X.cv04</key>
-      <integer>-36</integer>
+      <integer>-32</integer>
       <key>Y</key>
-      <integer>-52</integer>
+      <integer>-56</integer>
       <key>Y.cv04</key>
-      <integer>-52</integer>
+      <integer>-56</integer>
       <key>Z</key>
       <integer>-28</integer>
       <key>Z.cv04</key>
@@ -27409,11 +27385,11 @@
       <key>X</key>
       <integer>-40</integer>
       <key>X.cv04</key>
-      <integer>-36</integer>
+      <integer>-32</integer>
       <key>Y</key>
-      <integer>-52</integer>
+      <integer>-56</integer>
       <key>Y.cv04</key>
-      <integer>-52</integer>
+      <integer>-56</integer>
       <key>Z</key>
       <integer>-28</integer>
       <key>Z.cv04</key>
@@ -29202,7 +29178,7 @@
       <key>AE.cv04</key>
       <integer>92</integer>
       <key>Euro</key>
-      <integer>124</integer>
+      <integer>116</integer>
       <key>X.cv04</key>
       <integer>0</integer>
       <key>arrowup</key>
@@ -29256,7 +29232,7 @@
       <key>kip</key>
       <integer>12</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>48</integer>
       <key>minute</key>
@@ -29268,7 +29244,7 @@
       <key>nonagon</key>
       <integer>20</integer>
       <key>numbersign</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>onesuperior</key>
       <integer>56</integer>
       <key>onesuperior.cv03</key>
@@ -29282,7 +29258,7 @@
       <key>paragraph</key>
       <integer>80</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>peso</key>
       <integer>52</integer>
       <key>question</key>
@@ -29300,7 +29276,7 @@
       <key>quotesingle</key>
       <integer>48</integer>
       <key>ruble</key>
-      <integer>40</integer>
+      <integer>32</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
@@ -29548,7 +29524,7 @@
       <key>AE.cv04</key>
       <integer>92</integer>
       <key>Euro</key>
-      <integer>124</integer>
+      <integer>116</integer>
       <key>X.cv04</key>
       <integer>0</integer>
       <key>arrowup</key>
@@ -29602,7 +29578,7 @@
       <key>kip</key>
       <integer>12</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>48</integer>
       <key>minute</key>
@@ -29614,7 +29590,7 @@
       <key>nonagon</key>
       <integer>20</integer>
       <key>numbersign</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>onesuperior</key>
       <integer>56</integer>
       <key>onesuperior.cv03</key>
@@ -29628,7 +29604,7 @@
       <key>paragraph</key>
       <integer>80</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>peso</key>
       <integer>52</integer>
       <key>question</key>
@@ -29646,7 +29622,7 @@
       <key>quotesingle</key>
       <integer>48</integer>
       <key>ruble</key>
-      <integer>40</integer>
+      <integer>32</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
@@ -29890,17 +29866,17 @@
       <key>AE.cv04</key>
       <integer>88</integer>
       <key>Euro</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>acute</key>
       <integer>0</integer>
       <key>arrowup</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>arrowupdn</key>
       <integer>68</integer>
       <key>asciicircum</key>
-      <integer>44</integer>
+      <integer>40</integer>
       <key>asterisk</key>
-      <integer>144</integer>
+      <integer>140</integer>
       <key>backslash</key>
       <integer>72</integer>
       <key>baht</key>
@@ -29908,19 +29884,19 @@
       <key>bitcoin</key>
       <integer>4</integer>
       <key>braceleft</key>
-      <integer>172</integer>
+      <integer>164</integer>
       <key>breve</key>
       <integer>184</integer>
       <key>capitulum</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>caron</key>
       <integer>184</integer>
       <key>cedi</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>circumflex</key>
       <integer>136</integer>
       <key>colonmonetary</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>dagger</key>
       <integer>0</integer>
       <key>degree</key>
@@ -29928,19 +29904,19 @@
       <key>dieresis</key>
       <integer>160</integer>
       <key>eight.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>eightsuperior</key>
-      <integer>112</integer>
+      <integer>108</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>fivesuperior</key>
-      <integer>148</integer>
+      <integer>144</integer>
       <key>four</key>
       <integer>0</integer>
       <key>four.cv03</key>
       <integer>0</integer>
       <key>four.numr</key>
-      <integer>80</integer>
+      <integer>72</integer>
       <key>foursuperior</key>
       <integer>72</integer>
       <key>foursuperior.cv03</key>
@@ -29948,25 +29924,25 @@
       <key>grave</key>
       <integer>0</integer>
       <key>hryvnia</key>
-      <integer>40</integer>
+      <integer>32</integer>
       <key>hungarumlaut</key>
       <integer>0</integer>
       <key>kip</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>160</integer>
       <key>minute</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>naira</key>
-      <integer>32</integer>
+      <integer>24</integer>
       <key>nine.numr</key>
       <integer>8</integer>
       <key>ninesuperior</key>
       <integer>148</integer>
       <key>nonagon</key>
-      <integer>28</integer>
+      <integer>24</integer>
       <key>numbersign</key>
       <integer>32</integer>
       <key>one</key>
@@ -29980,7 +29956,7 @@
       <key>ordfeminine</key>
       <integer>192</integer>
       <key>ordfeminine.cv03</key>
-      <integer>188</integer>
+      <integer>184</integer>
       <key>ordmasculine</key>
       <integer>68</integer>
       <key>paragraph</key>
@@ -29988,21 +29964,21 @@
       <key>parallel</key>
       <integer>56</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>percent</key>
-      <integer>4</integer>
+      <integer>0</integer>
       <key>peso</key>
-      <integer>80</integer>
+      <integer>76</integer>
       <key>question</key>
       <integer>200</integer>
       <key>quotedbl</key>
       <integer>196</integer>
       <key>quotedblleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quotedblright</key>
       <integer>148</integer>
       <key>quoteleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quoteright</key>
       <integer>148</integer>
       <key>quotesingle</key>
@@ -30010,13 +29986,13 @@
       <key>ring</key>
       <integer>52</integer>
       <key>ruble</key>
-      <integer>32</integer>
+      <integer>28</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
       <integer>0</integer>
       <key>second</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>section</key>
       <integer>36</integer>
       <key>seven</key>
@@ -30028,9 +30004,9 @@
       <key>sheqel</key>
       <integer>32</integer>
       <key>six.numr</key>
-      <integer>8</integer>
+      <integer>4</integer>
       <key>sixsuperior</key>
-      <integer>100</integer>
+      <integer>96</integer>
       <key>slash</key>
       <integer>140</integer>
       <key>tenge</key>
@@ -30044,9 +30020,9 @@
       <key>tugrik</key>
       <integer>260</integer>
       <key>two.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>twosuperior</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>uni2044</key>
       <integer>468</integer>
       <key>uni2113</key>
@@ -30078,7 +30054,7 @@
       <key>yen</key>
       <integer>236</integer>
       <key>zero.numr</key>
-      <integer>92</integer>
+      <integer>88</integer>
       <key>zerosuperior</key>
       <integer>120</integer>
     </dict>
@@ -30274,17 +30250,17 @@
       <key>AE.cv04</key>
       <integer>88</integer>
       <key>Euro</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>acute</key>
       <integer>0</integer>
       <key>arrowup</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>arrowupdn</key>
       <integer>68</integer>
       <key>asciicircum</key>
-      <integer>44</integer>
+      <integer>40</integer>
       <key>asterisk</key>
-      <integer>144</integer>
+      <integer>140</integer>
       <key>backslash</key>
       <integer>72</integer>
       <key>baht</key>
@@ -30292,19 +30268,19 @@
       <key>bitcoin</key>
       <integer>4</integer>
       <key>braceleft</key>
-      <integer>172</integer>
+      <integer>164</integer>
       <key>breve</key>
       <integer>184</integer>
       <key>capitulum</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>caron</key>
       <integer>184</integer>
       <key>cedi</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>circumflex</key>
       <integer>136</integer>
       <key>colonmonetary</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>dagger</key>
       <integer>0</integer>
       <key>degree</key>
@@ -30312,19 +30288,19 @@
       <key>dieresis</key>
       <integer>160</integer>
       <key>eight.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>eightsuperior</key>
-      <integer>112</integer>
+      <integer>108</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>fivesuperior</key>
-      <integer>148</integer>
+      <integer>144</integer>
       <key>four</key>
       <integer>0</integer>
       <key>four.cv03</key>
       <integer>0</integer>
       <key>four.numr</key>
-      <integer>80</integer>
+      <integer>72</integer>
       <key>foursuperior</key>
       <integer>72</integer>
       <key>foursuperior.cv03</key>
@@ -30332,25 +30308,25 @@
       <key>grave</key>
       <integer>0</integer>
       <key>hryvnia</key>
-      <integer>40</integer>
+      <integer>32</integer>
       <key>hungarumlaut</key>
       <integer>0</integer>
       <key>kip</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>160</integer>
       <key>minute</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>naira</key>
-      <integer>32</integer>
+      <integer>24</integer>
       <key>nine.numr</key>
       <integer>8</integer>
       <key>ninesuperior</key>
       <integer>148</integer>
       <key>nonagon</key>
-      <integer>28</integer>
+      <integer>24</integer>
       <key>numbersign</key>
       <integer>32</integer>
       <key>one</key>
@@ -30364,7 +30340,7 @@
       <key>ordfeminine</key>
       <integer>192</integer>
       <key>ordfeminine.cv03</key>
-      <integer>188</integer>
+      <integer>184</integer>
       <key>ordmasculine</key>
       <integer>68</integer>
       <key>paragraph</key>
@@ -30372,21 +30348,21 @@
       <key>parallel</key>
       <integer>56</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>percent</key>
-      <integer>4</integer>
+      <integer>0</integer>
       <key>peso</key>
-      <integer>80</integer>
+      <integer>76</integer>
       <key>question</key>
       <integer>200</integer>
       <key>quotedbl</key>
       <integer>196</integer>
       <key>quotedblleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quotedblright</key>
       <integer>148</integer>
       <key>quoteleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quoteright</key>
       <integer>148</integer>
       <key>quotesingle</key>
@@ -30394,13 +30370,13 @@
       <key>ring</key>
       <integer>52</integer>
       <key>ruble</key>
-      <integer>32</integer>
+      <integer>28</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
       <integer>0</integer>
       <key>second</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>section</key>
       <integer>36</integer>
       <key>seven</key>
@@ -30412,9 +30388,9 @@
       <key>sheqel</key>
       <integer>32</integer>
       <key>six.numr</key>
-      <integer>8</integer>
+      <integer>4</integer>
       <key>sixsuperior</key>
-      <integer>100</integer>
+      <integer>96</integer>
       <key>slash</key>
       <integer>140</integer>
       <key>tenge</key>
@@ -30428,9 +30404,9 @@
       <key>tugrik</key>
       <integer>260</integer>
       <key>two.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>twosuperior</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>uni2044</key>
       <integer>468</integer>
       <key>uni2113</key>
@@ -30462,7 +30438,7 @@
       <key>yen</key>
       <integer>236</integer>
       <key>zero.numr</key>
-      <integer>92</integer>
+      <integer>88</integer>
       <key>zerosuperior</key>
       <integer>120</integer>
     </dict>
@@ -30662,7 +30638,7 @@
       <key>AE.cv04</key>
       <integer>92</integer>
       <key>Euro</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>X.cv04</key>
       <integer>0</integer>
       <key>arrowup</key>
@@ -30716,7 +30692,7 @@
       <key>kip</key>
       <integer>12</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>48</integer>
       <key>minute</key>
@@ -30728,7 +30704,7 @@
       <key>nonagon</key>
       <integer>20</integer>
       <key>numbersign</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>onesuperior</key>
       <integer>56</integer>
       <key>onesuperior.cv03</key>
@@ -30742,7 +30718,7 @@
       <key>paragraph</key>
       <integer>80</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>peso</key>
       <integer>52</integer>
       <key>question</key>
@@ -30760,7 +30736,7 @@
       <key>quotesingle</key>
       <integer>48</integer>
       <key>ruble</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
@@ -31008,7 +30984,7 @@
       <key>AE.cv04</key>
       <integer>92</integer>
       <key>Euro</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>X.cv04</key>
       <integer>0</integer>
       <key>arrowup</key>
@@ -31062,7 +31038,7 @@
       <key>kip</key>
       <integer>12</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>48</integer>
       <key>minute</key>
@@ -31074,7 +31050,7 @@
       <key>nonagon</key>
       <integer>20</integer>
       <key>numbersign</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>onesuperior</key>
       <integer>56</integer>
       <key>onesuperior.cv03</key>
@@ -31088,7 +31064,7 @@
       <key>paragraph</key>
       <integer>80</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>peso</key>
       <integer>52</integer>
       <key>question</key>
@@ -31106,7 +31082,7 @@
       <key>quotesingle</key>
       <integer>48</integer>
       <key>ruble</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
@@ -31350,17 +31326,17 @@
       <key>AE.cv04</key>
       <integer>88</integer>
       <key>Euro</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>acute</key>
       <integer>0</integer>
       <key>arrowup</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>arrowupdn</key>
       <integer>68</integer>
       <key>asciicircum</key>
-      <integer>44</integer>
+      <integer>40</integer>
       <key>asterisk</key>
-      <integer>144</integer>
+      <integer>140</integer>
       <key>backslash</key>
       <integer>72</integer>
       <key>baht</key>
@@ -31368,19 +31344,19 @@
       <key>bitcoin</key>
       <integer>4</integer>
       <key>braceleft</key>
-      <integer>172</integer>
+      <integer>164</integer>
       <key>breve</key>
       <integer>184</integer>
       <key>capitulum</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>caron</key>
       <integer>184</integer>
       <key>cedi</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>circumflex</key>
       <integer>136</integer>
       <key>colonmonetary</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>dagger</key>
       <integer>0</integer>
       <key>degree</key>
@@ -31388,19 +31364,19 @@
       <key>dieresis</key>
       <integer>160</integer>
       <key>eight.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>eightsuperior</key>
-      <integer>112</integer>
+      <integer>108</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>fivesuperior</key>
-      <integer>148</integer>
+      <integer>144</integer>
       <key>four</key>
       <integer>0</integer>
       <key>four.cv03</key>
       <integer>0</integer>
       <key>four.numr</key>
-      <integer>80</integer>
+      <integer>72</integer>
       <key>foursuperior</key>
       <integer>72</integer>
       <key>foursuperior.cv03</key>
@@ -31408,25 +31384,25 @@
       <key>grave</key>
       <integer>0</integer>
       <key>hryvnia</key>
-      <integer>40</integer>
+      <integer>32</integer>
       <key>hungarumlaut</key>
       <integer>0</integer>
       <key>kip</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>160</integer>
       <key>minute</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>naira</key>
-      <integer>32</integer>
+      <integer>24</integer>
       <key>nine.numr</key>
       <integer>8</integer>
       <key>ninesuperior</key>
       <integer>148</integer>
       <key>nonagon</key>
-      <integer>28</integer>
+      <integer>24</integer>
       <key>numbersign</key>
       <integer>32</integer>
       <key>one</key>
@@ -31440,7 +31416,7 @@
       <key>ordfeminine</key>
       <integer>192</integer>
       <key>ordfeminine.cv03</key>
-      <integer>188</integer>
+      <integer>184</integer>
       <key>ordmasculine</key>
       <integer>68</integer>
       <key>paragraph</key>
@@ -31448,21 +31424,21 @@
       <key>parallel</key>
       <integer>56</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>percent</key>
-      <integer>4</integer>
+      <integer>0</integer>
       <key>peso</key>
-      <integer>80</integer>
+      <integer>76</integer>
       <key>question</key>
       <integer>200</integer>
       <key>quotedbl</key>
       <integer>196</integer>
       <key>quotedblleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quotedblright</key>
       <integer>148</integer>
       <key>quoteleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quoteright</key>
       <integer>148</integer>
       <key>quotesingle</key>
@@ -31470,13 +31446,13 @@
       <key>ring</key>
       <integer>52</integer>
       <key>ruble</key>
-      <integer>32</integer>
+      <integer>28</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
       <integer>0</integer>
       <key>second</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>section</key>
       <integer>36</integer>
       <key>seven</key>
@@ -31488,9 +31464,9 @@
       <key>sheqel</key>
       <integer>32</integer>
       <key>six.numr</key>
-      <integer>8</integer>
+      <integer>4</integer>
       <key>sixsuperior</key>
-      <integer>100</integer>
+      <integer>96</integer>
       <key>slash</key>
       <integer>140</integer>
       <key>tenge</key>
@@ -31504,9 +31480,9 @@
       <key>tugrik</key>
       <integer>260</integer>
       <key>two.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>twosuperior</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>uni2044</key>
       <integer>468</integer>
       <key>uni2113</key>
@@ -31538,7 +31514,7 @@
       <key>yen</key>
       <integer>236</integer>
       <key>zero.numr</key>
-      <integer>92</integer>
+      <integer>88</integer>
       <key>zerosuperior</key>
       <integer>120</integer>
     </dict>
@@ -31734,17 +31710,17 @@
       <key>AE.cv04</key>
       <integer>88</integer>
       <key>Euro</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>acute</key>
       <integer>0</integer>
       <key>arrowup</key>
-      <integer>36</integer>
+      <integer>32</integer>
       <key>arrowupdn</key>
       <integer>68</integer>
       <key>asciicircum</key>
-      <integer>44</integer>
+      <integer>40</integer>
       <key>asterisk</key>
-      <integer>144</integer>
+      <integer>140</integer>
       <key>backslash</key>
       <integer>72</integer>
       <key>baht</key>
@@ -31752,19 +31728,19 @@
       <key>bitcoin</key>
       <integer>4</integer>
       <key>braceleft</key>
-      <integer>172</integer>
+      <integer>164</integer>
       <key>breve</key>
       <integer>184</integer>
       <key>capitulum</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>caron</key>
       <integer>184</integer>
       <key>cedi</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>circumflex</key>
       <integer>136</integer>
       <key>colonmonetary</key>
-      <integer>20</integer>
+      <integer>16</integer>
       <key>dagger</key>
       <integer>0</integer>
       <key>degree</key>
@@ -31772,19 +31748,19 @@
       <key>dieresis</key>
       <integer>160</integer>
       <key>eight.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>eightsuperior</key>
-      <integer>112</integer>
+      <integer>108</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>fivesuperior</key>
-      <integer>148</integer>
+      <integer>144</integer>
       <key>four</key>
       <integer>0</integer>
       <key>four.cv03</key>
       <integer>0</integer>
       <key>four.numr</key>
-      <integer>80</integer>
+      <integer>72</integer>
       <key>foursuperior</key>
       <integer>72</integer>
       <key>foursuperior.cv03</key>
@@ -31792,25 +31768,25 @@
       <key>grave</key>
       <integer>0</integer>
       <key>hryvnia</key>
-      <integer>40</integer>
+      <integer>32</integer>
       <key>hungarumlaut</key>
       <integer>0</integer>
       <key>kip</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>liraTurkish</key>
-      <integer>16</integer>
+      <integer>12</integer>
       <key>macron</key>
       <integer>160</integer>
       <key>minute</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>naira</key>
-      <integer>32</integer>
+      <integer>24</integer>
       <key>nine.numr</key>
       <integer>8</integer>
       <key>ninesuperior</key>
       <integer>148</integer>
       <key>nonagon</key>
-      <integer>28</integer>
+      <integer>24</integer>
       <key>numbersign</key>
       <integer>32</integer>
       <key>one</key>
@@ -31824,7 +31800,7 @@
       <key>ordfeminine</key>
       <integer>192</integer>
       <key>ordfeminine.cv03</key>
-      <integer>188</integer>
+      <integer>184</integer>
       <key>ordmasculine</key>
       <integer>68</integer>
       <key>paragraph</key>
@@ -31832,21 +31808,21 @@
       <key>parallel</key>
       <integer>56</integer>
       <key>parenleft</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>percent</key>
-      <integer>4</integer>
+      <integer>0</integer>
       <key>peso</key>
-      <integer>80</integer>
+      <integer>76</integer>
       <key>question</key>
       <integer>200</integer>
       <key>quotedbl</key>
       <integer>196</integer>
       <key>quotedblleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quotedblright</key>
       <integer>148</integer>
       <key>quoteleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>quoteright</key>
       <integer>148</integer>
       <key>quotesingle</key>
@@ -31854,13 +31830,13 @@
       <key>ring</key>
       <integer>52</integer>
       <key>ruble</key>
-      <integer>32</integer>
+      <integer>28</integer>
       <key>rupee</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
       <integer>0</integer>
       <key>second</key>
-      <integer>116</integer>
+      <integer>112</integer>
       <key>section</key>
       <integer>36</integer>
       <key>seven</key>
@@ -31872,9 +31848,9 @@
       <key>sheqel</key>
       <integer>32</integer>
       <key>six.numr</key>
-      <integer>8</integer>
+      <integer>4</integer>
       <key>sixsuperior</key>
-      <integer>100</integer>
+      <integer>96</integer>
       <key>slash</key>
       <integer>140</integer>
       <key>tenge</key>
@@ -31888,9 +31864,9 @@
       <key>tugrik</key>
       <integer>260</integer>
       <key>two.numr</key>
-      <integer>12</integer>
+      <integer>8</integer>
       <key>twosuperior</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>uni2044</key>
       <integer>468</integer>
       <key>uni2113</key>
@@ -31922,7 +31898,7 @@
       <key>yen</key>
       <integer>236</integer>
       <key>zero.numr</key>
-      <integer>92</integer>
+      <integer>88</integer>
       <key>zerosuperior</key>
       <integer>120</integer>
     </dict>
@@ -35198,31 +35174,33 @@
       <key>AE.cv04</key>
       <integer>-20</integer>
       <key>B</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>B.cv04</key>
       <integer>-20</integer>
       <key>C</key>
       <integer>-24</integer>
       <key>D</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>D.cv04</key>
       <integer>-20</integer>
       <key>E</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>E.cv04</key>
       <integer>-20</integer>
-      <key>F</key>
+      <key>Eng</key>
       <integer>0</integer>
+      <key>F</key>
+      <integer>-16</integer>
       <key>F.cv04</key>
       <integer>-20</integer>
       <key>G</key>
       <integer>-24</integer>
       <key>H</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>H.cv04</key>
       <integer>-20</integer>
       <key>I</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>I.cv04</key>
       <integer>-20</integer>
       <key>J</key>
@@ -35230,13 +35208,17 @@
       <key>J.cv04</key>
       <integer>-20</integer>
       <key>K</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>K.cv04</key>
       <integer>-20</integer>
       <key>L</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>L.cv04</key>
       <integer>-20</integer>
+      <key>M</key>
+      <integer>0</integer>
+      <key>N</key>
+      <integer>0</integer>
       <key>O</key>
       <integer>-24</integer>
       <key>OE</key>
@@ -35244,7 +35226,7 @@
       <key>OE.cv04</key>
       <integer>-32</integer>
       <key>P</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>P.cv04</key>
       <integer>-20</integer>
       <key>Q</key>
@@ -35753,13 +35735,13 @@
       <key>oe.open</key>
       <integer>-16</integer>
       <key>one</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>one.cv03</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>one.dnom</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>one.numr</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>p</key>
       <integer>-24</integer>
       <key>p.cv03</key>
@@ -35896,31 +35878,33 @@
       <key>AE.cv04</key>
       <integer>-20</integer>
       <key>B</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>B.cv04</key>
       <integer>-20</integer>
       <key>C</key>
       <integer>-24</integer>
       <key>D</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>D.cv04</key>
       <integer>-20</integer>
       <key>E</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>E.cv04</key>
       <integer>-20</integer>
-      <key>F</key>
+      <key>Eng</key>
       <integer>0</integer>
+      <key>F</key>
+      <integer>-16</integer>
       <key>F.cv04</key>
       <integer>-20</integer>
       <key>G</key>
       <integer>-24</integer>
       <key>H</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>H.cv04</key>
       <integer>-20</integer>
       <key>I</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>I.cv04</key>
       <integer>-20</integer>
       <key>J</key>
@@ -35928,13 +35912,17 @@
       <key>J.cv04</key>
       <integer>-20</integer>
       <key>K</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>K.cv04</key>
       <integer>-20</integer>
       <key>L</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>L.cv04</key>
       <integer>-20</integer>
+      <key>M</key>
+      <integer>0</integer>
+      <key>N</key>
+      <integer>0</integer>
       <key>O</key>
       <integer>-24</integer>
       <key>OE</key>
@@ -35942,7 +35930,7 @@
       <key>OE.cv04</key>
       <integer>-32</integer>
       <key>P</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>P.cv04</key>
       <integer>-20</integer>
       <key>Q</key>
@@ -36609,6 +36597,10 @@
       <integer>-208</integer>
       <key>asterisk</key>
       <integer>-72</integer>
+      <key>b</key>
+      <integer>0</integer>
+      <key>b.cv03</key>
+      <integer>0</integer>
       <key>braceleft</key>
       <integer>148</integer>
       <key>braceright</key>
@@ -36720,6 +36712,10 @@
       <integer>-208</integer>
       <key>asterisk</key>
       <integer>-72</integer>
+      <key>b</key>
+      <integer>0</integer>
+      <key>b.cv03</key>
+      <integer>0</integer>
       <key>braceleft</key>
       <integer>148</integer>
       <key>braceright</key>
@@ -36901,13 +36897,13 @@
       <key>Q.stick</key>
       <integer>-32</integer>
       <key>R</key>
-      <integer>-28</integer>
+      <integer>-32</integer>
       <key>R.cv04</key>
       <integer>-32</integer>
       <key>S</key>
       <integer>-56</integer>
       <key>T</key>
-      <integer>-136</integer>
+      <integer>-132</integer>
       <key>T.cv04</key>
       <integer>-128</integer>
       <key>Thorn.cv04</key>
@@ -36947,9 +36943,9 @@
       <key>at</key>
       <integer>0</integer>
       <key>b</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>b.cv03</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>braceleft</key>
       <integer>0</integer>
       <key>braceright</key>
@@ -37898,27 +37894,25 @@
     <key>l</key>
     <dict>
       <key>Euro</key>
-      <integer>72</integer>
+      <integer>68</integer>
       <key>T</key>
       <integer>-36</integer>
       <key>T.cv04</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>V</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>V.cv04</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>W</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>W.cv04</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>Y</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>Y.cv04</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>arrowupdn</key>
       <integer>20</integer>
-      <key>asciicircum</key>
-      <integer>0</integer>
       <key>asterisk</key>
       <integer>92</integer>
       <key>backslash</key>
@@ -37928,7 +37922,7 @@
       <key>bitcoin</key>
       <integer>0</integer>
       <key>braceleft</key>
-      <integer>120</integer>
+      <integer>116</integer>
       <key>bracketright</key>
       <integer>0</integer>
       <key>breve</key>
@@ -37944,13 +37938,13 @@
       <key>dieresis</key>
       <integer>112</integer>
       <key>eightsuperior</key>
-      <integer>64</integer>
+      <integer>60</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>fivesuperior</key>
       <integer>96</integer>
       <key>four.numr</key>
-      <integer>12</integer>
+      <integer>4</integer>
       <key>foursuperior</key>
       <integer>24</integer>
       <key>foursuperior.cv03</key>
@@ -37962,7 +37956,7 @@
       <key>macron</key>
       <integer>112</integer>
       <key>minute</key>
-      <integer>64</integer>
+      <integer>60</integer>
       <key>ninesuperior</key>
       <integer>96</integer>
       <key>numbersign</key>
@@ -37974,7 +37968,7 @@
       <key>ordfeminine</key>
       <integer>144</integer>
       <key>ordfeminine.cv03</key>
-      <integer>140</integer>
+      <integer>136</integer>
       <key>ordmasculine</key>
       <integer>20</integer>
       <key>paragraph</key>
@@ -37982,13 +37976,11 @@
       <key>parallel</key>
       <integer>8</integer>
       <key>parenleft</key>
-      <integer>28</integer>
+      <integer>24</integer>
       <key>parenright</key>
       <integer>0</integer>
-      <key>percent</key>
-      <integer>16</integer>
       <key>peso</key>
-      <integer>32</integer>
+      <integer>28</integer>
       <key>question</key>
       <integer>152</integer>
       <key>quotedbl</key>
@@ -38012,7 +38004,7 @@
       <key>rupeeIndian</key>
       <integer>0</integer>
       <key>second</key>
-      <integer>64</integer>
+      <integer>60</integer>
       <key>section</key>
       <integer>0</integer>
       <key>sevensuperior</key>
@@ -38020,7 +38012,7 @@
       <key>sheqel</key>
       <integer>0</integer>
       <key>sixsuperior</key>
-      <integer>52</integer>
+      <integer>48</integer>
       <key>slash</key>
       <integer>92</integer>
       <key>tenge</key>
@@ -38034,7 +38026,7 @@
       <key>tugrik</key>
       <integer>212</integer>
       <key>twosuperior</key>
-      <integer>28</integer>
+      <integer>24</integer>
       <key>underscore</key>
       <integer>-24</integer>
       <key>uni2044</key>
@@ -38056,7 +38048,7 @@
       <key>yen</key>
       <integer>188</integer>
       <key>zero.numr</key>
-      <integer>24</integer>
+      <integer>20</integer>
       <key>zerosuperior</key>
       <integer>72</integer>
     </dict>
@@ -38069,19 +38061,19 @@
       <key>T</key>
       <integer>-36</integer>
       <key>T.cv04</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>V</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>V.cv04</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>W</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>W.cv04</key>
-      <integer>-16</integer>
+      <integer>0</integer>
       <key>Y</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>Y.cv04</key>
-      <integer>-40</integer>
+      <integer>-36</integer>
       <key>arrowupdn</key>
       <integer>0</integer>
       <key>asterisk</key>
@@ -38144,8 +38136,6 @@
       <integer>16</integer>
       <key>parenright</key>
       <integer>0</integer>
-      <key>percent</key>
-      <integer>16</integer>
       <key>peso</key>
       <integer>16</integer>
       <key>question</key>
@@ -38157,7 +38147,7 @@
       <key>quotedblleft</key>
       <integer>52</integer>
       <key>quotedblright</key>
-      <integer>100</integer>
+      <integer>104</integer>
       <key>quoteleft</key>
       <integer>52</integer>
       <key>quoteright</key>
@@ -39500,6 +39490,14 @@
       <integer>-28</integer>
       <key>oe.open</key>
       <integer>-28</integer>
+      <key>one</key>
+      <integer>0</integer>
+      <key>one.cv03</key>
+      <integer>0</integer>
+      <key>one.dnom</key>
+      <integer>0</integer>
+      <key>one.numr</key>
+      <integer>0</integer>
       <key>onesuperior</key>
       <integer>0</integer>
       <key>onesuperior.cv03</key>
@@ -39773,6 +39771,14 @@
       <integer>-28</integer>
       <key>oe.open</key>
       <integer>-28</integer>
+      <key>one</key>
+      <integer>0</integer>
+      <key>one.cv03</key>
+      <integer>0</integer>
+      <key>one.dnom</key>
+      <integer>0</integer>
+      <key>one.numr</key>
+      <integer>0</integer>
       <key>parenleft</key>
       <integer>84</integer>
       <key>parenright</key>
@@ -40026,6 +40032,14 @@
       <integer>-28</integer>
       <key>oe.open</key>
       <integer>-28</integer>
+      <key>one</key>
+      <integer>0</integer>
+      <key>one.cv03</key>
+      <integer>0</integer>
+      <key>one.dnom</key>
+      <integer>0</integer>
+      <key>one.numr</key>
+      <integer>0</integer>
       <key>ordfeminine</key>
       <integer>0</integer>
       <key>ordfeminine.cv03</key>
@@ -40255,7 +40269,7 @@
       <key>at</key>
       <integer>-20</integer>
       <key>b</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>b.cv03</key>
       <integer>-16</integer>
       <key>braceleft</key>
@@ -41224,7 +41238,7 @@
       <key>h</key>
       <integer>-20</integer>
       <key>h.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>hryvnia</key>
       <integer>12</integer>
       <key>hyphen</key>
@@ -41232,7 +41246,7 @@
       <key>k</key>
       <integer>-20</integer>
       <key>k.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>kip</key>
       <integer>0</integer>
       <key>liraTurkish</key>
@@ -41511,7 +41525,7 @@
       <key>h</key>
       <integer>-20</integer>
       <key>h.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>hryvnia</key>
       <integer>12</integer>
       <key>hyphen</key>
@@ -41519,7 +41533,7 @@
       <key>k</key>
       <integer>-20</integer>
       <key>k.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>kip</key>
       <integer>0</integer>
       <key>liraTurkish</key>
@@ -41786,13 +41800,13 @@
       <key>h</key>
       <integer>-20</integer>
       <key>h.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>hyphen</key>
       <integer>0</integer>
       <key>k</key>
       <integer>-20</integer>
       <key>k.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>m</key>
       <integer>0</integer>
       <key>m.cv03</key>
@@ -42037,13 +42051,13 @@
       <key>h</key>
       <integer>-20</integer>
       <key>h.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>hyphen</key>
       <integer>0</integer>
       <key>k</key>
       <integer>-20</integer>
       <key>k.cv03</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>m</key>
       <integer>0</integer>
       <key>m.cv03</key>
@@ -44822,7 +44836,7 @@
       <key>E.cv04</key>
       <integer>-28</integer>
       <key>Eng</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>Eng.cv04</key>
       <integer>-16</integer>
       <key>F</key>
@@ -44852,11 +44866,11 @@
       <key>L.cv04</key>
       <integer>-28</integer>
       <key>M</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>M.cv04</key>
       <integer>-16</integer>
       <key>N</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>N.cv04</key>
       <integer>-16</integer>
       <key>O</key>
@@ -45022,13 +45036,13 @@
       <key>oe.open</key>
       <integer>-24</integer>
       <key>one</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>one.cv03</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>one.dnom</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>one.numr</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>p</key>
       <integer>-28</integer>
       <key>p.cv03</key>
@@ -45240,17 +45254,17 @@
       <key>AE.cv04</key>
       <integer>-48</integer>
       <key>B</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>B.cv04</key>
       <integer>-40</integer>
       <key>C</key>
       <integer>-60</integer>
       <key>D</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>D.cv04</key>
       <integer>-40</integer>
       <key>E</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>E.cv04</key>
       <integer>-40</integer>
       <key>Eng</key>
@@ -45258,17 +45272,17 @@
       <key>Eng.cv04</key>
       <integer>-40</integer>
       <key>F</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>F.cv04</key>
       <integer>-40</integer>
       <key>G</key>
       <integer>-60</integer>
       <key>H</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>H.cv04</key>
       <integer>-40</integer>
       <key>I</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>I.cv04</key>
       <integer>-40</integer>
       <key>J</key>
@@ -45280,7 +45294,7 @@
       <key>K.cv04</key>
       <integer>-40</integer>
       <key>L</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>L.cv04</key>
       <integer>-40</integer>
       <key>M</key>
@@ -45298,7 +45312,7 @@
       <key>OE.cv04</key>
       <integer>-56</integer>
       <key>P</key>
-      <integer>-44</integer>
+      <integer>-40</integer>
       <key>P.cv04</key>
       <integer>-40</integer>
       <key>Q</key>
@@ -45630,11 +45644,13 @@
       <key>C</key>
       <integer>0</integer>
       <key>Euro</key>
-      <integer>44</integer>
+      <integer>36</integer>
       <key>G</key>
       <integer>0</integer>
       <key>O</key>
       <integer>0</integer>
+      <key>OE</key>
+      <integer>-16</integer>
       <key>Q</key>
       <integer>0</integer>
       <key>Q.stick</key>
@@ -45646,7 +45662,7 @@
       <key>T.cv04</key>
       <integer>-212</integer>
       <key>U</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>U.cv04</key>
       <integer>0</integer>
       <key>V</key>
@@ -45670,7 +45686,7 @@
       <key>b.cv03</key>
       <integer>-24</integer>
       <key>braceleft</key>
-      <integer>80</integer>
+      <integer>76</integer>
       <key>braceright</key>
       <integer>0</integer>
       <key>bracketright</key>
@@ -45748,8 +45764,6 @@
       <key>onesuperior</key>
       <integer>0</integer>
       <key>onesuperior.cv03</key>
-      <integer>0</integer>
-      <key>parenleft</key>
       <integer>0</integer>
       <key>parenright</key>
       <integer>0</integer>
@@ -45853,11 +45867,13 @@
       <key>C</key>
       <integer>0</integer>
       <key>Euro</key>
-      <integer>44</integer>
+      <integer>36</integer>
       <key>G</key>
       <integer>0</integer>
       <key>O</key>
       <integer>0</integer>
+      <key>OE</key>
+      <integer>-16</integer>
       <key>Q</key>
       <integer>0</integer>
       <key>Q.stick</key>
@@ -45869,7 +45885,7 @@
       <key>T.cv04</key>
       <integer>-212</integer>
       <key>U</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>U.cv04</key>
       <integer>0</integer>
       <key>V</key>
@@ -45895,7 +45911,7 @@
       <key>bar</key>
       <integer>0</integer>
       <key>braceleft</key>
-      <integer>80</integer>
+      <integer>76</integer>
       <key>braceright</key>
       <integer>116</integer>
       <key>bracketleft</key>
@@ -45996,8 +46012,6 @@
       <integer>0</integer>
       <key>p.cv03</key>
       <integer>0</integer>
-      <key>parenleft</key>
-      <integer>0</integer>
       <key>parenright</key>
       <integer>112</integer>
       <key>percent</key>
@@ -46063,7 +46077,7 @@
       <key>underscore</key>
       <integer>0</integer>
       <key>uni2044</key>
-      <integer>300</integer>
+      <integer>292</integer>
       <key>uni2113</key>
       <integer>116</integer>
       <key>v</key>
@@ -46111,6 +46125,8 @@
       <integer>0</integer>
       <key>O</key>
       <integer>0</integer>
+      <key>OE</key>
+      <integer>-16</integer>
       <key>Q</key>
       <integer>0</integer>
       <key>Q.stick</key>
@@ -46118,11 +46134,11 @@
       <key>S</key>
       <integer>0</integer>
       <key>T</key>
-      <integer>-224</integer>
+      <integer>-220</integer>
       <key>T.cv04</key>
       <integer>-212</integer>
       <key>U</key>
-      <integer>-16</integer>
+      <integer>-20</integer>
       <key>U.cv04</key>
       <integer>0</integer>
       <key>V</key>
@@ -46140,7 +46156,7 @@
       <key>Y.cv04</key>
       <integer>-224</integer>
       <key>asterisk</key>
-      <integer>-76</integer>
+      <integer>-72</integer>
       <key>b</key>
       <integer>-24</integer>
       <key>b.cv03</key>
@@ -46240,19 +46256,19 @@
       <key>questiondown</key>
       <integer>0</integer>
       <key>quotedbl</key>
-      <integer>-56</integer>
+      <integer>-52</integer>
       <key>quotedblbase</key>
       <integer>0</integer>
       <key>quotedblleft</key>
-      <integer>-52</integer>
+      <integer>-48</integer>
       <key>quotedblright</key>
       <integer>-60</integer>
       <key>quoteleft</key>
-      <integer>-52</integer>
+      <integer>-48</integer>
       <key>quotesinglbase</key>
       <integer>0</integer>
       <key>quotesingle</key>
-      <integer>-56</integer>
+      <integer>-52</integer>
       <key>r</key>
       <integer>0</integer>
       <key>r.cv03</key>
@@ -47883,7 +47899,7 @@
       <key>at</key>
       <integer>-20</integer>
       <key>b</key>
-      <integer>-32</integer>
+      <integer>-36</integer>
       <key>b.cv03</key>
       <integer>-32</integer>
       <key>braceleft</key>
@@ -48262,7 +48278,7 @@
       <key>at</key>
       <integer>-28</integer>
       <key>b</key>
-      <integer>-32</integer>
+      <integer>-36</integer>
       <key>b.cv03</key>
       <integer>-32</integer>
       <key>braceleft</key>
@@ -48639,7 +48655,7 @@
       <key>at</key>
       <integer>-20</integer>
       <key>b</key>
-      <integer>-32</integer>
+      <integer>-36</integer>
       <key>b.cv03</key>
       <integer>-32</integer>
       <key>braceleft</key>
@@ -50624,7 +50640,7 @@
       <key>Q.stick</key>
       <integer>0</integer>
       <key>R</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>R.cv04</key>
       <integer>0</integer>
       <key>S</key>
@@ -50758,7 +50774,7 @@
       <key>p</key>
       <integer>0</integer>
       <key>p.cv03</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>parenleft</key>
       <integer>16</integer>
       <key>parenright</key>
@@ -56042,7 +56058,7 @@
       <key>asciicircum</key>
       <integer>0</integer>
       <key>asterisk</key>
-      <integer>-48</integer>
+      <integer>-44</integer>
       <key>b</key>
       <integer>-16</integer>
       <key>b.cv03</key>
@@ -56052,11 +56068,11 @@
       <key>bitcoin</key>
       <integer>0</integer>
       <key>braceleft</key>
-      <integer>124</integer>
+      <integer>116</integer>
       <key>braceright</key>
       <integer>0</integer>
       <key>bracketright</key>
-      <integer>-24</integer>
+      <integer>-20</integer>
       <key>capitulum</key>
       <integer>0</integer>
       <key>cedi</key>
@@ -56110,7 +56126,7 @@
       <key>parenleft</key>
       <integer>44</integer>
       <key>parenright</key>
-      <integer>-32</integer>
+      <integer>-28</integer>
       <key>peso</key>
       <integer>8</integer>
       <key>question</key>
@@ -56164,7 +56180,7 @@
       <key>uni2113</key>
       <integer>156</integer>
       <key>won</key>
-      <integer>40</integer>
+      <integer>36</integer>
       <key>zero.numr</key>
       <integer>24</integer>
       <key>zerosuperior</key>
@@ -56197,7 +56213,7 @@
       <key>asciicircum</key>
       <integer>0</integer>
       <key>asterisk</key>
-      <integer>-48</integer>
+      <integer>-44</integer>
       <key>b</key>
       <integer>-16</integer>
       <key>b.cv03</key>
@@ -56207,7 +56223,7 @@
       <key>braceright</key>
       <integer>0</integer>
       <key>bracketright</key>
-      <integer>-24</integer>
+      <integer>-20</integer>
       <key>capitulum</key>
       <integer>0</integer>
       <key>cedi</key>
@@ -56257,7 +56273,7 @@
       <key>parenleft</key>
       <integer>20</integer>
       <key>parenright</key>
-      <integer>-32</integer>
+      <integer>-28</integer>
       <key>peso</key>
       <integer>0</integer>
       <key>question</key>
@@ -57024,7 +57040,7 @@
       <key>Q.stick</key>
       <integer>-24</integer>
       <key>R</key>
-      <integer>-20</integer>
+      <integer>-24</integer>
       <key>S</key>
       <integer>-36</integer>
       <key>T</key>
@@ -57060,9 +57076,9 @@
       <key>ae</key>
       <integer>0</integer>
       <key>b</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>b.cv03</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>braceleft</key>
       <integer>0</integer>
       <key>braceright</key>
@@ -57116,11 +57132,11 @@
       <key>h</key>
       <integer>-24</integer>
       <key>h.cv03</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>k</key>
       <integer>-24</integer>
       <key>k.cv03</key>
-      <integer>-24</integer>
+      <integer>-28</integer>
       <key>l</key>
       <integer>-16</integer>
       <key>l.cv03</key>
@@ -57812,7 +57828,7 @@
       <key>S</key>
       <integer>-76</integer>
       <key>T</key>
-      <integer>-244</integer>
+      <integer>-248</integer>
       <key>T.cv04</key>
       <integer>-220</integer>
       <key>V</key>
@@ -57869,10 +57885,14 @@
       <integer>-44</integer>
       <key>guarani</key>
       <integer>0</integer>
+      <key>h</key>
+      <integer>0</integer>
       <key>h.cv03</key>
       <integer>0</integer>
       <key>hryvnia</key>
       <integer>60</integer>
+      <key>k</key>
+      <integer>0</integer>
       <key>k.cv03</key>
       <integer>0</integer>
       <key>kip</key>
@@ -58019,7 +58039,7 @@
       <key>S</key>
       <integer>-76</integer>
       <key>T</key>
-      <integer>-244</integer>
+      <integer>-248</integer>
       <key>T.cv04</key>
       <integer>-220</integer>
       <key>V</key>
@@ -58076,10 +58096,14 @@
       <integer>-44</integer>
       <key>guarani</key>
       <integer>0</integer>
+      <key>h</key>
+      <integer>0</integer>
       <key>h.cv03</key>
       <integer>0</integer>
       <key>hryvnia</key>
       <integer>60</integer>
+      <key>k</key>
+      <integer>0</integer>
       <key>k.cv03</key>
       <integer>0</integer>
       <key>kip</key>
@@ -58226,7 +58250,7 @@
       <key>S</key>
       <integer>-76</integer>
       <key>T</key>
-      <integer>-244</integer>
+      <integer>-248</integer>
       <key>T.cv04</key>
       <integer>-220</integer>
       <key>V</key>
@@ -58283,10 +58307,14 @@
       <integer>-44</integer>
       <key>guarani</key>
       <integer>0</integer>
+      <key>h</key>
+      <integer>0</integer>
       <key>h.cv03</key>
       <integer>0</integer>
       <key>hryvnia</key>
       <integer>60</integer>
+      <key>k</key>
+      <integer>0</integer>
       <key>k.cv03</key>
       <integer>0</integer>
       <key>kip</key>
@@ -58433,7 +58461,7 @@
       <key>S</key>
       <integer>-76</integer>
       <key>T</key>
-      <integer>-244</integer>
+      <integer>-248</integer>
       <key>T.cv04</key>
       <integer>-220</integer>
       <key>V</key>
@@ -58490,10 +58518,14 @@
       <integer>-44</integer>
       <key>guarani</key>
       <integer>0</integer>
+      <key>h</key>
+      <integer>0</integer>
       <key>h.cv03</key>
       <integer>0</integer>
       <key>hryvnia</key>
       <integer>60</integer>
+      <key>k</key>
+      <integer>0</integer>
       <key>k.cv03</key>
       <integer>0</integer>
       <key>kip</key>
@@ -58651,8 +58683,6 @@
       <key>Q</key>
       <integer>0</integer>
       <key>Q.stick</key>
-      <integer>0</integer>
-      <key>R</key>
       <integer>0</integer>
       <key>T</key>
       <integer>-180</integer>
@@ -58933,8 +58963,6 @@
       <integer>0</integer>
       <key>Q.stick</key>
       <integer>0</integer>
-      <key>R</key>
-      <integer>0</integer>
       <key>T</key>
       <integer>-180</integer>
       <key>T.cv04</key>
@@ -59214,8 +59242,6 @@
       <integer>0</integer>
       <key>Q.stick</key>
       <integer>0</integer>
-      <key>R</key>
-      <integer>0</integer>
       <key>T</key>
       <integer>-180</integer>
       <key>T.cv04</key>
@@ -59491,8 +59517,6 @@
       <integer>0</integer>
       <key>Q.stick</key>
       <integer>0</integer>
-      <key>R</key>
-      <integer>0</integer>
       <key>T</key>
       <integer>-180</integer>
       <key>T.cv04</key>
@@ -59767,8 +59791,6 @@
       <key>Q</key>
       <integer>0</integer>
       <key>Q.stick</key>
-      <integer>0</integer>
-      <key>R</key>
       <integer>0</integer>
       <key>T</key>
       <integer>-180</integer>
@@ -60046,8 +60068,6 @@
       <key>Q</key>
       <integer>0</integer>
       <key>Q.stick</key>
-      <integer>0</integer>
-      <key>R</key>
       <integer>0</integer>
       <key>T</key>
       <integer>-180</integer>
@@ -60845,11 +60865,11 @@
       <key>asterisk</key>
       <integer>-40</integer>
       <key>b</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>b.cv03</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>braceleft</key>
-      <integer>104</integer>
+      <integer>100</integer>
       <key>braceright</key>
       <integer>-16</integer>
       <key>capitulum</key>
@@ -60908,8 +60928,6 @@
       <integer>0</integer>
       <key>question</key>
       <integer>-24</integer>
-      <key>questiondown</key>
-      <integer>0</integer>
       <key>quotedbl</key>
       <integer>0</integer>
       <key>quotedblbase</key>
@@ -60984,11 +61002,11 @@
       <key>asterisk</key>
       <integer>-40</integer>
       <key>b</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>b.cv03</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>braceleft</key>
-      <integer>104</integer>
+      <integer>100</integer>
       <key>braceright</key>
       <integer>-16</integer>
       <key>capitulum</key>
@@ -61047,8 +61065,6 @@
       <integer>0</integer>
       <key>question</key>
       <integer>-24</integer>
-      <key>questiondown</key>
-      <integer>0</integer>
       <key>quotedbl</key>
       <integer>0</integer>
       <key>quotedblbase</key>
@@ -61123,11 +61139,11 @@
       <key>asterisk</key>
       <integer>-40</integer>
       <key>b</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>b.cv03</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>braceleft</key>
-      <integer>104</integer>
+      <integer>100</integer>
       <key>braceright</key>
       <integer>-16</integer>
       <key>capitulum</key>
@@ -61186,8 +61202,6 @@
       <integer>0</integer>
       <key>question</key>
       <integer>-24</integer>
-      <key>questiondown</key>
-      <integer>0</integer>
       <key>quotedbl</key>
       <integer>0</integer>
       <key>quotedblbase</key>
@@ -61262,11 +61276,11 @@
       <key>asterisk</key>
       <integer>-40</integer>
       <key>b</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>b.cv03</key>
-      <integer>0</integer>
+      <integer>-16</integer>
       <key>braceleft</key>
-      <integer>104</integer>
+      <integer>100</integer>
       <key>braceright</key>
       <integer>-16</integer>
       <key>capitulum</key>
@@ -61325,8 +61339,6 @@
       <integer>0</integer>
       <key>question</key>
       <integer>-24</integer>
-      <key>questiondown</key>
-      <integer>0</integer>
       <key>quotedbl</key>
       <integer>0</integer>
       <key>quotedblbase</key>
