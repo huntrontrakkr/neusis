@@ -8,7 +8,7 @@ an italic, each in every weight from ExtraLight (200) to Bold (700), with an opt
 
 ![Proof - weights](documentation/Proof%20-%20weights.png)
 
-Version 1.001. Designed by Wade Hunter.
+Version 1.002. Designed by Wade Hunter.
 
 ## The fonts
 
@@ -21,8 +21,8 @@ Version 1.001. Designed by Wade Hunter.
 Install one set only. The variable and the static fonts share the family name, and with both installed an app
 picks between the duplicates.
 
-The Roman has 918 glyphs for 600 characters, the italic 1314 for
-600. The OpenType features, by their tags: `c2sc`, `ccmp`, `cv01`, `cv03`, `cv04`, `cv05`, `cv06`, `cv07`, `cv08`, `cv09`, `cv10`, `dnom`, `frac`, `kern`, `locl`, `mark`, `mkmk`, `numr`, `sinf`, `smcp`, `ss01`, `ss02`, `ss03`, `ss04`, `ss05`, `ss06`, `ss07`, `ss08`, `ss09`, `ss10`, `ss11`, `ss12`, `ss13`, `ss14`, `ss15`, `ss16`, `ss17`, `ss18`, `ss19`, `ss20`, `subs`, `sups`, `tnum`, `zero`.
+The Roman has 918 glyphs for 600 characters, the italic 1302 for
+600. The OpenType features, by their tags: `c2sc`, `ccmp`, `cv01`, `cv03`, `cv04`, `cv07`, `cv08`, `cv09`, `cv10`, `dnom`, `frac`, `kern`, `locl`, `mark`, `mkmk`, `numr`, `sinf`, `smcp`, `ss01`, `ss02`, `ss03`, `ss04`, `ss05`, `ss06`, `ss07`, `ss08`, `ss09`, `ss10`, `ss11`, `ss12`, `ss13`, `ss14`, `ss15`, `ss16`, `ss17`, `ss18`, `ss19`, `ss20`, `subs`, `sups`, `tnum`, `zero`.
 
 ## Sources
 
