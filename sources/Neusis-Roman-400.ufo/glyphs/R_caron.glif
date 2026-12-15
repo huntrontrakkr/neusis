@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Rcaron" format="2">
-  <advance width="2386"/>
+  <advance width="2378"/>
   <unicode hex="0158"/>
   <outline>
     <contour>
@@ -9,21 +9,22 @@
       <point x="708.1" y="109.098"/>
       <point x="680.878" y="311.173"/>
       <point x="659" y="1349" type="curve"/>
-      <point x="737.109" y="1282.602"/>
-      <point x="888.635" y="1146.477"/>
+      <point x="659" y="1349" type="line"/>
+      <point x="737.177" y="1282.547"/>
+      <point x="888.657" y="1146.451"/>
       <point x="1260" y="704" type="curve" smooth="yes"/>
-      <point x="1626.859" y="266.892"/>
-      <point x="1738.294" y="88.714"/>
+      <point x="1626.154" y="267.731"/>
+      <point x="1738.01" y="89.204"/>
       <point x="1790" y="0" type="curve"/>
       <point x="2300" y="0" type="line"/>
-      <point x="1945.012" y="298.938"/>
-      <point x="1224.921" y="1212.988"/>
+      <point x="1945.013" y="299.312"/>
+      <point x="1224.902" y="1212.889"/>
       <point x="1169" y="1349" type="curve"/>
-      <point x="1451.176" y="1350.937"/>
-      <point x="1593.579" y="1331.32"/>
+      <point x="1400.451" y="1348.312"/>
+      <point x="1575.315" y="1320.95"/>
       <point x="1807" y="1452.5" type="curve" smooth="yes"/>
-      <point x="2052.298" y="1591.779"/>
-      <point x="2188.5" y="1852.977"/>
+      <point x="2059.416" y="1595.821"/>
+      <point x="2188.5" y="1860.912"/>
       <point x="2188.5" y="2108" type="curve" smooth="yes"/>
       <point x="2188.5" y="2508.707"/>
       <point x="1859.242" y="2868"/>
@@ -81,7 +82,7 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1354.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -99,13 +100,13 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1469.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
           <array>
             <integer>1</integer>
             <integer>1</integer>
             <real>1493.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
         </array>
         <key>score</key>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Rcaron" format="2">
-  <advance width="2241"/>
+  <advance width="2351"/>
   <unicode hex="0158"/>
   <outline>
     <contour>
@@ -9,21 +9,22 @@
       <point x="553.534" y="88.262"/>
       <point x="537.104" y="212.613"/>
       <point x="530" y="1405" type="curve"/>
-      <point x="585.125" y="1358.722"/>
-      <point x="686.151" y="1261.667"/>
-      <point x="1140.5" y="720.5" type="curve" smooth="yes"/>
-      <point x="1522.662" y="265.314"/>
-      <point x="1653.064" y="91.15"/>
-      <point x="1709" y="0" type="curve"/>
-      <point x="1982" y="0" type="line"/>
-      <point x="1780.847" y="170.759"/>
-      <point x="848.491" y="1293.499"/>
-      <point x="804" y="1405" type="curve"/>
-      <point x="1394.312" y="1403.431"/>
-      <point x="1515.501" y="1381.403"/>
+      <point x="785" y="1405" type="line"/>
+      <point x="842.279" y="1356.896"/>
+      <point x="941.85" y="1260.835"/>
+      <point x="1395.5" y="720.5" type="curve" smooth="yes"/>
+      <point x="1776.928" y="266.188"/>
+      <point x="1907.757" y="91.654"/>
+      <point x="1964" y="0" type="curve"/>
+      <point x="2237" y="0" type="line"/>
+      <point x="2035.802" y="171.158"/>
+      <point x="1103.401" y="1293.213"/>
+      <point x="1059" y="1405" type="curve"/>
+      <point x="1458.798" y="1403.738"/>
+      <point x="1545.741" y="1398.798"/>
       <point x="1729.5" y="1504.5" type="curve" smooth="yes"/>
-      <point x="1965.057" y="1639.997"/>
-      <point x="2097" y="1890.32"/>
+      <point x="1971.892" y="1643.929"/>
+      <point x="2097" y="1897.964"/>
       <point x="2097" y="2136" type="curve" smooth="yes"/>
       <point x="2097" y="2521.924"/>
       <point x="1779.927" y="2868"/>
@@ -81,7 +82,7 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1354.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -99,13 +100,13 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1469.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
           <array>
             <integer>1</integer>
             <integer>1</integer>
             <real>1493.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
         </array>
         <key>score</key>

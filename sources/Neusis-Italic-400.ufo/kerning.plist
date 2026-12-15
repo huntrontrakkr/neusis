@@ -210,6 +210,10 @@
       <integer>-28</integer>
       <key>zero.slash</key>
       <integer>-28</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-28</integer>
+      <key>zero.slash.numr</key>
+      <integer>-28</integer>
     </dict>
     <key>A.cv04</key>
     <dict>
@@ -444,6 +448,10 @@
       <key>zero.numr</key>
       <integer>-36</integer>
       <key>zero.slash</key>
+      <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
       <integer>-36</integer>
     </dict>
     <key>AE</key>
@@ -800,7 +808,13 @@
       <integer>64</integer>
       <key>zero.slash</key>
       <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
+      <integer>64</integer>
       <key>zerosuperior</key>
+      <integer>164</integer>
+      <key>zerosuperior.slash</key>
       <integer>164</integer>
     </dict>
     <key>AE.cv04</key>
@@ -1157,7 +1171,13 @@
       <integer>-48</integer>
       <key>zero.slash</key>
       <integer>-48</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-48</integer>
+      <key>zero.slash.numr</key>
+      <integer>-48</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>B</key>
@@ -1378,7 +1398,11 @@
       <integer>0</integer>
       <key>zero.numr</key>
       <integer>80</integer>
+      <key>zero.slash.numr</key>
+      <integer>80</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>B.cv04</key>
@@ -1599,7 +1623,11 @@
       <integer>0</integer>
       <key>zero.numr</key>
       <integer>80</integer>
+      <key>zero.slash.numr</key>
+      <integer>80</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>C</key>
@@ -1746,6 +1774,8 @@
       <integer>92</integer>
       <key>hyphen</key>
       <integer>0</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>156</integer>
       <key>macron</key>
@@ -1880,7 +1910,13 @@
       <integer>32</integer>
       <key>zero.numr</key>
       <integer>32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>32</integer>
+      <key>zero.slash.numr</key>
+      <integer>32</integer>
       <key>zerosuperior</key>
+      <integer>116</integer>
+      <key>zerosuperior.slash</key>
       <integer>116</integer>
     </dict>
     <key>D</key>
@@ -2111,7 +2147,11 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>D.cv04</key>
@@ -2342,7 +2382,11 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>Delta</key>
@@ -2716,7 +2760,13 @@
       <integer>4</integer>
       <key>zero.slash</key>
       <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
+      <integer>4</integer>
       <key>zerosuperior</key>
+      <integer>188</integer>
+      <key>zerosuperior.slash</key>
       <integer>188</integer>
     </dict>
     <key>E.cv04</key>
@@ -3061,7 +3111,13 @@
       <integer>4</integer>
       <key>zero.slash</key>
       <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
+      <integer>4</integer>
       <key>zerosuperior</key>
+      <integer>188</integer>
+      <key>zerosuperior.slash</key>
       <integer>188</integer>
     </dict>
     <key>Eng</key>
@@ -3226,7 +3282,11 @@
       <integer>220</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>100</integer>
+      <key>zerosuperior.slash</key>
       <integer>100</integer>
     </dict>
     <key>Eng.cv04</key>
@@ -3373,7 +3433,11 @@
       <integer>248</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
       <key>zerosuperior</key>
+      <integer>128</integer>
+      <key>zerosuperior.slash</key>
       <integer>128</integer>
     </dict>
     <key>Euro</key>
@@ -3897,7 +3961,13 @@
       <integer>40</integer>
       <key>zero.slash</key>
       <integer>-48</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-48</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>264</integer>
+      <key>zerosuperior.slash</key>
       <integer>264</integer>
     </dict>
     <key>F.cv04</key>
@@ -4410,7 +4480,13 @@
       <integer>44</integer>
       <key>zero.slash</key>
       <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
+      <integer>44</integer>
       <key>zerosuperior</key>
+      <integer>268</integer>
+      <key>zerosuperior.slash</key>
       <integer>268</integer>
     </dict>
     <key>G</key>
@@ -4655,6 +4731,8 @@
       <integer>-32</integer>
       <key>zero.numr</key>
       <integer>12</integer>
+      <key>zero.slash.numr</key>
+      <integer>12</integer>
     </dict>
     <key>H</key>
     <dict>
@@ -4842,7 +4920,11 @@
       <integer>216</integer>
       <key>zero.numr</key>
       <integer>16</integer>
+      <key>zero.slash.numr</key>
+      <integer>16</integer>
       <key>zerosuperior</key>
+      <integer>100</integer>
+      <key>zerosuperior.slash</key>
       <integer>100</integer>
     </dict>
     <key>H.cv04</key>
@@ -5007,7 +5089,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>12</integer>
+      <key>zero.slash.numr</key>
+      <integer>12</integer>
       <key>zerosuperior</key>
+      <integer>128</integer>
+      <key>zerosuperior.slash</key>
       <integer>128</integer>
     </dict>
     <key>I</key>
@@ -5196,7 +5282,11 @@
       <integer>224</integer>
       <key>zero.numr</key>
       <integer>16</integer>
+      <key>zero.slash.numr</key>
+      <integer>16</integer>
       <key>zerosuperior</key>
+      <integer>96</integer>
+      <key>zerosuperior.slash</key>
       <integer>96</integer>
     </dict>
     <key>I.cv04</key>
@@ -5339,7 +5429,11 @@
       <integer>228</integer>
       <key>zero.numr</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>0</integer>
       <key>zerosuperior</key>
+      <integer>80</integer>
+      <key>zerosuperior.slash</key>
       <integer>80</integer>
     </dict>
     <key>J</key>
@@ -5526,7 +5620,11 @@
       <integer>224</integer>
       <key>zero.numr</key>
       <integer>16</integer>
+      <key>zero.slash.numr</key>
+      <integer>16</integer>
       <key>zerosuperior</key>
+      <integer>96</integer>
+      <key>zerosuperior.slash</key>
       <integer>96</integer>
     </dict>
     <key>J.cv04</key>
@@ -5699,7 +5797,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>16</integer>
+      <key>zero.slash.numr</key>
+      <integer>16</integer>
       <key>zerosuperior</key>
+      <integer>96</integer>
+      <key>zerosuperior.slash</key>
       <integer>96</integer>
     </dict>
     <key>K</key>
@@ -5712,15 +5814,35 @@
       <integer>0</integer>
       <key>AE.cv04</key>
       <integer>64</integer>
+      <key>B.cv04</key>
+      <integer>0</integer>
       <key>C</key>
       <integer>-184</integer>
+      <key>D.cv04</key>
+      <integer>0</integer>
+      <key>E.cv04</key>
+      <integer>0</integer>
+      <key>Eng</key>
+      <integer>0</integer>
       <key>Eng.cv04</key>
+      <integer>0</integer>
+      <key>F.cv04</key>
       <integer>0</integer>
       <key>G</key>
       <integer>-184</integer>
+      <key>H.cv04</key>
+      <integer>0</integer>
+      <key>I.cv04</key>
+      <integer>0</integer>
       <key>K.cv04</key>
       <integer>0</integer>
+      <key>L.cv04</key>
+      <integer>0</integer>
+      <key>M</key>
+      <integer>0</integer>
       <key>M.cv04</key>
+      <integer>0</integer>
+      <key>N</key>
       <integer>0</integer>
       <key>N.cv04</key>
       <integer>0</integer>
@@ -5730,6 +5852,8 @@
       <integer>-188</integer>
       <key>OE.cv04</key>
       <integer>-172</integer>
+      <key>P.cv04</key>
+      <integer>0</integer>
       <key>Q</key>
       <integer>-184</integer>
       <key>Q.stick</key>
@@ -5774,14 +5898,10 @@
       <integer>0</integer>
       <key>c</key>
       <integer>-84</integer>
-      <key>colon</key>
-      <integer>0</integer>
       <key>d</key>
       <integer>-92</integer>
       <key>d.cv03</key>
       <integer>-92</integer>
-      <key>dong</key>
-      <integer>0</integer>
       <key>e</key>
       <integer>-84</integer>
       <key>e.open</key>
@@ -5802,6 +5922,8 @@
       <integer>-20</integer>
       <key>equal</key>
       <integer>-84</integer>
+      <key>exclam</key>
+      <integer>0</integer>
       <key>f</key>
       <integer>-24</integer>
       <key>f.cv03</key>
@@ -5810,8 +5932,6 @@
       <integer>-24</integer>
       <key>f.mirror.cv03</key>
       <integer>-24</integer>
-      <key>fivesuperior</key>
-      <integer>0</integer>
       <key>four</key>
       <integer>-56</integer>
       <key>four.cv03</key>
@@ -5864,8 +5984,6 @@
       <integer>-16</integer>
       <key>nine.numr</key>
       <integer>-16</integer>
-      <key>ninesuperior</key>
-      <integer>0</integer>
       <key>o</key>
       <integer>-84</integer>
       <key>o.cornered</key>
@@ -5878,6 +5996,14 @@
       <integer>-84</integer>
       <key>oe.open</key>
       <integer>-84</integer>
+      <key>one</key>
+      <integer>0</integer>
+      <key>one.cv03</key>
+      <integer>0</integer>
+      <key>one.dnom</key>
+      <integer>0</integer>
+      <key>one.numr</key>
+      <integer>0</integer>
       <key>p</key>
       <integer>-24</integer>
       <key>p.cv03</key>
@@ -5974,6 +6100,8 @@
       <integer>-32</integer>
       <key>yen</key>
       <integer>56</integer>
+      <key>z</key>
+      <integer>0</integer>
       <key>zero</key>
       <integer>-76</integer>
       <key>zero.dnom</key>
@@ -5981,6 +6109,10 @@
       <key>zero.numr</key>
       <integer>-76</integer>
       <key>zero.slash</key>
+      <integer>-76</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-76</integer>
+      <key>zero.slash.numr</key>
       <integer>-76</integer>
     </dict>
     <key>K.cv04</key>
@@ -5993,15 +6125,35 @@
       <integer>0</integer>
       <key>AE.cv04</key>
       <integer>60</integer>
+      <key>B.cv04</key>
+      <integer>0</integer>
       <key>C</key>
       <integer>-176</integer>
+      <key>D.cv04</key>
+      <integer>0</integer>
+      <key>E.cv04</key>
+      <integer>0</integer>
+      <key>Eng</key>
+      <integer>0</integer>
       <key>Eng.cv04</key>
+      <integer>0</integer>
+      <key>F.cv04</key>
       <integer>0</integer>
       <key>G</key>
       <integer>-176</integer>
+      <key>H.cv04</key>
+      <integer>0</integer>
+      <key>I.cv04</key>
+      <integer>0</integer>
       <key>K.cv04</key>
       <integer>0</integer>
+      <key>L.cv04</key>
+      <integer>0</integer>
+      <key>M</key>
+      <integer>0</integer>
       <key>M.cv04</key>
+      <integer>0</integer>
+      <key>N</key>
       <integer>0</integer>
       <key>N.cv04</key>
       <integer>0</integer>
@@ -6011,6 +6163,8 @@
       <integer>-180</integer>
       <key>OE.cv04</key>
       <integer>-168</integer>
+      <key>P.cv04</key>
+      <integer>0</integer>
       <key>Q</key>
       <integer>-176</integer>
       <key>Q.stick</key>
@@ -6021,6 +6175,8 @@
       <integer>-72</integer>
       <key>T.cv04</key>
       <integer>-68</integer>
+      <key>Thorn.cv04</key>
+      <integer>0</integer>
       <key>U</key>
       <integer>-80</integer>
       <key>U.cv04</key>
@@ -6041,6 +6197,8 @@
       <integer>-84</integer>
       <key>a.cv03</key>
       <integer>-84</integer>
+      <key>asterisk</key>
+      <integer>0</integer>
       <key>at</key>
       <integer>-28</integer>
       <key>b</key>
@@ -6055,8 +6213,6 @@
       <integer>-84</integer>
       <key>d.cv03</key>
       <integer>-84</integer>
-      <key>dong</key>
-      <integer>0</integer>
       <key>e</key>
       <integer>-80</integer>
       <key>e.open</key>
@@ -6077,6 +6233,8 @@
       <integer>-20</integer>
       <key>equal</key>
       <integer>-72</integer>
+      <key>exclam</key>
+      <integer>0</integer>
       <key>f</key>
       <integer>-20</integer>
       <key>f.cv03</key>
@@ -6085,8 +6243,6 @@
       <integer>-20</integer>
       <key>f.mirror.cv03</key>
       <integer>-20</integer>
-      <key>fivesuperior</key>
-      <integer>0</integer>
       <key>four</key>
       <integer>-52</integer>
       <key>four.cv03</key>
@@ -6133,8 +6289,6 @@
       <integer>-24</integer>
       <key>n.cv03</key>
       <integer>-20</integer>
-      <key>ninesuperior</key>
-      <integer>0</integer>
       <key>o</key>
       <integer>-80</integer>
       <key>o.cornered</key>
@@ -6147,6 +6301,14 @@
       <integer>-80</integer>
       <key>oe.open</key>
       <integer>-80</integer>
+      <key>one</key>
+      <integer>0</integer>
+      <key>one.cv03</key>
+      <integer>0</integer>
+      <key>one.dnom</key>
+      <integer>0</integer>
+      <key>one.numr</key>
+      <integer>0</integer>
       <key>p</key>
       <integer>-24</integer>
       <key>p.cv03</key>
@@ -6241,6 +6403,8 @@
       <integer>-28</integer>
       <key>yen</key>
       <integer>52</integer>
+      <key>z</key>
+      <integer>0</integer>
       <key>zero</key>
       <integer>-72</integer>
       <key>zero.dnom</key>
@@ -6248,6 +6412,10 @@
       <key>zero.numr</key>
       <integer>-72</integer>
       <key>zero.slash</key>
+      <integer>-72</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-72</integer>
+      <key>zero.slash.numr</key>
       <integer>-72</integer>
     </dict>
     <key>L</key>
@@ -6576,6 +6744,10 @@
       <integer>-52</integer>
       <key>zero.slash</key>
       <integer>-52</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-52</integer>
+      <key>zero.slash.numr</key>
+      <integer>-52</integer>
     </dict>
     <key>L.cv04</key>
     <dict>
@@ -6893,6 +7065,10 @@
       <integer>-52</integer>
       <key>zero.slash</key>
       <integer>-52</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-52</integer>
+      <key>zero.slash.numr</key>
+      <integer>-52</integer>
     </dict>
     <key>M</key>
     <dict>
@@ -7082,7 +7258,11 @@
       <integer>216</integer>
       <key>zero.numr</key>
       <integer>16</integer>
+      <key>zero.slash.numr</key>
+      <integer>16</integer>
       <key>zerosuperior</key>
+      <integer>100</integer>
+      <key>zerosuperior.slash</key>
       <integer>100</integer>
     </dict>
     <key>M.cv04</key>
@@ -7273,7 +7453,11 @@
       <integer>268</integer>
       <key>zero.numr</key>
       <integer>28</integer>
+      <key>zero.slash.numr</key>
+      <integer>28</integer>
       <key>zerosuperior</key>
+      <integer>132</integer>
+      <key>zerosuperior.slash</key>
       <integer>132</integer>
     </dict>
     <key>N</key>
@@ -7424,7 +7608,11 @@
       <integer>220</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
       <key>zerosuperior</key>
+      <integer>100</integer>
+      <key>zerosuperior.slash</key>
       <integer>100</integer>
     </dict>
     <key>N.cv04</key>
@@ -7577,7 +7765,11 @@
       <integer>248</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
       <key>zerosuperior</key>
+      <integer>128</integer>
+      <key>zerosuperior.slash</key>
       <integer>128</integer>
     </dict>
     <key>O</key>
@@ -7808,7 +8000,11 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>44</integer>
+      <key>zero.slash.numr</key>
+      <integer>44</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>OE</key>
@@ -8215,7 +8411,13 @@
       <integer>84</integer>
       <key>zero.slash</key>
       <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
+      <integer>84</integer>
       <key>zerosuperior</key>
+      <integer>228</integer>
+      <key>zerosuperior.slash</key>
       <integer>228</integer>
     </dict>
     <key>OE.cv04</key>
@@ -8606,7 +8808,13 @@
       <integer>-52</integer>
       <key>zero.slash</key>
       <integer>-52</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-52</integer>
+      <key>zero.slash.numr</key>
+      <integer>-52</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>O_O</key>
@@ -8807,7 +9015,11 @@
       <integer>44</integer>
       <key>zero.numr</key>
       <integer>92</integer>
+      <key>zero.slash.numr</key>
+      <integer>92</integer>
       <key>zerosuperior</key>
+      <integer>44</integer>
+      <key>zerosuperior.slash</key>
       <integer>44</integer>
     </dict>
     <key>Omega</key>
@@ -9245,7 +9457,13 @@
       <integer>152</integer>
       <key>zero.slash</key>
       <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>180</integer>
+      <key>zerosuperior.slash</key>
       <integer>180</integer>
     </dict>
     <key>P.cv04</key>
@@ -9670,7 +9888,13 @@
       <integer>152</integer>
       <key>zero.slash</key>
       <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>180</integer>
+      <key>zerosuperior.slash</key>
       <integer>180</integer>
     </dict>
     <key>Q</key>
@@ -9857,6 +10081,8 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>12</integer>
+      <key>zero.slash.numr</key>
+      <integer>12</integer>
     </dict>
     <key>Q.stick</key>
     <dict>
@@ -10030,6 +10256,8 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>12</integer>
+      <key>zero.slash.numr</key>
+      <integer>12</integer>
     </dict>
     <key>R</key>
     <dict>
@@ -10043,6 +10271,8 @@
       <integer>-20</integer>
       <key>O</key>
       <integer>-20</integer>
+      <key>OE</key>
+      <integer>0</integer>
       <key>Q</key>
       <integer>-20</integer>
       <key>Q.stick</key>
@@ -10087,6 +10317,8 @@
       <integer>64</integer>
       <key>circumflex</key>
       <integer>172</integer>
+      <key>colon</key>
+      <integer>0</integer>
       <key>colonmonetary</key>
       <integer>64</integer>
       <key>comma</key>
@@ -10117,10 +10349,6 @@
       <integer>-72</integer>
       <key>endash</key>
       <integer>-72</integer>
-      <key>eng</key>
-      <integer>0</integer>
-      <key>eng.cv03</key>
-      <integer>0</integer>
       <key>five.numr</key>
       <integer>32</integer>
       <key>fivesuperior</key>
@@ -10179,18 +10407,10 @@
       <integer>0</integer>
       <key>longs_t.cv03</key>
       <integer>0</integer>
-      <key>m</key>
-      <integer>0</integer>
-      <key>m.cv03</key>
-      <integer>0</integer>
       <key>macron</key>
       <integer>164</integer>
       <key>minute</key>
       <integer>220</integer>
-      <key>n</key>
-      <integer>0</integer>
-      <key>n.cv03</key>
-      <integer>0</integer>
       <key>naira</key>
       <integer>108</integer>
       <key>nine.numr</key>
@@ -10223,10 +10443,6 @@
       <integer>300</integer>
       <key>ordmasculine</key>
       <integer>176</integer>
-      <key>p</key>
-      <integer>0</integer>
-      <key>p.cv03</key>
-      <integer>0</integer>
       <key>paragraph</key>
       <integer>236</integer>
       <key>parenleft</key>
@@ -10243,6 +10459,8 @@
       <integer>192</integer>
       <key>pi</key>
       <integer>68</integer>
+      <key>plus</key>
+      <integer>0</integer>
       <key>q</key>
       <integer>-80</integer>
       <key>q.curled</key>
@@ -10253,8 +10471,6 @@
       <integer>168</integer>
       <key>quotedbl</key>
       <integer>120</integer>
-      <key>quotedblbase</key>
-      <integer>0</integer>
       <key>quotedblleft</key>
       <integer>192</integer>
       <key>quotedblright</key>
@@ -10263,14 +10479,8 @@
       <integer>192</integer>
       <key>quoteright</key>
       <integer>120</integer>
-      <key>quotesinglbase</key>
-      <integer>0</integer>
       <key>quotesingle</key>
       <integer>120</integer>
-      <key>r</key>
-      <integer>0</integer>
-      <key>r.cv03</key>
-      <integer>0</integer>
       <key>registered</key>
       <integer>68</integer>
       <key>ring</key>
@@ -10282,6 +10492,8 @@
       <key>second</key>
       <integer>220</integer>
       <key>section</key>
+      <integer>0</integer>
+      <key>semicolon</key>
       <integer>0</integer>
       <key>sevensuperior</key>
       <integer>36</integer>
@@ -10299,6 +10511,8 @@
       <integer>92</integer>
       <key>star</key>
       <integer>16</integer>
+      <key>sterling</key>
+      <integer>0</integer>
       <key>tenge</key>
       <integer>276</integer>
       <key>threesuperior</key>
@@ -10311,14 +10525,12 @@
       <integer>184</integer>
       <key>twosuperior</key>
       <integer>140</integer>
-      <key>u</key>
-      <integer>0</integer>
-      <key>u.cv03</key>
-      <integer>0</integer>
       <key>underscore</key>
       <integer>-48</integer>
       <key>uni2044</key>
       <integer>432</integer>
+      <key>uni2113</key>
+      <integer>0</integer>
       <key>uni212E</key>
       <integer>68</integer>
       <key>uni2196</key>
@@ -10343,19 +10555,15 @@
       <integer>8</integer>
       <key>y.cv03</key>
       <integer>8</integer>
-      <key>y.looped</key>
-      <integer>0</integer>
-      <key>y.looped.cv03</key>
-      <integer>0</integer>
-      <key>y.looped.openTail</key>
-      <integer>0</integer>
-      <key>y.looped.openTail.cv03</key>
-      <integer>0</integer>
       <key>yen</key>
       <integer>132</integer>
       <key>zero.numr</key>
       <integer>160</integer>
+      <key>zero.slash.numr</key>
+      <integer>160</integer>
       <key>zerosuperior</key>
+      <integer>188</integer>
+      <key>zerosuperior.slash</key>
       <integer>188</integer>
     </dict>
     <key>R.cv04</key>
@@ -10426,6 +10634,8 @@
       <integer>64</integer>
       <key>circumflex</key>
       <integer>172</integer>
+      <key>colon</key>
+      <integer>0</integer>
       <key>colonmonetary</key>
       <integer>64</integer>
       <key>comma</key>
@@ -10476,6 +10686,10 @@
       <integer>-80</integer>
       <key>g.openTail</key>
       <integer>-80</integer>
+      <key>germandbls</key>
+      <integer>0</integer>
+      <key>germandbls.cv03</key>
+      <integer>0</integer>
       <key>greater</key>
       <integer>36</integer>
       <key>greaterequal</key>
@@ -10554,6 +10768,8 @@
       <integer>192</integer>
       <key>pi</key>
       <integer>68</integer>
+      <key>plus</key>
+      <integer>0</integer>
       <key>q</key>
       <integer>-80</integer>
       <key>q.curled</key>
@@ -10564,8 +10780,6 @@
       <integer>168</integer>
       <key>quotedbl</key>
       <integer>120</integer>
-      <key>quotedblbase</key>
-      <integer>0</integer>
       <key>quotedblleft</key>
       <integer>192</integer>
       <key>quotedblright</key>
@@ -10574,8 +10788,6 @@
       <integer>192</integer>
       <key>quoteright</key>
       <integer>120</integer>
-      <key>quotesinglbase</key>
-      <integer>0</integer>
       <key>quotesingle</key>
       <integer>120</integer>
       <key>registered</key>
@@ -10589,6 +10801,8 @@
       <key>second</key>
       <integer>220</integer>
       <key>section</key>
+      <integer>0</integer>
+      <key>semicolon</key>
       <integer>0</integer>
       <key>sevensuperior</key>
       <integer>36</integer>
@@ -10606,6 +10820,8 @@
       <integer>92</integer>
       <key>star</key>
       <integer>16</integer>
+      <key>sterling</key>
+      <integer>0</integer>
       <key>tenge</key>
       <integer>276</integer>
       <key>threesuperior</key>
@@ -10622,6 +10838,8 @@
       <integer>-48</integer>
       <key>uni2044</key>
       <integer>432</integer>
+      <key>uni2113</key>
+      <integer>0</integer>
       <key>uni212E</key>
       <integer>68</integer>
       <key>uni2196</key>
@@ -10650,7 +10868,11 @@
       <integer>132</integer>
       <key>zero.numr</key>
       <integer>160</integer>
+      <key>zero.slash.numr</key>
+      <integer>160</integer>
       <key>zerosuperior</key>
+      <integer>188</integer>
+      <key>zerosuperior.slash</key>
       <integer>188</integer>
     </dict>
     <key>S</key>
@@ -10854,6 +11076,8 @@
       <key>z</key>
       <integer>0</integer>
       <key>zerosuperior</key>
+      <integer>100</integer>
+      <key>zerosuperior.slash</key>
       <integer>100</integer>
     </dict>
     <key>T</key>
@@ -11370,7 +11594,13 @@
       <integer>56</integer>
       <key>zero.slash</key>
       <integer>-76</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-76</integer>
+      <key>zero.slash.numr</key>
+      <integer>56</integer>
       <key>zerosuperior</key>
+      <integer>280</integer>
+      <key>zerosuperior.slash</key>
       <integer>280</integer>
     </dict>
     <key>T.cv04</key>
@@ -11887,7 +12117,13 @@
       <integer>56</integer>
       <key>zero.slash</key>
       <integer>-76</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-76</integer>
+      <key>zero.slash.numr</key>
+      <integer>56</integer>
       <key>zerosuperior</key>
+      <integer>280</integer>
+      <key>zerosuperior.slash</key>
       <integer>280</integer>
     </dict>
     <key>Thorn</key>
@@ -12052,7 +12288,11 @@
       <integer>28</integer>
       <key>zero.numr</key>
       <integer>72</integer>
+      <key>zero.slash.numr</key>
+      <integer>72</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>Thorn.cv04</key>
@@ -12584,7 +12824,11 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
       <key>zerosuperior</key>
+      <integer>104</integer>
+      <key>zerosuperior.slash</key>
       <integer>104</integer>
     </dict>
     <key>U.cv04</key>
@@ -12831,7 +13075,11 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>48</integer>
+      <key>zero.slash.numr</key>
+      <integer>48</integer>
       <key>zerosuperior</key>
+      <integer>160</integer>
+      <key>zerosuperior.slash</key>
       <integer>160</integer>
     </dict>
     <key>V</key>
@@ -13292,7 +13540,11 @@
       <integer>-32</integer>
       <key>zero.numr</key>
       <integer>244</integer>
+      <key>zero.slash.numr</key>
+      <integer>244</integer>
       <key>zerosuperior</key>
+      <integer>296</integer>
+      <key>zerosuperior.slash</key>
       <integer>296</integer>
     </dict>
     <key>V.cv04</key>
@@ -13502,6 +13754,8 @@
       <key>hyphen</key>
       <integer>-116</integer>
       <key>k.cv03</key>
+      <integer>0</integer>
+      <key>kip</key>
       <integer>0</integer>
       <key>l</key>
       <integer>-16</integer>
@@ -13753,7 +14007,13 @@
       <integer>16</integer>
       <key>zero.slash</key>
       <integer>-40</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-40</integer>
+      <key>zero.slash.numr</key>
+      <integer>16</integer>
       <key>zerosuperior</key>
+      <integer>288</integer>
+      <key>zerosuperior.slash</key>
       <integer>288</integer>
     </dict>
     <key>W</key>
@@ -14214,7 +14474,11 @@
       <integer>-32</integer>
       <key>zero.numr</key>
       <integer>240</integer>
+      <key>zero.slash.numr</key>
+      <integer>240</integer>
       <key>zerosuperior</key>
+      <integer>296</integer>
+      <key>zerosuperior.slash</key>
       <integer>296</integer>
     </dict>
     <key>W.cv04</key>
@@ -14424,6 +14688,8 @@
       <key>hyphen</key>
       <integer>-112</integer>
       <key>k.cv03</key>
+      <integer>0</integer>
+      <key>kip</key>
       <integer>0</integer>
       <key>l</key>
       <integer>-16</integer>
@@ -14675,7 +14941,13 @@
       <integer>16</integer>
       <key>zero.slash</key>
       <integer>-40</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-40</integer>
+      <key>zero.slash.numr</key>
+      <integer>16</integer>
       <key>zerosuperior</key>
+      <integer>284</integer>
+      <key>zerosuperior.slash</key>
       <integer>284</integer>
     </dict>
     <key>X</key>
@@ -15002,7 +15274,13 @@
       <integer>-20</integer>
       <key>zero.slash</key>
       <integer>-48</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-48</integer>
+      <key>zero.slash.numr</key>
+      <integer>-20</integer>
       <key>zerosuperior</key>
+      <integer>188</integer>
+      <key>zerosuperior.slash</key>
       <integer>188</integer>
     </dict>
     <key>X.cv04</key>
@@ -15335,7 +15613,13 @@
       <integer>-72</integer>
       <key>zero.slash</key>
       <integer>-76</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-76</integer>
+      <key>zero.slash.numr</key>
+      <integer>-72</integer>
       <key>zerosuperior</key>
+      <integer>164</integer>
+      <key>zerosuperior.slash</key>
       <integer>164</integer>
     </dict>
     <key>Y</key>
@@ -15756,7 +16040,13 @@
       <integer>176</integer>
       <key>zero.slash</key>
       <integer>-16</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-16</integer>
+      <key>zero.slash.numr</key>
+      <integer>176</integer>
       <key>zerosuperior</key>
+      <integer>300</integer>
+      <key>zerosuperior.slash</key>
       <integer>300</integer>
     </dict>
     <key>Y.cv04</key>
@@ -16249,7 +16539,13 @@
       <integer>4</integer>
       <key>zero.slash</key>
       <integer>-88</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-88</integer>
+      <key>zero.slash.numr</key>
+      <integer>4</integer>
       <key>zerosuperior</key>
+      <integer>292</integer>
+      <key>zerosuperior.slash</key>
       <integer>292</integer>
     </dict>
     <key>Z</key>
@@ -16592,7 +16888,13 @@
       <integer>80</integer>
       <key>zero.slash</key>
       <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
+      <integer>80</integer>
       <key>zerosuperior</key>
+      <integer>212</integer>
+      <key>zerosuperior.slash</key>
       <integer>212</integer>
     </dict>
     <key>Z.cv04</key>
@@ -16951,7 +17253,13 @@
       <integer>76</integer>
       <key>zero.slash</key>
       <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
+      <integer>76</integer>
       <key>zerosuperior</key>
+      <integer>208</integer>
+      <key>zerosuperior.slash</key>
       <integer>208</integer>
     </dict>
     <key>a</key>
@@ -17038,8 +17346,6 @@
       <integer>-36</integer>
       <key>hryvnia</key>
       <integer>36</integer>
-      <key>kip</key>
-      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>20</integer>
       <key>naira</key>
@@ -17674,6 +17980,10 @@
       <integer>0</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.dnom</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>0</integer>
     </dict>
     <key>ampersand</key>
     <dict>
@@ -18022,6 +18332,10 @@
       <key>zero.numr</key>
       <integer>-20</integer>
       <key>zero.slash</key>
+      <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
       <integer>-20</integer>
     </dict>
     <key>analemma</key>
@@ -18436,6 +18750,10 @@
       <key>zero.numr</key>
       <integer>-52</integer>
       <key>zero.slash</key>
+      <integer>-52</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-52</integer>
+      <key>zero.slash.numr</key>
       <integer>-52</integer>
     </dict>
     <key>at</key>
@@ -19098,6 +19416,8 @@
       <integer>0</integer>
       <key>zerosuperior</key>
       <integer>0</integer>
+      <key>zerosuperior.slash</key>
+      <integer>0</integer>
     </dict>
     <key>bar</key>
     <dict>
@@ -19174,6 +19494,8 @@
       <key>uni2198</key>
       <integer>0</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>braceleft</key>
@@ -19558,6 +19880,10 @@
       <integer>-80</integer>
       <key>zero.slash</key>
       <integer>-80</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-80</integer>
+      <key>zero.slash.numr</key>
+      <integer>-80</integer>
     </dict>
     <key>braceright</key>
     <dict>
@@ -19619,8 +19945,6 @@
       <integer>0</integer>
       <key>hryvnia</key>
       <integer>36</integer>
-      <key>kip</key>
-      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>48</integer>
       <key>naira</key>
@@ -20058,6 +20382,10 @@
       <integer>-60</integer>
       <key>zero.slash</key>
       <integer>-60</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-60</integer>
+      <key>zero.slash.numr</key>
+      <integer>-60</integer>
     </dict>
     <key>bracketright</key>
     <dict>
@@ -20364,6 +20692,10 @@
       <key>zero.numr</key>
       <integer>-36</integer>
       <key>zero.slash</key>
+      <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
       <integer>-36</integer>
     </dict>
     <key>brokenbar</key>
@@ -20795,7 +21127,11 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>152</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>c_t.cv03</key>
@@ -21006,7 +21342,11 @@
       <integer>108</integer>
       <key>zero.numr</key>
       <integer>160</integer>
+      <key>zero.slash.numr</key>
+      <integer>160</integer>
       <key>zerosuperior</key>
+      <integer>112</integer>
+      <key>zerosuperior.slash</key>
       <integer>112</integer>
     </dict>
     <key>capitulum</key>
@@ -21353,6 +21693,10 @@
       <integer>-28</integer>
       <key>zero.slash</key>
       <integer>-28</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-28</integer>
+      <key>zero.slash.numr</key>
+      <integer>-28</integer>
     </dict>
     <key>colonmonetary</key>
     <dict>
@@ -21643,6 +21987,10 @@
       <integer>-80</integer>
       <key>zero.slash</key>
       <integer>-80</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-80</integer>
+      <key>zero.slash.numr</key>
+      <integer>-80</integer>
     </dict>
     <key>copyright</key>
     <dict>
@@ -21729,6 +22077,8 @@
       <integer>0</integer>
       <key>hryvnia</key>
       <integer>4</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>macron</key>
@@ -21833,7 +22183,11 @@
       <integer>232</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>d.cv03</key>
@@ -21910,6 +22264,8 @@
       <integer>0</integer>
       <key>hryvnia</key>
       <integer>4</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>macron</key>
@@ -22008,7 +22364,11 @@
       <integer>248</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
       <key>zerosuperior</key>
+      <integer>116</integer>
+      <key>zerosuperior.slash</key>
       <integer>116</integer>
     </dict>
     <key>daggerdbl</key>
@@ -22404,6 +22764,10 @@
       <integer>-36</integer>
       <key>zero.slash</key>
       <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
+      <integer>-36</integer>
     </dict>
     <key>dong</key>
     <dict>
@@ -22521,7 +22885,11 @@
       <integer>220</integer>
       <key>zero.numr</key>
       <integer>8</integer>
+      <key>zero.slash.numr</key>
+      <integer>8</integer>
       <key>zerosuperior</key>
+      <integer>132</integer>
+      <key>zerosuperior.slash</key>
       <integer>132</integer>
     </dict>
     <key>e</key>
@@ -22619,8 +22987,6 @@
       <key>k</key>
       <integer>0</integer>
       <key>k.cv03</key>
-      <integer>0</integer>
-      <key>kip</key>
       <integer>0</integer>
       <key>liraTurkish</key>
       <integer>72</integer>
@@ -23526,6 +23892,10 @@
       <integer>-88</integer>
       <key>zero.slash</key>
       <integer>-88</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-88</integer>
+      <key>zero.slash.numr</key>
+      <integer>-88</integer>
     </dict>
     <key>emdash</key>
     <dict>
@@ -23895,6 +24265,10 @@
       <integer>-32</integer>
       <key>zero.slash</key>
       <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
+      <integer>-32</integer>
     </dict>
     <key>endash</key>
     <dict>
@@ -24263,6 +24637,10 @@
       <key>zero.numr</key>
       <integer>-32</integer>
       <key>zero.slash</key>
+      <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
       <integer>-32</integer>
     </dict>
     <key>endofproof</key>
@@ -24884,6 +25262,10 @@
       <integer>-44</integer>
       <key>zero.slash</key>
       <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
+      <integer>-44</integer>
     </dict>
     <key>eth</key>
     <dict>
@@ -25323,6 +25705,10 @@
       <integer>-32</integer>
       <key>zero.slash</key>
       <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
+      <integer>-32</integer>
     </dict>
     <key>exclamdown</key>
     <dict>
@@ -25539,6 +25925,10 @@
       <key>zero.numr</key>
       <integer>-16</integer>
       <key>zero.slash</key>
+      <integer>-16</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-16</integer>
+      <key>zero.slash.numr</key>
       <integer>-16</integer>
     </dict>
     <key>f</key>
@@ -26001,7 +26391,13 @@
       <integer>204</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.dnom</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>204</integer>
       <key>zerosuperior</key>
+      <integer>160</integer>
+      <key>zerosuperior.slash</key>
       <integer>160</integer>
     </dict>
     <key>f.cv03</key>
@@ -26500,7 +26896,13 @@
       <integer>204</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.dnom</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>204</integer>
       <key>zerosuperior</key>
+      <integer>164</integer>
+      <key>zerosuperior.slash</key>
       <integer>164</integer>
     </dict>
     <key>f.mirror</key>
@@ -26963,7 +27365,13 @@
       <integer>204</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.dnom</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>204</integer>
       <key>zerosuperior</key>
+      <integer>160</integer>
+      <key>zerosuperior.slash</key>
       <integer>160</integer>
     </dict>
     <key>f.mirror.cv03</key>
@@ -27462,7 +27870,13 @@
       <integer>204</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.dnom</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>204</integer>
       <key>zerosuperior</key>
+      <integer>164</integer>
+      <key>zerosuperior.slash</key>
       <integer>164</integer>
     </dict>
     <key>f_f</key>
@@ -27763,7 +28177,11 @@
       <integer>216</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>216</integer>
       <key>zerosuperior</key>
+      <integer>168</integer>
+      <key>zerosuperior.slash</key>
       <integer>168</integer>
     </dict>
     <key>f_f.cv03</key>
@@ -28122,7 +28540,11 @@
       <integer>216</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>216</integer>
       <key>zerosuperior</key>
+      <integer>172</integer>
+      <key>zerosuperior.slash</key>
       <integer>172</integer>
     </dict>
     <key>f_f.mirror</key>
@@ -28423,7 +28845,11 @@
       <integer>216</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>216</integer>
       <key>zerosuperior</key>
+      <integer>168</integer>
+      <key>zerosuperior.slash</key>
       <integer>168</integer>
     </dict>
     <key>f_f.mirror.cv03</key>
@@ -28782,7 +29208,11 @@
       <integer>216</integer>
       <key>zero.slash</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>216</integer>
       <key>zerosuperior</key>
+      <integer>172</integer>
+      <key>zerosuperior.slash</key>
       <integer>172</integer>
     </dict>
     <key>f_f_i</key>
@@ -28951,7 +29381,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_f_i.cv03</key>
@@ -29128,7 +29562,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>64</integer>
+      <key>zero.slash.numr</key>
+      <integer>64</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_f_i.mirror</key>
@@ -29297,7 +29735,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_f_i.mirror.cv03</key>
@@ -29474,7 +29916,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>64</integer>
+      <key>zero.slash.numr</key>
+      <integer>64</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_f_l</key>
@@ -29671,7 +30117,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>60</integer>
+      <key>zero.slash.numr</key>
+      <integer>60</integer>
       <key>zerosuperior</key>
+      <integer>116</integer>
+      <key>zerosuperior.slash</key>
       <integer>116</integer>
     </dict>
     <key>f_f_l.cv03</key>
@@ -29858,7 +30308,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>f_f_l.mirror</key>
@@ -30055,7 +30509,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>60</integer>
+      <key>zero.slash.numr</key>
+      <integer>60</integer>
       <key>zerosuperior</key>
+      <integer>116</integer>
+      <key>zerosuperior.slash</key>
       <integer>116</integer>
     </dict>
     <key>f_f_l.mirror.cv03</key>
@@ -30242,7 +30700,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>f_i</key>
@@ -30411,7 +30873,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_i.cv03</key>
@@ -30588,7 +31054,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>64</integer>
+      <key>zero.slash.numr</key>
+      <integer>64</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_i.mirror</key>
@@ -30757,7 +31227,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_i.mirror.cv03</key>
@@ -30934,7 +31408,11 @@
       <integer>96</integer>
       <key>zero.numr</key>
       <integer>64</integer>
+      <key>zero.slash.numr</key>
+      <integer>64</integer>
       <key>zerosuperior</key>
+      <integer>36</integer>
+      <key>zerosuperior.slash</key>
       <integer>36</integer>
     </dict>
     <key>f_l</key>
@@ -31131,7 +31609,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>60</integer>
+      <key>zero.slash.numr</key>
+      <integer>60</integer>
       <key>zerosuperior</key>
+      <integer>116</integer>
+      <key>zerosuperior.slash</key>
       <integer>116</integer>
     </dict>
     <key>f_l.cv03</key>
@@ -31318,7 +31800,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>f_l.mirror</key>
@@ -31515,7 +32001,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>60</integer>
+      <key>zero.slash.numr</key>
+      <integer>60</integer>
       <key>zerosuperior</key>
+      <integer>116</integer>
+      <key>zerosuperior.slash</key>
       <integer>116</integer>
     </dict>
     <key>f_l.mirror.cv03</key>
@@ -31702,7 +32192,11 @@
       <integer>236</integer>
       <key>zero.numr</key>
       <integer>40</integer>
+      <key>zero.slash.numr</key>
+      <integer>40</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>f_t</key>
@@ -31911,7 +32405,11 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>152</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>f_t.cv03</key>
@@ -32122,7 +32620,11 @@
       <integer>108</integer>
       <key>zero.numr</key>
       <integer>160</integer>
+      <key>zero.slash.numr</key>
+      <integer>160</integer>
       <key>zerosuperior</key>
+      <integer>112</integer>
+      <key>zerosuperior.slash</key>
       <integer>112</integer>
     </dict>
     <key>f_t.mirror</key>
@@ -32331,7 +32833,11 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>152</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>f_t.mirror.cv03</key>
@@ -32542,7 +33048,11 @@
       <integer>108</integer>
       <key>zero.numr</key>
       <integer>160</integer>
+      <key>zero.slash.numr</key>
+      <integer>160</integer>
       <key>zerosuperior</key>
+      <integer>112</integer>
+      <key>zerosuperior.slash</key>
       <integer>112</integer>
     </dict>
     <key>five</key>
@@ -32808,6 +33318,10 @@
       <key>zero.numr</key>
       <integer>-20</integer>
       <key>zero.slash</key>
+      <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
       <integer>-20</integer>
     </dict>
     <key>five.dnom</key>
@@ -33106,6 +33620,10 @@
       <integer>-8</integer>
       <key>zero.slash</key>
       <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
+      <integer>-8</integer>
     </dict>
     <key>five.numr</key>
     <dict>
@@ -33350,6 +33868,10 @@
       <key>zero.numr</key>
       <integer>-20</integer>
       <key>zero.slash</key>
+      <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
       <integer>-20</integer>
     </dict>
     <key>fiveinferior</key>
@@ -35053,6 +35575,10 @@
       <integer>-24</integer>
       <key>zero.slash</key>
       <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
+      <integer>-24</integer>
     </dict>
     <key>guillemotright</key>
     <dict>
@@ -35393,6 +35919,10 @@
       <key>zero.numr</key>
       <integer>0</integer>
       <key>zero.slash</key>
+      <integer>0</integer>
+      <key>zero.slash.dnom</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
       <integer>0</integer>
     </dict>
     <key>guilsinglleft</key>
@@ -35741,6 +36271,10 @@
       <integer>-24</integer>
       <key>zero.slash</key>
       <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
+      <integer>-24</integer>
     </dict>
     <key>guilsinglright</key>
     <dict>
@@ -36081,6 +36615,10 @@
       <key>zero.numr</key>
       <integer>0</integer>
       <key>zero.slash</key>
+      <integer>0</integer>
+      <key>zero.slash.dnom</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
       <integer>0</integer>
     </dict>
     <key>h</key>
@@ -36700,6 +37238,10 @@
       <integer>-32</integer>
       <key>zero.slash</key>
       <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
+      <integer>-32</integer>
     </dict>
     <key>infinity</key>
     <dict>
@@ -37016,6 +37558,10 @@
       <integer>-32</integer>
       <key>zero.slash</key>
       <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
+      <integer>-32</integer>
     </dict>
     <key>k.cv03</key>
     <dict>
@@ -37323,6 +37869,10 @@
       <integer>-32</integer>
       <key>zero.slash</key>
       <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
+      <integer>-32</integer>
     </dict>
     <key>kgreenlandic</key>
     <dict>
@@ -37362,15 +37912,13 @@
     <dict>
       <key>Euro</key>
       <integer>0</integer>
-      <key>braceleft</key>
+      <key>fivesuperior</key>
       <integer>0</integer>
       <key>onesuperior</key>
       <integer>0</integer>
       <key>onesuperior.cv03</key>
       <integer>0</integer>
       <key>rupeeIndian</key>
-      <integer>0</integer>
-      <key>trademark</key>
       <integer>0</integer>
       <key>twosuperior</key>
       <integer>0</integer>
@@ -37537,7 +38085,11 @@
       <integer>196</integer>
       <key>zero.numr</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>0</integer>
       <key>zerosuperior</key>
+      <integer>76</integer>
+      <key>zerosuperior.slash</key>
       <integer>76</integer>
     </dict>
     <key>l.cv03</key>
@@ -37690,7 +38242,11 @@
       <integer>196</integer>
       <key>zero.numr</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>0</integer>
       <key>zerosuperior</key>
+      <integer>68</integer>
+      <key>zerosuperior.slash</key>
       <integer>68</integer>
     </dict>
     <key>lari</key>
@@ -37800,6 +38356,8 @@
       <integer>208</integer>
       <key>zerosuperior</key>
       <integer>92</integer>
+      <key>zerosuperior.slash</key>
+      <integer>92</integer>
     </dict>
     <key>longs.cv03</key>
     <dict>
@@ -37892,6 +38450,8 @@
       <key>yen</key>
       <integer>204</integer>
       <key>zerosuperior</key>
+      <integer>92</integer>
+      <key>zerosuperior.slash</key>
       <integer>92</integer>
     </dict>
     <key>longs_t</key>
@@ -38100,7 +38660,11 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>152</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>104</integer>
+      <key>zerosuperior.slash</key>
       <integer>104</integer>
     </dict>
     <key>longs_t.cv03</key>
@@ -38309,7 +38873,11 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>152</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>104</integer>
+      <key>zerosuperior.slash</key>
       <integer>104</integer>
     </dict>
     <key>m</key>
@@ -39072,6 +39640,10 @@
       <integer>-16</integer>
       <key>zero.slash</key>
       <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
+      <integer>-16</integer>
     </dict>
     <key>nine.dnom</key>
     <dict>
@@ -39231,8 +39803,6 @@
       <integer>0</integer>
       <key>k.cv03</key>
       <integer>0</integer>
-      <key>kip</key>
-      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>52</integer>
       <key>naira</key>
@@ -39342,6 +39912,10 @@
       <key>zero.numr</key>
       <integer>-20</integer>
       <key>zero.slash</key>
+      <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
       <integer>-20</integer>
     </dict>
     <key>nine.numr</key>
@@ -39595,6 +40169,10 @@
       <key>zero.numr</key>
       <integer>-20</integer>
       <key>zero.slash</key>
+      <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
       <integer>-20</integer>
     </dict>
     <key>nineinferior</key>
@@ -39941,6 +40519,10 @@
       <key>zero.numr</key>
       <integer>-24</integer>
       <key>zero.slash</key>
+      <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
       <integer>-24</integer>
     </dict>
     <key>o</key>
@@ -41850,6 +42432,10 @@
       <integer>-24</integer>
       <key>zero.slash</key>
       <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
+      <integer>-24</integer>
     </dict>
     <key>one.cv03</key>
     <dict>
@@ -42087,6 +42673,10 @@
       <integer>-24</integer>
       <key>zero.slash</key>
       <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
+      <integer>-24</integer>
     </dict>
     <key>one.dnom</key>
     <dict>
@@ -42322,6 +42912,10 @@
       <integer>-24</integer>
       <key>zero.slash</key>
       <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
+      <integer>-24</integer>
     </dict>
     <key>one.numr</key>
     <dict>
@@ -42554,6 +43148,10 @@
       <key>zero.numr</key>
       <integer>-24</integer>
       <key>zero.slash</key>
+      <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
       <integer>-24</integer>
     </dict>
     <key>onehalf</key>
@@ -43469,6 +44067,10 @@
       <integer>-84</integer>
       <key>zero.slash</key>
       <integer>-84</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-84</integer>
+      <key>zero.slash.numr</key>
+      <integer>-84</integer>
     </dict>
     <key>parenright</key>
     <dict>
@@ -43905,6 +44507,10 @@
       <integer>-24</integer>
       <key>zero.slash</key>
       <integer>-24</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-24</integer>
+      <key>zero.slash.numr</key>
+      <integer>-24</integer>
     </dict>
     <key>period</key>
     <dict>
@@ -44185,6 +44791,10 @@
       <key>zero.numr</key>
       <integer>-88</integer>
       <key>zero.slash</key>
+      <integer>-88</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-88</integer>
+      <key>zero.slash.numr</key>
       <integer>-88</integer>
     </dict>
     <key>periodcentered</key>
@@ -44541,6 +45151,10 @@
       <integer>-32</integer>
       <key>zero.slash</key>
       <integer>-32</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-32</integer>
+      <key>zero.slash.numr</key>
+      <integer>-32</integer>
     </dict>
     <key>perpendicular</key>
     <dict>
@@ -44598,6 +45212,8 @@
       <key>uni2196</key>
       <integer>0</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>pi</key>
@@ -44992,6 +45608,10 @@
       <key>zero.numr</key>
       <integer>-44</integer>
       <key>zero.slash</key>
+      <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
       <integer>-44</integer>
     </dict>
     <key>plusminus</key>
@@ -45563,8 +46183,6 @@
       <integer>0</integer>
       <key>k.cv03</key>
       <integer>0</integer>
-      <key>kip</key>
-      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>4</integer>
       <key>m</key>
@@ -46038,6 +46656,10 @@
       <integer>-44</integer>
       <key>zero.slash</key>
       <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
+      <integer>-44</integer>
     </dict>
     <key>questiondown</key>
     <dict>
@@ -46425,6 +47047,10 @@
       <integer>-44</integer>
       <key>zero.slash</key>
       <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
+      <integer>-44</integer>
     </dict>
     <key>quotedbl</key>
     <dict>
@@ -46804,6 +47430,10 @@
       <integer>-68</integer>
       <key>zero.slash</key>
       <integer>-68</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-68</integer>
+      <key>zero.slash.numr</key>
+      <integer>-68</integer>
     </dict>
     <key>quotedblbase</key>
     <dict>
@@ -47084,6 +47714,10 @@
       <key>zero.numr</key>
       <integer>-84</integer>
       <key>zero.slash</key>
+      <integer>-84</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-84</integer>
+      <key>zero.slash.numr</key>
       <integer>-84</integer>
     </dict>
     <key>quotedblleft</key>
@@ -47456,6 +48090,10 @@
       <integer>-52</integer>
       <key>zero.slash</key>
       <integer>-52</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-52</integer>
+      <key>zero.slash.numr</key>
+      <integer>-52</integer>
     </dict>
     <key>quotedblright</key>
     <dict>
@@ -47824,6 +48462,10 @@
       <key>zero.numr</key>
       <integer>-60</integer>
       <key>zero.slash</key>
+      <integer>-60</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-60</integer>
+      <key>zero.slash.numr</key>
       <integer>-60</integer>
     </dict>
     <key>quoteleft</key>
@@ -48196,6 +48838,10 @@
       <integer>-52</integer>
       <key>zero.slash</key>
       <integer>-52</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-52</integer>
+      <key>zero.slash.numr</key>
+      <integer>-52</integer>
     </dict>
     <key>quotesinglbase</key>
     <dict>
@@ -48476,6 +49122,10 @@
       <key>zero.numr</key>
       <integer>-84</integer>
       <key>zero.slash</key>
+      <integer>-84</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-84</integer>
+      <key>zero.slash.numr</key>
       <integer>-84</integer>
     </dict>
     <key>quotesingle</key>
@@ -48855,6 +49505,10 @@
       <key>zero.numr</key>
       <integer>-68</integer>
       <key>zero.slash</key>
+      <integer>-68</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-68</integer>
+      <key>zero.slash.numr</key>
       <integer>-68</integer>
     </dict>
     <key>r</key>
@@ -49339,7 +49993,11 @@
       <integer>-16</integer>
       <key>zero.numr</key>
       <integer>156</integer>
+      <key>zero.slash.numr</key>
+      <integer>156</integer>
       <key>zerosuperior</key>
+      <integer>112</integer>
+      <key>zerosuperior.slash</key>
       <integer>112</integer>
     </dict>
     <key>r.cv03</key>
@@ -49824,7 +50482,11 @@
       <integer>-16</integer>
       <key>zero.numr</key>
       <integer>156</integer>
+      <key>zero.slash.numr</key>
+      <integer>156</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>r.round</key>
@@ -50225,6 +50887,8 @@
       <integer>0</integer>
       <key>zerosuperior</key>
       <integer>0</integer>
+      <key>zerosuperior.slash</key>
+      <integer>0</integer>
     </dict>
     <key>s</key>
     <dict>
@@ -50438,7 +51102,11 @@
       <integer>0</integer>
       <key>zero.numr</key>
       <integer>64</integer>
+      <key>zero.slash.numr</key>
+      <integer>64</integer>
       <key>zerosuperior</key>
+      <integer>4</integer>
+      <key>zerosuperior.slash</key>
       <integer>4</integer>
     </dict>
     <key>s_t</key>
@@ -50647,7 +51315,11 @@
       <integer>100</integer>
       <key>zero.numr</key>
       <integer>152</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>s_t.cv03</key>
@@ -50858,7 +51530,11 @@
       <integer>108</integer>
       <key>zero.numr</key>
       <integer>160</integer>
+      <key>zero.slash.numr</key>
+      <integer>160</integer>
       <key>zerosuperior</key>
+      <integer>112</integer>
+      <key>zerosuperior.slash</key>
       <integer>112</integer>
     </dict>
     <key>second</key>
@@ -51152,6 +51828,10 @@
       <key>zero.numr</key>
       <integer>-20</integer>
       <key>zero.slash</key>
+      <integer>-20</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-20</integer>
+      <key>zero.slash.numr</key>
       <integer>-20</integer>
     </dict>
     <key>seven</key>
@@ -51476,7 +52156,13 @@
       <integer>-36</integer>
       <key>zero.slash</key>
       <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
+      <integer>-36</integer>
       <key>zerosuperior</key>
+      <integer>4</integer>
+      <key>zerosuperior.slash</key>
       <integer>4</integer>
     </dict>
     <key>seven.dnom</key>
@@ -51829,6 +52515,10 @@
       <integer>4</integer>
       <key>zero.slash</key>
       <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
+      <integer>4</integer>
     </dict>
     <key>seven.numr</key>
     <dict>
@@ -52129,6 +52819,10 @@
       <key>zero.numr</key>
       <integer>-36</integer>
       <key>zero.slash</key>
+      <integer>-36</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-36</integer>
+      <key>zero.slash.numr</key>
       <integer>-36</integer>
     </dict>
     <key>seveninferior</key>
@@ -52835,6 +53529,10 @@
       <integer>-44</integer>
       <key>zero.slash</key>
       <integer>-44</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-44</integer>
+      <key>zero.slash.numr</key>
+      <integer>-44</integer>
     </dict>
     <key>star</key>
     <dict>
@@ -53180,7 +53878,11 @@
       <integer>72</integer>
       <key>zero.numr</key>
       <integer>140</integer>
+      <key>zero.slash.numr</key>
+      <integer>140</integer>
       <key>zerosuperior</key>
+      <integer>96</integer>
+      <key>zerosuperior.slash</key>
       <integer>96</integer>
     </dict>
     <key>t.cv03</key>
@@ -53505,7 +54207,11 @@
       <integer>80</integer>
       <key>zero.numr</key>
       <integer>148</integer>
+      <key>zero.slash.numr</key>
+      <integer>148</integer>
       <key>zerosuperior</key>
+      <integer>104</integer>
+      <key>zerosuperior.slash</key>
       <integer>104</integer>
     </dict>
     <key>t_t</key>
@@ -53826,7 +54532,11 @@
       <integer>80</integer>
       <key>zero.numr</key>
       <integer>144</integer>
+      <key>zero.slash.numr</key>
+      <integer>144</integer>
       <key>zerosuperior</key>
+      <integer>100</integer>
+      <key>zerosuperior.slash</key>
       <integer>100</integer>
     </dict>
     <key>t_t.cv03</key>
@@ -54167,7 +54877,11 @@
       <integer>88</integer>
       <key>zero.numr</key>
       <integer>152</integer>
+      <key>zero.slash.numr</key>
+      <integer>152</integer>
       <key>zerosuperior</key>
+      <integer>108</integer>
+      <key>zerosuperior.slash</key>
       <integer>108</integer>
     </dict>
     <key>tenge</key>
@@ -55359,7 +56073,11 @@
       <integer>64</integer>
       <key>zero.numr</key>
       <integer>32</integer>
+      <key>zero.slash.numr</key>
+      <integer>32</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>u.cv03</key>
@@ -55424,6 +56142,8 @@
       <integer>-32</integer>
       <key>hryvnia</key>
       <integer>16</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>minute</key>
@@ -55499,6 +56219,8 @@
       <key>won</key>
       <integer>52</integer>
       <key>zero.numr</key>
+      <integer>16</integer>
+      <key>zero.slash.numr</key>
       <integer>16</integer>
     </dict>
     <key>underscore</key>
@@ -55897,6 +56619,10 @@
       <integer>-84</integer>
       <key>zero.slash</key>
       <integer>-84</integer>
+      <key>zero.slash.dnom</key>
+      <integer>-84</integer>
+      <key>zero.slash.numr</key>
+      <integer>-84</integer>
     </dict>
     <key>uni00AC</key>
     <dict>
@@ -55991,7 +56717,11 @@
       <integer>92</integer>
       <key>zero.numr</key>
       <integer>32</integer>
+      <key>zero.slash.numr</key>
+      <integer>32</integer>
       <key>zerosuperior</key>
+      <integer>48</integer>
+      <key>zerosuperior.slash</key>
       <integer>48</integer>
     </dict>
     <key>uni1E9E</key>
@@ -56152,7 +56882,11 @@
       <integer>252</integer>
       <key>zero.numr</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>0</integer>
       <key>zerosuperior</key>
+      <integer>140</integer>
+      <key>zerosuperior.slash</key>
       <integer>140</integer>
     </dict>
     <key>uni1E9E.cv04</key>
@@ -56447,6 +57181,8 @@
       <integer>-52</integer>
       <key>zerosuperior</key>
       <integer>0</integer>
+      <key>zerosuperior.slash</key>
+      <integer>0</integer>
     </dict>
     <key>uni2044</key>
     <dict>
@@ -56676,7 +57412,11 @@
       <integer>440</integer>
       <key>zero.numr</key>
       <integer>116</integer>
+      <key>zero.slash.numr</key>
+      <integer>116</integer>
       <key>zerosuperior</key>
+      <integer>288</integer>
+      <key>zerosuperior.slash</key>
       <integer>288</integer>
     </dict>
     <key>uni2113</key>
@@ -56796,6 +57536,8 @@
       <key>yen</key>
       <integer>252</integer>
       <key>zerosuperior</key>
+      <integer>124</integer>
+      <key>zerosuperior.slash</key>
       <integer>124</integer>
     </dict>
     <key>uni212E</key>
@@ -57169,6 +57911,8 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>0</integer>
     </dict>
     <key>v.cv03</key>
     <dict>
@@ -57371,6 +58115,8 @@
       <key>z</key>
       <integer>-20</integer>
       <key>zero.numr</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
       <integer>0</integer>
     </dict>
     <key>w</key>
@@ -57575,6 +58321,8 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>0</integer>
+      <key>zero.slash.numr</key>
+      <integer>0</integer>
     </dict>
     <key>w.cv03</key>
     <dict>
@@ -57777,6 +58525,8 @@
       <key>z</key>
       <integer>-20</integer>
       <key>zero.numr</key>
+      <integer>0</integer>
+      <key>zero.slash.numr</key>
       <integer>0</integer>
     </dict>
     <key>won</key>
@@ -58060,7 +58810,11 @@
       <integer>0</integer>
       <key>zero.numr</key>
       <integer>32</integer>
+      <key>zero.slash.numr</key>
+      <integer>32</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>x.cv03</key>
@@ -58339,7 +59093,11 @@
       <integer>0</integer>
       <key>zero.numr</key>
       <integer>32</integer>
+      <key>zero.slash.numr</key>
+      <integer>32</integer>
       <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
       <integer>0</integer>
     </dict>
     <key>y</key>
@@ -58592,6 +59350,8 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
     </dict>
     <key>y.cv03</key>
     <dict>
@@ -58843,6 +59603,8 @@
       <integer>-20</integer>
       <key>zero.numr</key>
       <integer>20</integer>
+      <key>zero.slash.numr</key>
+      <integer>20</integer>
     </dict>
     <key>y.looped</key>
     <dict>
@@ -58904,6 +59666,8 @@
       <integer>-24</integer>
       <key>hryvnia</key>
       <integer>16</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>minute</key>
@@ -58979,6 +59743,8 @@
       <key>won</key>
       <integer>48</integer>
       <key>zero.numr</key>
+      <integer>16</integer>
+      <key>zero.slash.numr</key>
       <integer>16</integer>
     </dict>
     <key>y.looped.cv03</key>
@@ -59041,6 +59807,8 @@
       <integer>-24</integer>
       <key>hryvnia</key>
       <integer>16</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>minute</key>
@@ -59116,6 +59884,8 @@
       <key>won</key>
       <integer>48</integer>
       <key>zero.numr</key>
+      <integer>16</integer>
+      <key>zero.slash.numr</key>
       <integer>16</integer>
     </dict>
     <key>y.looped.openTail</key>
@@ -59178,6 +59948,8 @@
       <integer>-24</integer>
       <key>hryvnia</key>
       <integer>16</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>minute</key>
@@ -59253,6 +60025,8 @@
       <key>won</key>
       <integer>48</integer>
       <key>zero.numr</key>
+      <integer>16</integer>
+      <key>zero.slash.numr</key>
       <integer>16</integer>
     </dict>
     <key>y.looped.openTail.cv03</key>
@@ -59315,6 +60089,8 @@
       <integer>-24</integer>
       <key>hryvnia</key>
       <integer>16</integer>
+      <key>kip</key>
+      <integer>0</integer>
       <key>liraTurkish</key>
       <integer>0</integer>
       <key>minute</key>
@@ -59390,6 +60166,8 @@
       <key>won</key>
       <integer>48</integer>
       <key>zero.numr</key>
+      <integer>16</integer>
+      <key>zero.slash.numr</key>
       <integer>16</integer>
     </dict>
     <key>z</key>
@@ -59680,7 +60458,11 @@
       <integer>56</integer>
       <key>zero.numr</key>
       <integer>124</integer>
+      <key>zero.slash.numr</key>
+      <integer>124</integer>
       <key>zerosuperior</key>
+      <integer>80</integer>
+      <key>zerosuperior.slash</key>
       <integer>80</integer>
     </dict>
     <key>zero</key>
@@ -60016,8 +60798,6 @@
       <integer>0</integer>
       <key>k.cv03</key>
       <integer>0</integer>
-      <key>kip</key>
-      <integer>0</integer>
       <key>l</key>
       <integer>0</integer>
       <key>l.cv03</key>
@@ -60351,6 +61131,8 @@
       <integer>0</integer>
       <key>zerosuperior</key>
       <integer>0</integer>
+      <key>zerosuperior.slash</key>
+      <integer>0</integer>
     </dict>
     <key>zero.slash</key>
     <dict>
@@ -60537,7 +61319,508 @@
       <key>z</key>
       <integer>0</integer>
     </dict>
+    <key>zero.slash.dnom</key>
+    <dict>
+      <key>A</key>
+      <integer>-52</integer>
+      <key>A.cv04</key>
+      <integer>-36</integer>
+      <key>AE</key>
+      <integer>-32</integer>
+      <key>AE.cv04</key>
+      <integer>-28</integer>
+      <key>B</key>
+      <integer>0</integer>
+      <key>D</key>
+      <integer>0</integer>
+      <key>E</key>
+      <integer>0</integer>
+      <key>Euro</key>
+      <integer>200</integer>
+      <key>F</key>
+      <integer>0</integer>
+      <key>H</key>
+      <integer>0</integer>
+      <key>I</key>
+      <integer>0</integer>
+      <key>J</key>
+      <integer>-44</integer>
+      <key>J.cv04</key>
+      <integer>-36</integer>
+      <key>K</key>
+      <integer>0</integer>
+      <key>L</key>
+      <integer>0</integer>
+      <key>P</key>
+      <integer>0</integer>
+      <key>R</key>
+      <integer>0</integer>
+      <key>S</key>
+      <integer>-16</integer>
+      <key>T</key>
+      <integer>-48</integer>
+      <key>T.cv04</key>
+      <integer>-44</integer>
+      <key>V</key>
+      <integer>-48</integer>
+      <key>V.cv04</key>
+      <integer>-48</integer>
+      <key>W</key>
+      <integer>-48</integer>
+      <key>W.cv04</key>
+      <integer>-48</integer>
+      <key>X</key>
+      <integer>-36</integer>
+      <key>X.cv04</key>
+      <integer>-44</integer>
+      <key>Y</key>
+      <integer>-52</integer>
+      <key>Y.cv04</key>
+      <integer>-52</integer>
+      <key>Z</key>
+      <integer>-44</integer>
+      <key>Z.cv04</key>
+      <integer>-40</integer>
+      <key>a</key>
+      <integer>-20</integer>
+      <key>a.cv03</key>
+      <integer>-20</integer>
+      <key>ae</key>
+      <integer>40</integer>
+      <key>ampersand</key>
+      <integer>36</integer>
+      <key>arrowdown</key>
+      <integer>0</integer>
+      <key>arrowupdn</key>
+      <integer>0</integer>
+      <key>because</key>
+      <integer>0</integer>
+      <key>braceleft</key>
+      <integer>164</integer>
+      <key>braceright</key>
+      <integer>0</integer>
+      <key>bracketleft</key>
+      <integer>0</integer>
+      <key>bracketright</key>
+      <integer>0</integer>
+      <key>bullet</key>
+      <integer>0</integer>
+      <key>c</key>
+      <integer>-16</integer>
+      <key>capitulum</key>
+      <integer>60</integer>
+      <key>cedi</key>
+      <integer>60</integer>
+      <key>cent</key>
+      <integer>20</integer>
+      <key>check</key>
+      <integer>0</integer>
+      <key>colonmonetary</key>
+      <integer>60</integer>
+      <key>comma</key>
+      <integer>-36</integer>
+      <key>d</key>
+      <integer>-20</integer>
+      <key>d.cv03</key>
+      <integer>-20</integer>
+      <key>daggerdbl</key>
+      <integer>60</integer>
+      <key>dollar</key>
+      <integer>0</integer>
+      <key>dong</key>
+      <integer>20</integer>
+      <key>e</key>
+      <integer>-16</integer>
+      <key>e.open</key>
+      <integer>-16</integer>
+      <key>eight</key>
+      <integer>0</integer>
+      <key>eight.dnom</key>
+      <integer>0</integer>
+      <key>eight.numr</key>
+      <integer>0</integer>
+      <key>ellipsis</key>
+      <integer>-40</integer>
+      <key>eth.cv03</key>
+      <integer>0</integer>
+      <key>four</key>
+      <integer>20</integer>
+      <key>four.cv03</key>
+      <integer>20</integer>
+      <key>g</key>
+      <integer>-20</integer>
+      <key>g.openTail</key>
+      <integer>-20</integer>
+      <key>guarani</key>
+      <integer>0</integer>
+      <key>guillemotleft</key>
+      <integer>12</integer>
+      <key>guilsinglleft</key>
+      <integer>12</integer>
+      <key>h</key>
+      <integer>0</integer>
+      <key>h.cv03</key>
+      <integer>0</integer>
+      <key>hryvnia</key>
+      <integer>76</integer>
+      <key>k</key>
+      <integer>0</integer>
+      <key>k.cv03</key>
+      <integer>0</integer>
+      <key>l</key>
+      <integer>0</integer>
+      <key>l.cv03</key>
+      <integer>0</integer>
+      <key>liraTurkish</key>
+      <integer>96</integer>
+      <key>naira</key>
+      <integer>68</integer>
+      <key>numbersign</key>
+      <integer>80</integer>
+      <key>o</key>
+      <integer>-16</integer>
+      <key>o.cornered</key>
+      <integer>-16</integer>
+      <key>oe</key>
+      <integer>-16</integer>
+      <key>oe.cornered</key>
+      <integer>-16</integer>
+      <key>oe.cornered.open</key>
+      <integer>-16</integer>
+      <key>oe.open</key>
+      <integer>-16</integer>
+      <key>one</key>
+      <integer>0</integer>
+      <key>one.cv03</key>
+      <integer>0</integer>
+      <key>one.dnom</key>
+      <integer>0</integer>
+      <key>one.numr</key>
+      <integer>0</integer>
+      <key>parenleft</key>
+      <integer>124</integer>
+      <key>parenright</key>
+      <integer>-24</integer>
+      <key>period</key>
+      <integer>-40</integer>
+      <key>peso</key>
+      <integer>0</integer>
+      <key>q</key>
+      <integer>-20</integer>
+      <key>q.curled</key>
+      <integer>-20</integer>
+      <key>q.cv03</key>
+      <integer>-20</integer>
+      <key>questiondown</key>
+      <integer>-24</integer>
+      <key>quotedblbase</key>
+      <integer>-44</integer>
+      <key>quotedblleft</key>
+      <integer>0</integer>
+      <key>quoteleft</key>
+      <integer>0</integer>
+      <key>quotesinglbase</key>
+      <integer>-44</integer>
+      <key>ruble</key>
+      <integer>148</integer>
+      <key>rupeeIndian</key>
+      <integer>104</integer>
+      <key>seveninferior</key>
+      <integer>0</integer>
+      <key>sheqel</key>
+      <integer>0</integer>
+      <key>slash</key>
+      <integer>-12</integer>
+      <key>three</key>
+      <integer>-20</integer>
+      <key>three.dnom</key>
+      <integer>-20</integer>
+      <key>three.numr</key>
+      <integer>-20</integer>
+      <key>two</key>
+      <integer>-32</integer>
+      <key>two.dnom</key>
+      <integer>-32</integer>
+      <key>two.numr</key>
+      <integer>4</integer>
+      <key>underscore</key>
+      <integer>-16</integer>
+      <key>uni1E9E.cv04</key>
+      <integer>0</integer>
+      <key>uni2044</key>
+      <integer>336</integer>
+      <key>uni2113</key>
+      <integer>280</integer>
+      <key>uni2154</key>
+      <integer>20</integer>
+      <key>won</key>
+      <integer>80</integer>
+      <key>x</key>
+      <integer>-20</integer>
+      <key>x.cv03</key>
+      <integer>-20</integer>
+      <key>z</key>
+      <integer>0</integer>
+    </dict>
+    <key>zero.slash.numr</key>
+    <dict>
+      <key>A</key>
+      <integer>-52</integer>
+      <key>A.cv04</key>
+      <integer>-36</integer>
+      <key>AE</key>
+      <integer>-32</integer>
+      <key>AE.cv04</key>
+      <integer>-28</integer>
+      <key>B</key>
+      <integer>0</integer>
+      <key>D</key>
+      <integer>0</integer>
+      <key>E</key>
+      <integer>0</integer>
+      <key>Euro</key>
+      <integer>0</integer>
+      <key>F</key>
+      <integer>0</integer>
+      <key>H</key>
+      <integer>0</integer>
+      <key>I</key>
+      <integer>0</integer>
+      <key>J</key>
+      <integer>-44</integer>
+      <key>J.cv04</key>
+      <integer>-36</integer>
+      <key>K</key>
+      <integer>0</integer>
+      <key>L</key>
+      <integer>0</integer>
+      <key>P</key>
+      <integer>0</integer>
+      <key>R</key>
+      <integer>0</integer>
+      <key>S</key>
+      <integer>-16</integer>
+      <key>T</key>
+      <integer>-48</integer>
+      <key>T.cv04</key>
+      <integer>-44</integer>
+      <key>V</key>
+      <integer>-48</integer>
+      <key>V.cv04</key>
+      <integer>-48</integer>
+      <key>W</key>
+      <integer>-48</integer>
+      <key>W.cv04</key>
+      <integer>-48</integer>
+      <key>X</key>
+      <integer>-36</integer>
+      <key>X.cv04</key>
+      <integer>-44</integer>
+      <key>Y</key>
+      <integer>-52</integer>
+      <key>Y.cv04</key>
+      <integer>-52</integer>
+      <key>Z</key>
+      <integer>-44</integer>
+      <key>Z.cv04</key>
+      <integer>-40</integer>
+      <key>a</key>
+      <integer>-20</integer>
+      <key>a.cv03</key>
+      <integer>-20</integer>
+      <key>ae</key>
+      <integer>-20</integer>
+      <key>arrowupdn</key>
+      <integer>0</integer>
+      <key>braceright</key>
+      <integer>0</integer>
+      <key>bracketleft</key>
+      <integer>0</integer>
+      <key>bracketright</key>
+      <integer>0</integer>
+      <key>breve</key>
+      <integer>0</integer>
+      <key>c</key>
+      <integer>-16</integer>
+      <key>caron</key>
+      <integer>0</integer>
+      <key>circumflex</key>
+      <integer>0</integer>
+      <key>comma</key>
+      <integer>-36</integer>
+      <key>d</key>
+      <integer>-20</integer>
+      <key>d.cv03</key>
+      <integer>-20</integer>
+      <key>degree</key>
+      <integer>0</integer>
+      <key>dieresis</key>
+      <integer>0</integer>
+      <key>dollar</key>
+      <integer>0</integer>
+      <key>e</key>
+      <integer>-16</integer>
+      <key>e.open</key>
+      <integer>-16</integer>
+      <key>eight</key>
+      <integer>0</integer>
+      <key>eight.dnom</key>
+      <integer>0</integer>
+      <key>eight.numr</key>
+      <integer>0</integer>
+      <key>eightsuperior</key>
+      <integer>16</integer>
+      <key>ellipsis</key>
+      <integer>-40</integer>
+      <key>fivesuperior</key>
+      <integer>16</integer>
+      <key>foursuperior</key>
+      <integer>0</integer>
+      <key>foursuperior.cv03</key>
+      <integer>0</integer>
+      <key>g</key>
+      <integer>-20</integer>
+      <key>g.openTail</key>
+      <integer>-20</integer>
+      <key>h</key>
+      <integer>0</integer>
+      <key>h.cv03</key>
+      <integer>0</integer>
+      <key>k</key>
+      <integer>0</integer>
+      <key>k.cv03</key>
+      <integer>0</integer>
+      <key>l</key>
+      <integer>0</integer>
+      <key>l.cv03</key>
+      <integer>0</integer>
+      <key>macron</key>
+      <integer>0</integer>
+      <key>minute</key>
+      <integer>32</integer>
+      <key>o</key>
+      <integer>-16</integer>
+      <key>o.cornered</key>
+      <integer>-16</integer>
+      <key>oe</key>
+      <integer>-16</integer>
+      <key>oe.cornered</key>
+      <integer>-16</integer>
+      <key>oe.cornered.open</key>
+      <integer>-16</integer>
+      <key>oe.open</key>
+      <integer>-16</integer>
+      <key>one</key>
+      <integer>0</integer>
+      <key>one.cv03</key>
+      <integer>0</integer>
+      <key>one.dnom</key>
+      <integer>0</integer>
+      <key>one.numr</key>
+      <integer>0</integer>
+      <key>onesuperior</key>
+      <integer>0</integer>
+      <key>onesuperior.cv03</key>
+      <integer>0</integer>
+      <key>ordfeminine</key>
+      <integer>104</integer>
+      <key>ordfeminine.cv03</key>
+      <integer>100</integer>
+      <key>ordmasculine</key>
+      <integer>0</integer>
+      <key>paragraph</key>
+      <integer>40</integer>
+      <key>parenright</key>
+      <integer>-24</integer>
+      <key>period</key>
+      <integer>-40</integer>
+      <key>peso</key>
+      <integer>0</integer>
+      <key>q</key>
+      <integer>-20</integer>
+      <key>q.curled</key>
+      <integer>-20</integer>
+      <key>q.cv03</key>
+      <integer>-20</integer>
+      <key>questiondown</key>
+      <integer>-24</integer>
+      <key>quotedblbase</key>
+      <integer>-44</integer>
+      <key>quotedblleft</key>
+      <integer>0</integer>
+      <key>quoteleft</key>
+      <integer>0</integer>
+      <key>quotesinglbase</key>
+      <integer>-44</integer>
+      <key>rupeeIndian</key>
+      <integer>0</integer>
+      <key>second</key>
+      <integer>32</integer>
+      <key>sixsuperior</key>
+      <integer>4</integer>
+      <key>slash</key>
+      <integer>-20</integer>
+      <key>tenge</key>
+      <integer>80</integer>
+      <key>three</key>
+      <integer>-20</integer>
+      <key>three.dnom</key>
+      <integer>-20</integer>
+      <key>three.numr</key>
+      <integer>-20</integer>
+      <key>tilde</key>
+      <integer>12</integer>
+      <key>trademark</key>
+      <integer>0</integer>
+      <key>tugrik</key>
+      <integer>4</integer>
+      <key>two</key>
+      <integer>-32</integer>
+      <key>two.dnom</key>
+      <integer>-32</integer>
+      <key>two.numr</key>
+      <integer>-32</integer>
+      <key>twosuperior</key>
+      <integer>0</integer>
+      <key>underscore</key>
+      <integer>-16</integer>
+      <key>uni1E9E.cv04</key>
+      <integer>0</integer>
+      <key>uni2196</key>
+      <integer>0</integer>
+      <key>uni2198</key>
+      <integer>0</integer>
+      <key>won</key>
+      <integer>0</integer>
+      <key>x</key>
+      <integer>-20</integer>
+      <key>x.cv03</key>
+      <integer>-20</integer>
+      <key>z</key>
+      <integer>0</integer>
+      <key>zerosuperior</key>
+      <integer>0</integer>
+      <key>zerosuperior.slash</key>
+      <integer>0</integer>
+    </dict>
     <key>zeroinferior</key>
+    <dict>
+      <key>AE.cv04</key>
+      <integer>4</integer>
+      <key>dong</key>
+      <integer>0</integer>
+      <key>peso</key>
+      <integer>0</integer>
+      <key>slash</key>
+      <integer>44</integer>
+      <key>sterling</key>
+      <integer>0</integer>
+      <key>uni2044</key>
+      <integer>384</integer>
+      <key>uni2113</key>
+      <integer>120</integer>
+    </dict>
+    <key>zeroinferior.slash</key>
     <dict>
       <key>AE.cv04</key>
       <integer>4</integer>
