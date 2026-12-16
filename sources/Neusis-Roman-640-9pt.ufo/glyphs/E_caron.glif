@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecaron" format="2">
+  <advance width="2218"/>
+  <outline>
+    <contour>
+      <point x="250" y="0" type="curve"/>
+      <point x="2090" y="0" type="line"/>
+      <point x="2030" y="341" type="line"/>
+      <point x="833" y="341" type="line"/>
+      <point x="815.32" y="598.213"/>
+      <point x="797.075" y="982.559"/>
+      <point x="786" y="1298" type="curve"/>
+      <point x="1717" y="1298" type="line"/>
+      <point x="1777" y="1639" type="line"/>
+      <point x="777" y="1639" type="line"/>
+      <point x="775.773" y="1712.6"/>
+      <point x="774.714" y="1776.253"/>
+      <point x="774.714" y="1860.143" type="curve" smooth="yes"/>
+      <point x="774.714" y="2102.898"/>
+      <point x="786.18" y="2342.098"/>
+      <point x="797" y="2527" type="curve"/>
+      <point x="1970" y="2527" type="line"/>
+      <point x="2030" y="2868" type="line"/>
+      <point x="809" y="2868" type="line"/>
+      <point x="233" y="2658" type="line"/>
+      <point x="261.356" y="2511.637"/>
+      <point x="269.267" y="2391.19"/>
+      <point x="275" y="2304" type="curve" smooth="yes"/>
+      <point x="290.516" y="2068.028"/>
+      <point x="317.5" y="1541.624"/>
+      <point x="317.5" y="1093.266" type="curve" smooth="yes"/>
+      <point x="317.5" y="430.265"/>
+      <point x="272.297" y="125.836"/>
+    </contour>
+    <contour>
+      <point x="616" y="3687" type="curve"/>
+      <point x="516" y="3515" type="line"/>
+      <point x="750.549" y="3383.53"/>
+      <point x="963.752" y="3235.777"/>
+      <point x="1165" y="3067" type="curve"/>
+      <point x="1371.377" y="3239.369"/>
+      <point x="1585.335" y="3386.414"/>
+      <point x="1815" y="3515" type="curve"/>
+      <point x="1715" y="3687" type="line"/>
+      <point x="1537.386" y="3593.105"/>
+      <point x="1356.836" y="3512.44"/>
+      <point x="1165" y="3442" type="curve"/>
+      <point x="975.702" y="3511.761"/>
+      <point x="795.311" y="3592.055"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>840.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>867.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>895.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>940.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>961.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>862.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>875.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>889.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>931.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>950.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Ecaron</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

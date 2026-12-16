@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ebreve" format="2">
-  <advance width="2154"/>
+  <advance width="2153"/>
   <unicode hex="0115"/>
   <outline>
     <contour>
       <point x="2013" y="1154" type="line"/>
-      <point x="2003.472" y="1205.139"/>
-      <point x="1992.519" y="1254.243"/>
+      <point x="2003.386" y="1205.612"/>
+      <point x="1992.381" y="1254.78"/>
       <point x="1980" y="1303" type="curve" smooth="yes"/>
-      <point x="1901.547" y="1608.553"/>
-      <point x="1540.659" y="1917"/>
+      <point x="1901.386" y="1609.181"/>
+      <point x="1539.807" y="1917"/>
       <point x="1122.5" y="1917" type="curve" smooth="yes"/>
       <point x="625.738" y="1917"/>
       <point x="186" y="1499.108"/>
@@ -17,30 +17,30 @@
       <point x="186" y="393.513"/>
       <point x="606.864" y="-45"/>
       <point x="1122.5" y="-45" type="curve" smooth="yes"/>
-      <point x="1415.526" y="-45"/>
-      <point x="1733.931" y="101.913"/>
+      <point x="1417.865" y="-45"/>
+      <point x="1737.624" y="101.716"/>
       <point x="1923" y="428" type="curve"/>
       <point x="1827" y="593" type="line"/>
-      <point x="1759.902" y="476.572"/>
-      <point x="1668.387" y="373.403"/>
+      <point x="1738.91" y="440.79"/>
+      <point x="1624.734" y="336.741"/>
       <point x="1583" y="302" type="curve" smooth="yes"/>
-      <point x="1480.321" y="216.137"/>
-      <point x="1326.033" y="154"/>
+      <point x="1534.354" y="261.505"/>
+      <point x="1396.255" y="154"/>
       <point x="1177" y="154" type="curve" smooth="yes"/>
-      <point x="1014.699" y="154"/>
-      <point x="694.723" y="222.083"/>
+      <point x="1000.647" y="154"/>
+      <point x="686.263" y="232.55"/>
       <point x="501" y="604" type="curve"/>
     </contour>
     <contour>
       <point x="433" y="791" type="line"/>
-      <point x="417.616" y="851.421"/>
-      <point x="408.481" y="926.709"/>
+      <point x="416.799" y="853.971"/>
+      <point x="408.481" y="929.409"/>
       <point x="408.481" y="998.016" type="curve" smooth="yes"/>
       <point x="408.481" y="1398.041"/>
       <point x="689.703" y="1717"/>
       <point x="1068" y="1717" type="curve" smooth="yes"/>
-      <point x="1456.086" y="1717"/>
-      <point x="1714.981" y="1376.919"/>
+      <point x="1449.445" y="1717"/>
+      <point x="1711.225" y="1388.851"/>
       <point x="1736" y="1265" type="curve"/>
     </contour>
     <contour>
@@ -72,7 +72,7 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1130.0</real>
-            <real>0.0</real>
+            <real>-0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -84,7 +84,7 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1113.0</real>
-            <real>0.0</real>
+            <real>-0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -96,7 +96,7 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1094.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
         </array>
         <key>score</key>

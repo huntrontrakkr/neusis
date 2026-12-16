@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emacron" format="2">
+  <advance width="2201"/>
+  <outline>
+    <contour>
+      <point x="269" y="0" type="curve"/>
+      <point x="2064" y="0" type="line"/>
+      <point x="2011" y="300" type="line"/>
+      <point x="781" y="300" type="line"/>
+      <point x="763.801" y="573.909"/>
+      <point x="746.801" y="983.151"/>
+      <point x="737" y="1319" type="curve"/>
+      <point x="1706" y="1319" type="line"/>
+      <point x="1758" y="1618" type="line"/>
+      <point x="731" y="1618" type="line"/>
+      <point x="729.644" y="1672.909"/>
+      <point x="727.875" y="1744.73"/>
+      <point x="727.875" y="1858.75" type="curve" smooth="yes"/>
+      <point x="727.875" y="2116.919"/>
+      <point x="738.929" y="2371.332"/>
+      <point x="750" y="2568" type="curve"/>
+      <point x="1958" y="2568" type="line"/>
+      <point x="2011" y="2868" type="line"/>
+      <point x="757" y="2868" type="line"/>
+      <point x="253" y="2684" type="line"/>
+      <point x="279.909" y="2545.917"/>
+      <point x="288.191" y="2432.312"/>
+      <point x="293" y="2350" type="curve" smooth="yes"/>
+      <point x="307.287" y="2105.467"/>
+      <point x="330.533" y="1560.114"/>
+      <point x="330.533" y="1095.702" type="curve" smooth="yes"/>
+      <point x="330.533" y="395.932"/>
+      <point x="289.603" y="117.565"/>
+    </contour>
+    <contour>
+      <point x="690" y="3067" type="line"/>
+      <point x="1595" y="3067" type="line"/>
+      <point x="1648" y="3367" type="line"/>
+      <point x="637" y="3367" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>840.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>867.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>895.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>940.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>961.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>862.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>875.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>889.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>930.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>950.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Emacron</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

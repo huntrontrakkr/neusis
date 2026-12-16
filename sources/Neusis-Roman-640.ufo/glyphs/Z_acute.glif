@@ -6,24 +6,24 @@
     <contour>
       <point x="223" y="2500" type="line"/>
       <point x="1740" y="2500" type="line"/>
-      <point x="1652.016" y="2342.357"/>
-      <point x="1579.937" y="2245.922"/>
+      <point x="1652.803" y="2346.028"/>
+      <point x="1576.348" y="2240.952"/>
       <point x="1541" y="2192" type="curve" smooth="yes"/>
-      <point x="1320.051" y="1886.02"/>
-      <point x="1000.039" y="1478.531"/>
+      <point x="1305.211" y="1865.468"/>
+      <point x="987.335" y="1465.406"/>
       <point x="563" y="1027" type="curve" smooth="yes"/>
-      <point x="518.588" y="981.115"/>
-      <point x="431.269" y="891.755"/>
+      <point x="494.235" y="955.955"/>
+      <point x="402.884" y="867.954"/>
       <point x="295" y="778" type="curve"/>
       <point x="158" y="0" type="line"/>
       <point x="2384" y="0" type="line"/>
       <point x="2319" y="368" type="line"/>
       <point x="737" y="368" type="line"/>
-      <point x="795.293" y="469.927"/>
-      <point x="867.715" y="580.721"/>
+      <point x="810.985" y="502.861"/>
+      <point x="883.942" y="603.125"/>
       <point x="936" y="675" type="curve" smooth="yes"/>
-      <point x="1161.465" y="986.292"/>
-      <point x="1510.727" y="1424.413"/>
+      <point x="1207.919" y="1050.43"/>
+      <point x="1527.865" y="1442.075"/>
       <point x="1914" y="1840" type="curve" smooth="yes"/>
       <point x="2002.737" y="1931.447"/>
       <point x="2089.279" y="2014.818"/>
@@ -33,12 +33,12 @@
     </contour>
     <contour>
       <point x="1108" y="3067" type="line"/>
-      <point x="1289.273" y="3223.459"/>
-      <point x="1467.704" y="3375.322"/>
+      <point x="1290.394" y="3224.643"/>
+      <point x="1468.849" y="3376.453"/>
       <point x="1651" y="3528" type="curve"/>
       <point x="1341" y="3788" type="line"/>
-      <point x="1196.307" y="3536.139"/>
-      <point x="1048.18" y="3299.071"/>
+      <point x="1194.369" y="3532.209"/>
+      <point x="1045.796" y="3295.414"/>
       <point x="892" y="3067" type="curve"/>
     </contour>
   </outline>
@@ -80,11 +80,41 @@
             <real>1239.0</real>
             <real>-0.0</real>
           </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1256.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1254.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1252.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1245.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1242.0</real>
+            <real>-0.0</real>
+          </array>
         </array>
         <key>score</key>
         <string>cap.Zacute</string>
         <key>sizes</key>
-        <integer>1</integer>
+        <integer>2</integer>
       </dict>
     </dict>
   </lib>

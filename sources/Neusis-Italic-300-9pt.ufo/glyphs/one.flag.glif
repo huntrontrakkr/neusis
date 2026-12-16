@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.flag" format="2">
+  <advance width="1501"/>
+  <outline>
+    <contour>
+      <point x="492" y="0" type="curve"/>
+      <point x="818" y="0" type="line"/>
+      <point x="1284" y="2640" type="line" smooth="yes"/>
+      <point x="1307.589" y="2773.635"/>
+      <point x="1324.083" y="2859.533"/>
+      <point x="1335" y="2879" type="curve"/>
+      <point x="302" y="2503" type="line"/>
+      <point x="410" y="2316" type="line"/>
+      <point x="993" y="2528" type="line"/>
+      <point x="949.403" y="2198.171"/>
+      <point x="843.503" y="1440.372"/>
+      <point x="611" y="314" type="curve" smooth="yes"/>
+      <point x="585.918" y="192.489"/>
+      <point x="543.361" y="88.168"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>575.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>620.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>689.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>778.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>831.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>trials/fig.1.flag.italic</string>
+        <key>sizes</key>
+        <integer>1</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

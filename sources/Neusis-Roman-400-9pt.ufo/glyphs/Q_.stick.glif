@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q.stick" format="2">
+  <advance width="3288"/>
+  <outline>
+    <contour>
+      <point x="2315" y="119" type="curve"/>
+      <point x="2368.541" y="148.416"/>
+      <point x="2572.995" y="255.228"/>
+      <point x="2759.185" y="478.812" type="curve" smooth="yes"/>
+      <point x="2983.865" y="748.616"/>
+      <point x="3103" y="1093.438"/>
+      <point x="3103" y="1434" type="curve" smooth="yes"/>
+      <point x="3103" y="2258.34"/>
+      <point x="2442.234" y="2913"/>
+      <point x="1647.5" y="2913" type="curve" smooth="yes"/>
+      <point x="852.732" y="2913"/>
+      <point x="191" y="2258.739"/>
+      <point x="191" y="1434" type="curve" smooth="yes"/>
+      <point x="191" y="617.025"/>
+      <point x="843.668" y="-45"/>
+      <point x="1647.5" y="-45" type="curve" smooth="yes"/>
+      <point x="1828.812" y="-45"/>
+      <point x="1972.516" y="-9.565"/>
+      <point x="2040" y="10" type="curve"/>
+      <point x="2111.69" y="-73.7"/>
+      <point x="2207.2" y="-184.102"/>
+      <point x="2316" y="-370" type="curve"/>
+      <point x="2748" y="-370" type="line"/>
+      <point x="2539.536" y="-193.229"/>
+      <point x="2400.243" y="-11.558"/>
+    </contour>
+    <contour>
+      <point x="1745" y="154" type="curve" smooth="yes"/>
+      <point x="1420.807" y="154"/>
+      <point x="1074.067" y="310.958"/>
+      <point x="826" y="611.5" type="curve" smooth="yes"/>
+      <point x="559.282" y="934.639"/>
+      <point x="489.488" y="1300.752"/>
+      <point x="489.488" y="1541.197" type="curve" smooth="yes"/>
+      <point x="489.488" y="2190.716"/>
+      <point x="943.108" y="2713"/>
+      <point x="1550" y="2713" type="curve" smooth="yes"/>
+      <point x="1870.946" y="2713"/>
+      <point x="2169.38" y="2564.411"/>
+      <point x="2387.884" y="2344.483" type="curve" smooth="yes"/>
+      <point x="2662.35" y="2068.228"/>
+      <point x="2804.512" y="1689.724"/>
+      <point x="2804.512" y="1325.804" type="curve" smooth="yes"/>
+      <point x="2804.512" y="663.852"/>
+      <point x="2341.43" y="154"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1666.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1656.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1632.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1656.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1652.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1632.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Q.stick</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

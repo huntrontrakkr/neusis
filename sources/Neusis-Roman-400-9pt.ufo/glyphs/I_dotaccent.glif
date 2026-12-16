@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent" format="2">
+  <advance width="1007"/>
+  <outline>
+    <contour>
+      <point x="303" y="0" type="curve"/>
+      <point x="711" y="0" type="line"/>
+      <point x="688.128" y="130.225"/>
+      <point x="682.177" y="230.988"/>
+      <point x="680" y="281" type="curve" smooth="yes"/>
+      <point x="665.744" y="608.548"/>
+      <point x="642" y="1386.063"/>
+      <point x="642" y="1878.64" type="curve" smooth="yes"/>
+      <point x="642" y="2562.147"/>
+      <point x="671.006" y="2775.306"/>
+      <point x="689" y="2879" type="curve"/>
+      <point x="292" y="2735" type="line"/>
+      <point x="313.564" y="2618.33"/>
+      <point x="320.032" y="2522.475"/>
+      <point x="323" y="2453" type="curve" smooth="yes"/>
+      <point x="333.82" y="2199.734"/>
+      <point x="353.174" y="1635.321"/>
+      <point x="353.174" y="1154.703" type="curve" smooth="yes"/>
+      <point x="353.174" y="342.91"/>
+      <point x="321.177" y="105.87"/>
+    </contour>
+    <contour>
+      <point x="572" y="3067" type="line"/>
+      <point x="672" y="3151" type="line"/>
+      <point x="695" y="3279" type="line"/>
+      <point x="630" y="3392" type="line"/>
+      <point x="507" y="3437" type="line"/>
+      <point x="385" y="3392" type="line"/>
+      <point x="320" y="3279" type="line"/>
+      <point x="342" y="3151" type="line"/>
+      <point x="442" y="3067" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>452.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>479.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>507.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>552.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>573.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>479.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>493.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>507.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>551.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>572.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Idotaccent</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

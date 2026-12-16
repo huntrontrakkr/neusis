@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lacute" format="2">
+  <advance width="2158"/>
+  <outline>
+    <contour>
+      <point x="269" y="0" type="curve"/>
+      <point x="2064" y="0" type="line"/>
+      <point x="2011" y="300" type="line"/>
+      <point x="781" y="300" type="line"/>
+      <point x="767.867" y="503.077"/>
+      <point x="747.752" y="907.092"/>
+      <point x="736.978" y="1315.292" type="curve" smooth="yes"/>
+      <point x="731.912" y="1507.272"/>
+      <point x="728.138" y="1706.016"/>
+      <point x="728.138" y="1844.832" type="curve" smooth="yes"/>
+      <point x="728.138" y="2489.169"/>
+      <point x="766.86" y="2758.257"/>
+      <point x="788" y="2879" type="curve"/>
+      <point x="253" y="2684" type="line"/>
+      <point x="279.909" y="2545.917"/>
+      <point x="288.191" y="2432.312"/>
+      <point x="293" y="2350" type="curve" smooth="yes"/>
+      <point x="307.287" y="2105.467"/>
+      <point x="330.533" y="1560.114"/>
+      <point x="330.533" y="1095.702" type="curve" smooth="yes"/>
+      <point x="330.533" y="395.932"/>
+      <point x="289.603" y="117.565"/>
+    </contour>
+    <contour>
+      <point x="979.999" y="3067" type="line"/>
+      <point x="1150.704" y="3226.219"/>
+      <point x="1315.695" y="3372.292"/>
+      <point x="1480.999" y="3512" type="curve"/>
+      <point x="1227.999" y="3724" type="line"/>
+      <point x="1091.213" y="3488.969"/>
+      <point x="951.062" y="3273.358"/>
+      <point x="803.999" y="3067" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>840.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>867.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>895.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>940.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>961.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>862.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>875.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>889.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>931.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>950.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Lacute</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

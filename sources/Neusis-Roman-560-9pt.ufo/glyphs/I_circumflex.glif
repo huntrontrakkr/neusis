@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Icircumflex" format="2">
+  <advance width="1187"/>
+  <outline>
+    <contour>
+      <point x="316.001" y="0" type="curve"/>
+      <point x="865.001" y="0" type="line"/>
+      <point x="835.581" y="170.392"/>
+      <point x="828.624" y="290.396"/>
+      <point x="826.001" y="335" type="curve" smooth="yes"/>
+      <point x="807.801" y="644.392"/>
+      <point x="775.138" y="1379.195"/>
+      <point x="775.138" y="1844.832" type="curve" smooth="yes"/>
+      <point x="775.138" y="2489.169"/>
+      <point x="813.861" y="2758.257"/>
+      <point x="835.001" y="2879" type="curve"/>
+      <point x="300.001" y="2684" type="line"/>
+      <point x="326.91" y="2545.917"/>
+      <point x="335.192" y="2432.312"/>
+      <point x="340.001" y="2350" type="curve" smooth="yes"/>
+      <point x="354.287" y="2105.467"/>
+      <point x="377.534" y="1560.114"/>
+      <point x="377.534" y="1095.702" type="curve" smooth="yes"/>
+      <point x="377.534" y="395.932"/>
+      <point x="336.603" y="117.565"/>
+    </contour>
+    <contour>
+      <point x="-31.998" y="3219" type="curve"/>
+      <point x="56.072" y="3067" type="line"/>
+      <point x="229.372" y="3163.406"/>
+      <point x="405.015" y="3243.84"/>
+      <point x="590.502" y="3312" type="curve"/>
+      <point x="776.863" y="3243.688"/>
+      <point x="952.818" y="3163.206"/>
+      <point x="1125.932" y="3067" type="curve"/>
+      <point x="1213.002" y="3219" type="line"/>
+      <point x="986.824" y="3341.981"/>
+      <point x="782.59" y="3481.857"/>
+      <point x="590.502" y="3642" type="curve"/>
+      <point x="401.905" y="3484.423"/>
+      <point x="198.052" y="3343.945"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>496.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>509.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>546.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>590.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>624.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>509.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>528.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>546.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>590.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>624.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Icircumflex</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

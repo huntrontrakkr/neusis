@@ -2,13 +2,16 @@
 
 Neusis is a typeface drawn with a ruler and a compass, on the angles of a nine-sided figure. It has a Roman and
 an italic, each in every weight from ExtraLight (200) to Bold (700), with an optical size axis from
-9 to 12 point that makes the thin strokes heavier for small text.
+9 to 12 point. Toward 9 point, thin strokes grow stronger and the Roman capitals gradually
+return to the stroke weight of the lowercase.
+
+**[Neusis-1.004.zip · 5.99 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/refs/tags/v1.004/documentation/downloads/Neusis-1.004.zip)** · [Neusis-SVG-1.004.zip · 16.11 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/refs/tags/svg-1.004/documentation/downloads/Neusis-SVG-1.004.zip) · [Release notes](https://github.com/huntrontrakkr/neusis/releases/tag/v1.004) · [SHA-256 checksums](https://raw.githubusercontent.com/huntrontrakkr/neusis/refs/tags/v1.004/documentation/downloads/SHA256SUMS.txt)
 
 ![Proof - alphabets](documentation/Proof%20-%20alphabets.png)
 
 ![Proof - weights](documentation/Proof%20-%20weights.png)
 
-Version 1.003. Designed by Wade Hunter.
+Version 1.004. Designed by Wade Hunter.
 
 ## The fonts
 
@@ -21,8 +24,12 @@ Version 1.003. Designed by Wade Hunter.
 Install one set only. The variable and the static fonts share the family name, and with both installed an app
 picks between the duplicates.
 
-The Roman has 923 glyphs for 600 characters, the italic 1307 for
-600. The OpenType features, by their tags: `c2sc`, `ccmp`, `cv01`, `cv03`, `cv04`, `cv07`, `cv08`, `cv09`, `cv10`, `dnom`, `frac`, `kern`, `locl`, `mark`, `mkmk`, `numr`, `sinf`, `smcp`, `ss01`, `ss02`, `ss03`, `ss04`, `ss05`, `ss06`, `ss07`, `ss08`, `ss09`, `ss10`, `ss11`, `ss12`, `ss13`, `ss14`, `ss15`, `ss16`, `ss17`, `ss18`, `ss19`, `ss20`, `subs`, `sups`, `tnum`, `zero`.
+In 1.004 the Roman *a*, *c* and *e* open a little wider in the heavier weights. The joined italic
+*oo* and *OO* have a smoother crossing. For a longer flag on the numeral 1, turn on `cv11`.
+It works with proportional and tabular figures. The default 1 is unchanged.
+
+The Roman has 925 glyphs for 600 characters, the italic 1311 for
+600. The OpenType features, by their tags: `c2sc`, `ccmp`, `cv01`, `cv03`, `cv04`, `cv07`, `cv08`, `cv09`, `cv10`, `cv11`, `dnom`, `frac`, `kern`, `locl`, `mark`, `mkmk`, `numr`, `sinf`, `smcp`, `ss01`, `ss02`, `ss03`, `ss04`, `ss05`, `ss06`, `ss07`, `ss08`, `ss09`, `ss10`, `ss11`, `ss12`, `ss13`, `ss14`, `ss15`, `ss16`, `ss17`, `ss18`, `ss19`, `ss20`, `subs`, `sups`, `tnum`, `zero`.
 
 ## Sources
 

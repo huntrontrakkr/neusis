@@ -6,43 +6,49 @@
     <contour>
       <point x="287" y="0" type="curve"/>
       <point x="728" y="0" type="line"/>
-      <point x="707.083" y="119.448"/>
-      <point x="681.356" y="323.605"/>
+      <point x="705.639" y="123.854"/>
+      <point x="698.15" y="228.565"/>
+      <point x="695" y="295" type="curve" smooth="yes"/>
+      <point x="670.406" y="813.789"/>
+      <point x="662.41" y="1221.64"/>
       <point x="659" y="1349" type="curve"/>
       <point x="2141" y="1349" type="line"/>
-      <point x="2119.454" y="323.769"/>
-      <point x="2093.591" y="117.692"/>
+      <point x="2119.587" y="324.74"/>
+      <point x="2093.681" y="118.233"/>
       <point x="2073" y="0" type="curve"/>
       <point x="2513" y="0" type="line"/>
-      <point x="2494.862" y="102.744"/>
-      <point x="2485.169" y="206.449"/>
+      <point x="2494.631" y="102.775"/>
+      <point x="2485.042" y="209.136"/>
       <point x="2481" y="295" type="curve" smooth="yes"/>
-      <point x="2473.537" y="453.529"/>
-      <point x="2460.833" y="775.521"/>
+      <point x="2478.306" y="352.214"/>
+      <point x="2460.833" y="747.686"/>
       <point x="2460.833" y="1153.84" type="curve" smooth="yes"/>
-      <point x="2460.833" y="1581.115"/>
-      <point x="2481.21" y="2176.705"/>
+      <point x="2460.833" y="1695.014"/>
+      <point x="2487.644" y="2313.833"/>
       <point x="2493" y="2428" type="curve" smooth="yes"/>
-      <point x="2495.266" y="2476.287"/>
-      <point x="2501.672" y="2583.155"/>
+      <point x="2495.288" y="2476.761"/>
+      <point x="2501.288" y="2583.558"/>
       <point x="2526" y="2723" type="curve"/>
       <point x="2097" y="2879" type="line"/>
-      <point x="2133.586" y="2661.236"/>
-      <point x="2147.582" y="2346.735"/>
+      <point x="2133.403" y="2663.063"/>
+      <point x="2147.752" y="2352.687"/>
       <point x="2145" y="1589" type="curve"/>
       <point x="655" y="1589" type="line"/>
-      <point x="655.116" y="2253.022"/>
-      <point x="659.406" y="2617.562"/>
+      <point x="651.971" y="1714.444"/>
+      <point x="647.7" y="2112.306"/>
+      <point x="670" y="2583" type="curve" smooth="yes"/>
+      <point x="673.391" y="2654.573"/>
+      <point x="681.236" y="2757.99"/>
       <point x="703" y="2879" type="curve"/>
       <point x="275" y="2723" type="line"/>
-      <point x="282.934" y="2680.491"/>
-      <point x="301.289" y="2571.031"/>
+      <point x="297.796" y="2600.969"/>
+      <point x="304.59" y="2500.679"/>
       <point x="308" y="2428" type="curve" smooth="yes"/>
-      <point x="312.516" y="2331.738"/>
-      <point x="339.36" y="1669.828"/>
+      <point x="319.974" y="2172.778"/>
+      <point x="339.36" y="1603.874"/>
       <point x="339.36" y="1119.454" type="curve" smooth="yes"/>
-      <point x="339.36" y="337.207"/>
-      <point x="305.474" y="106.549"/>
+      <point x="339.36" y="337.077"/>
+      <point x="305.45" y="106.407"/>
     </contour>
   </outline>
   <lib>
@@ -83,11 +89,41 @@
             <real>1466.0</real>
             <real>-0.0</real>
           </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1372.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1386.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1400.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1445.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1466.0</real>
+            <real>-0.0</real>
+          </array>
         </array>
         <key>score</key>
         <string>cap.H</string>
         <key>sizes</key>
-        <integer>1</integer>
+        <integer>2</integer>
       </dict>
     </dict>
   </lib>

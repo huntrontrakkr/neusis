@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Cacute" format="2">
+  <advance width="3024"/>
+  <outline>
+    <contour>
+      <point x="2880" y="2182" type="line"/>
+      <point x="2605.471" y="2662.426"/>
+      <point x="2104.535" y="2913"/>
+      <point x="1624.5" y="2913" type="curve" smooth="yes"/>
+      <point x="829.732" y="2913"/>
+      <point x="168" y="2258.739"/>
+      <point x="168" y="1434" type="curve" smooth="yes"/>
+      <point x="168" y="618.454"/>
+      <point x="819.26" y="-45"/>
+      <point x="1624.5" y="-45" type="curve" smooth="yes"/>
+      <point x="2113.852" y="-45"/>
+      <point x="2605.797" y="209.429"/>
+      <point x="2880" y="685" type="curve"/>
+      <point x="2713" y="974" type="line"/>
+      <point x="2556.309" y="702.326"/>
+      <point x="2324.507" y="460.828"/>
+      <point x="2156" y="363.5" type="curve" smooth="yes"/>
+      <point x="2033.839" y="292.942"/>
+      <point x="1897.317" y="261"/>
+      <point x="1771" y="261" type="curve" smooth="yes"/>
+      <point x="1488.212" y="261"/>
+      <point x="1193.142" y="413.231"/>
+      <point x="977.5" y="676" type="curve" smooth="yes"/>
+      <point x="709.528" y="1002.536"/>
+      <point x="641.4" y="1372.015"/>
+      <point x="641.4" y="1614.422" type="curve" smooth="yes"/>
+      <point x="641.4" y="2163.243"/>
+      <point x="984.314" y="2607"/>
+      <point x="1477" y="2607" type="curve" smooth="yes"/>
+      <point x="1783.691" y="2607"/>
+      <point x="2061.951" y="2436.726"/>
+      <point x="2255.334" y="2210.206" type="curve" smooth="yes"/>
+      <point x="2449.478" y="1982.793"/>
+      <point x="2523.461" y="1743.107"/>
+      <point x="2548" y="1607" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1361" y="3067" type="line"/>
+      <point x="1543.028" y="3227.891"/>
+      <point x="1716.203" y="3377.328"/>
+      <point x="1887" y="3522" type="curve"/>
+      <point x="1600" y="3763" type="line"/>
+      <point x="1454.65" y="3513.001"/>
+      <point x="1309.176" y="3284.751"/>
+      <point x="1161" y="3067" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1666.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1656.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1632.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1656.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1652.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1632.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Cacute</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

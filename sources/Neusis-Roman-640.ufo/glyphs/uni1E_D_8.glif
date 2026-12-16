@@ -19,39 +19,39 @@
     </contour>
     <contour>
       <point x="1782" y="285" type="curve" smooth="yes"/>
-      <point x="1508.939" y="285"/>
-      <point x="1226.284" y="436.393"/>
+      <point x="1508.852" y="285"/>
+      <point x="1226.142" y="436.567"/>
       <point x="1018" y="690.5" type="curve" smooth="yes"/>
-      <point x="746.556" y="1021.662"/>
-      <point x="681.4" y="1391.806"/>
+      <point x="750.08" y="1017.362"/>
+      <point x="681.4" y="1386.76"/>
       <point x="681.4" y="1629.293" type="curve" smooth="yes"/>
-      <point x="681.4" y="2152.455"/>
-      <point x="998.255" y="2582"/>
+      <point x="681.4" y="2153.459"/>
+      <point x="999.65" y="2582"/>
       <point x="1467" y="2582" type="curve" smooth="yes"/>
-      <point x="1742.711" y="2582"/>
-      <point x="2025.279" y="2429.351"/>
-      <point x="2231" y="2177" type="curve" smooth="yes"/>
-      <point x="2436.196" y="1925.293"/>
-      <point x="2566.605" y="1591.754"/>
+      <point x="1732.444" y="2582"/>
+      <point x="1973.831" y="2446.026"/>
+      <point x="2153.692" y="2263.284" type="curve" smooth="yes"/>
+      <point x="2428.037" y="1984.546"/>
+      <point x="2566.605" y="1603.462"/>
       <point x="2566.605" y="1237.972" type="curve" smooth="yes"/>
-      <point x="2566.605" y="704.537"/>
-      <point x="2243.165" y="285"/>
+      <point x="2566.605" y="702.001"/>
+      <point x="2240.378" y="285"/>
     </contour>
     <contour>
       <point x="957" y="3254" type="curve"/>
       <point x="1065" y="3067" type="line"/>
-      <point x="1246.606" y="3161.573"/>
-      <point x="1430.104" y="3242.166"/>
+      <point x="1250.056" y="3163.895"/>
+      <point x="1433.945" y="3243.666"/>
       <point x="1624" y="3312" type="curve"/>
-      <point x="1819.048" y="3241.924"/>
-      <point x="2002.839" y="3161.223"/>
+      <point x="1816.302" y="3243.083"/>
+      <point x="2000.385" y="3162.957"/>
       <point x="2184" y="3067" type="curve"/>
       <point x="2292" y="3254" type="line"/>
-      <point x="2058.324" y="3385.784"/>
-      <point x="1838.082" y="3537.197"/>
+      <point x="2058.216" y="3385.779"/>
+      <point x="1837.913" y="3537.129"/>
       <point x="1624" y="3717" type="curve"/>
-      <point x="1420.061" y="3545.056"/>
-      <point x="1201.5" y="3391.748"/>
+      <point x="1415.24" y="3540.775"/>
+      <point x="1195.774" y="3388.709"/>
     </contour>
     <contour>
       <point x="1703" y="-579" type="line"/>
@@ -103,11 +103,41 @@
             <real>1624.0</real>
             <real>0.0</real>
           </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1656.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1652.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1632.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>0.0</real>
+          </array>
         </array>
         <key>score</key>
         <string>uni1ED8</string>
         <key>sizes</key>
-        <integer>1</integer>
+        <integer>2</integer>
       </dict>
     </dict>
   </lib>

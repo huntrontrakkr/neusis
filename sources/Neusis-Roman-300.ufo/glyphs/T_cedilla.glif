@@ -8,17 +8,17 @@
       <point x="1081" y="0" type="line"/>
       <point x="1023" y="-330" type="line"/>
       <point x="1118" y="-410" type="line"/>
-      <point x="1150.535" y="-352.138"/>
-      <point x="1218.048" y="-316"/>
-      <point x="1283.5" y="-316" type="curve" smooth="yes"/>
-      <point x="1371.3" y="-316"/>
-      <point x="1455" y="-382.095"/>
+      <point x="1151.168" y="-351.211"/>
+      <point x="1218.814" y="-316"/>
+      <point x="1283" y="-316" type="curve" smooth="yes"/>
+      <point x="1370.453" y="-316"/>
+      <point x="1455" y="-381.501"/>
       <point x="1455" y="-479" type="curve" smooth="yes"/>
-      <point x="1455" y="-586.19"/>
-      <point x="1361.113" y="-657"/>
+      <point x="1455" y="-589.809"/>
+      <point x="1359.909" y="-657"/>
       <point x="1267.5" y="-657" type="curve" smooth="yes"/>
-      <point x="1195.984" y="-657"/>
-      <point x="1127.166" y="-610.25"/>
+      <point x="1197.805" y="-657"/>
+      <point x="1129.019" y="-611.781"/>
       <point x="1092" y="-581" type="curve"/>
       <point x="1077" y="-669" type="line"/>
       <point x="1077.002" y="-669.001"/>
@@ -30,33 +30,33 @@
       <point x="1562.5" y="-368.679"/>
       <point x="1469.107" y="-272.425"/>
       <point x="1355.835" y="-243.624" type="curve" smooth="yes"/>
-      <point x="1238.298" y="-213.738"/>
-      <point x="1154.373" y="-258.498"/>
+      <point x="1235.782" y="-213.099"/>
+      <point x="1160.81" y="-256.945"/>
       <point x="1144" y="-261" type="curve"/>
       <point x="1190" y="0" type="line"/>
       <point x="1313" y="0" type="line"/>
-      <point x="1294.068" y="109.64"/>
-      <point x="1289.395" y="180.33"/>
+      <point x="1293.003" y="113.434"/>
+      <point x="1288.655" y="200.621"/>
       <point x="1287" y="246" type="curve" smooth="yes"/>
-      <point x="1273.075" y="627.822"/>
-      <point x="1255.182" y="1420.77"/>
+      <point x="1271.567" y="669.169"/>
+      <point x="1255.182" y="1444.946"/>
       <point x="1255.182" y="1888.818" type="curve" smooth="yes"/>
-      <point x="1255.182" y="2244.15"/>
-      <point x="1262.384" y="2456.598"/>
+      <point x="1255.182" y="2294.05"/>
+      <point x="1266.282" y="2584.116"/>
       <point x="1271" y="2684" type="curve"/>
       <point x="2193" y="2684" type="line"/>
       <point x="2225" y="2868" type="line"/>
       <point x="64" y="2868" type="line"/>
       <point x="97" y="2684" type="line"/>
       <point x="978" y="2684" type="line"/>
-      <point x="986.994" y="2622.454"/>
-      <point x="991.269" y="2562.655"/>
+      <point x="987.792" y="2614.224"/>
+      <point x="991.484" y="2556.466"/>
       <point x="993" y="2513" type="curve" smooth="yes"/>
-      <point x="1005.671" y="2149.601"/>
-      <point x="1018.2" y="1538.731"/>
+      <point x="1000.002" y="2312.183"/>
+      <point x="1018.2" y="1678.817"/>
       <point x="1018.2" y="1149.6" type="curve" smooth="yes"/>
-      <point x="1018.2" y="284.962"/>
-      <point x="991.646" y="90.745"/>
+      <point x="1018.2" y="286.495"/>
+      <point x="991.307" y="89.403"/>
     </contour>
   </outline>
   <lib>
@@ -77,13 +77,13 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1145.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
           <array>
             <integer>1</integer>
             <integer>1</integer>
             <real>1144.0</real>
-            <real>-0.0</real>
+            <real>0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -97,11 +97,41 @@
             <real>1143.0</real>
             <real>0.0</real>
           </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1145.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1144.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1143.0</real>
+            <real>0.0</real>
+          </array>
         </array>
         <key>score</key>
         <string>cap.Tcedilla</string>
         <key>sizes</key>
-        <integer>1</integer>
+        <integer>2</integer>
       </dict>
     </dict>
   </lib>

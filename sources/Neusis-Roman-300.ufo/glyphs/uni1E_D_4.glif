@@ -19,64 +19,64 @@
     </contour>
     <contour>
       <point x="1736" y="120" type="curve" smooth="yes"/>
-      <point x="1399.408" y="120"/>
-      <point x="1037.956" y="278.598"/>
+      <point x="1399.3" y="120"/>
+      <point x="1037.779" y="278.81"/>
       <point x="779" y="590" type="curve" smooth="yes"/>
-      <point x="507.149" y="916.91"/>
-      <point x="441.489" y="1285.176"/>
+      <point x="510.678" y="912.665"/>
+      <point x="441.489" y="1280.165"/>
       <point x="441.489" y="1520.988" type="curve" smooth="yes"/>
-      <point x="441.489" y="2200.973"/>
-      <point x="933.854" y="2748"/>
+      <point x="441.489" y="2200.224"/>
+      <point x="932.812" y="2748"/>
       <point x="1576" y="2748" type="curve" smooth="yes"/>
-      <point x="1916.378" y="2748"/>
-      <point x="2277.002" y="2586.048"/>
-      <point x="2534" y="2277" type="curve" smooth="yes"/>
-      <point x="2740.179" y="2029.063"/>
-      <point x="2870.512" y="1697.048"/>
+      <point x="1911.269" y="2748"/>
+      <point x="2224.848" y="2596.532"/>
+      <point x="2452.774" y="2366.463" type="curve" smooth="yes"/>
+      <point x="2727.417" y="2089.238"/>
+      <point x="2870.512" y="1710.436"/>
       <point x="2870.512" y="1345.757" type="curve" smooth="yes"/>
-      <point x="2870.512" y="653.946"/>
-      <point x="2368.213" y="120"/>
+      <point x="2870.512" y="655.839"/>
+      <point x="2370.293" y="120"/>
     </contour>
     <contour>
       <point x="1247" y="3037.5" type="curve"/>
       <point x="1287.5" y="2967" type="line"/>
-      <point x="1405.031" y="3043.201"/>
-      <point x="1526.524" y="3103.574"/>
+      <point x="1403.789" y="3042.274"/>
+      <point x="1525.122" y="3102.945"/>
       <point x="1656.5" y="3150.75" type="curve"/>
-      <point x="1786.611" y="3103.5"/>
-      <point x="1908.091" y="3043.089"/>
+      <point x="1787.61" y="3103.018"/>
+      <point x="1908.971" y="3042.399"/>
       <point x="2025.5" y="2967" type="curve"/>
       <point x="2066" y="3037.5" type="line"/>
-      <point x="1923.489" y="3106.91"/>
-      <point x="1787.827" y="3193.024"/>
+      <point x="1923.525" y="3106.913"/>
+      <point x="1787.883" y="3193.048"/>
       <point x="1656.5" y="3303" type="curve"/>
-      <point x="1529.15" y="3196.249"/>
-      <point x="1394.18" y="3109.058"/>
+      <point x="1530.792" y="3197.617"/>
+      <point x="1396.11" y="3110.006"/>
     </contour>
     <contour>
       <point x="1853" y="3628.5" type="curve"/>
       <point x="1894.207" y="3558" type="line"/>
-      <point x="1899.252" y="3585.275"/>
-      <point x="1929.721" y="3706.69"/>
-      <point x="2017.827" y="3669.375" type="curve" smooth="yes"/>
-      <point x="2084.103" y="3641.306"/>
-      <point x="2129.876" y="3547.295"/>
+      <point x="1901.896" y="3601.081"/>
+      <point x="1924.513" y="3650.336"/>
+      <point x="1951.896" y="3666" type="curve" smooth="yes"/>
+      <point x="2029.272" y="3710.261"/>
+      <point x="2129.876" y="3593.795"/>
       <point x="2129.876" y="3479.926" type="curve" smooth="yes"/>
-      <point x="2129.876" y="3388.158"/>
-      <point x="2080.791" y="3391.83"/>
+      <point x="2129.876" y="3388.358"/>
+      <point x="2080.981" y="3391.872"/>
       <point x="2039.554" y="3321" type="curve"/>
       <point x="2087.504" y="3303" type="line"/>
-      <point x="2117.473" y="3355.134"/>
-      <point x="2152.394" y="3363.802"/>
+      <point x="2121.723" y="3359.11"/>
+      <point x="2153.137" y="3365.104"/>
       <point x="2181.905" y="3415.5" type="curve" smooth="yes"/>
-      <point x="2195.777" y="3439.802"/>
-      <point x="2210" y="3477.591"/>
+      <point x="2197.071" y="3442.07"/>
+      <point x="2210" y="3479.7"/>
       <point x="2210" y="3521.812" type="curve" smooth="yes"/>
-      <point x="2210" y="3629.731"/>
-      <point x="2127.014" y="3726"/>
+      <point x="2210" y="3629.338"/>
+      <point x="2127.254" y="3726"/>
       <point x="2017.452" y="3726" type="curve" smooth="yes"/>
-      <point x="1951.984" y="3726"/>
-      <point x="1890.436" y="3691.575"/>
+      <point x="1953.486" y="3726"/>
+      <point x="1891.291" y="3693.001"/>
     </contour>
   </outline>
   <lib>
@@ -97,13 +97,43 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1656.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1647.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1632.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1624.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1656.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1652.0</real>
             <real>-0.0</real>
           </array>
           <array>
             <integer>1</integer>
             <integer>1</integer>
             <real>1647.0</real>
-            <real>0.0</real>
+            <real>-0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -121,7 +151,7 @@
         <key>score</key>
         <string>uni1ED4</string>
         <key>sizes</key>
-        <integer>1</integer>
+        <integer>2</integer>
       </dict>
     </dict>
   </lib>

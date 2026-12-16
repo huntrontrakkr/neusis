@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron" format="2">
+  <advance width="2189"/>
+  <outline>
+    <contour>
+      <point x="250" y="0" type="curve"/>
+      <point x="2090" y="0" type="line"/>
+      <point x="2030" y="341" type="line"/>
+      <point x="833" y="341" type="line"/>
+      <point x="829.163" y="364.02"/>
+      <point x="799.607" y="801.67"/>
+      <point x="783.445" y="1376.654" type="curve" smooth="yes"/>
+      <point x="778.63" y="1547.96"/>
+      <point x="774.909" y="1725.308"/>
+      <point x="774.909" y="1849.182" type="curve" smooth="yes"/>
+      <point x="774.909" y="2459.804"/>
+      <point x="817.591" y="2752.025"/>
+      <point x="840" y="2879" type="curve"/>
+      <point x="233" y="2658" type="line"/>
+      <point x="261.356" y="2511.637"/>
+      <point x="269.267" y="2391.19"/>
+      <point x="275" y="2304" type="curve" smooth="yes"/>
+      <point x="290.516" y="2068.028"/>
+      <point x="317.5" y="1541.624"/>
+      <point x="317.5" y="1093.266" type="curve" smooth="yes"/>
+      <point x="317.5" y="430.265"/>
+      <point x="272.297" y="125.836"/>
+    </contour>
+    <contour>
+      <point x="1415" y="2721" type="curve"/>
+      <point x="1350" y="2834" type="line"/>
+      <point x="1227" y="2879" type="line"/>
+      <point x="1105" y="2834" type="line"/>
+      <point x="1040" y="2721" type="line"/>
+      <point x="1062" y="2593" type="line"/>
+      <point x="1162" y="2509" type="line"/>
+      <point x="1189.157" y="2356.926"/>
+      <point x="1162.067" y="2194.657"/>
+      <point x="1082" y="2056" type="curve"/>
+      <point x="1355.621" y="2284.907"/>
+      <point x="1386.199" y="2554.278"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.neusis.source</key>
+      <dict>
+        <key>outline</key>
+        <string>the score's exact contours</string>
+        <key>placed</key>
+        <array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>840.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>867.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>895.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>940.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>961.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>862.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>875.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>889.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>931.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>950.0</real>
+            <real>-0.0</real>
+          </array>
+        </array>
+        <key>score</key>
+        <string>cap.Lcaron</string>
+        <key>sizes</key>
+        <integer>2</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

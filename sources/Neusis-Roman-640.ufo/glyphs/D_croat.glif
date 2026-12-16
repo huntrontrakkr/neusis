@@ -6,43 +6,43 @@
     <contour>
       <point x="271" y="0" type="curve"/>
       <point x="1501" y="0" type="line" smooth="yes"/>
-      <point x="2327.487" y="0"/>
-      <point x="2957.5" y="664.525"/>
+      <point x="2326.666" y="0"/>
+      <point x="2957.5" y="663.799"/>
       <point x="2957.5" y="1433.75" type="curve" smooth="yes"/>
-      <point x="2957.5" y="2200.576"/>
-      <point x="2328.579" y="2868"/>
+      <point x="2957.5" y="2201.356"/>
+      <point x="2327.749" y="2868"/>
       <point x="1501" y="2868" type="curve" smooth="yes"/>
       <point x="877" y="2868" type="line"/>
       <point x="252" y="2640" type="line"/>
-      <point x="271.254" y="2533.083"/>
-      <point x="308.539" y="2296.358"/>
+      <point x="272.533" y="2527.266"/>
+      <point x="308.497" y="2295.645"/>
       <point x="332" y="1618" type="curve"/>
       <point x="164" y="1618" type="line"/>
       <point x="229" y="1250" type="line"/>
       <point x="341" y="1250" type="line"/>
       <point x="342" y="1190" type="line" smooth="yes"/>
-      <point x="342.48" y="1161.175"/>
-      <point x="352.546" y="456.808"/>
+      <point x="343.766" y="1084.011"/>
+      <point x="346.854" y="424.999"/>
     </contour>
     <contour>
       <point x="862" y="2500" type="curve"/>
       <point x="1391" y="2500" type="line" smooth="yes"/>
-      <point x="1969.261" y="2500"/>
-      <point x="2426.053" y="1912.171"/>
+      <point x="1971.67" y="2500"/>
+      <point x="2426.053" y="1911.227"/>
       <point x="2426.053" y="1302.848" type="curve" smooth="yes"/>
-      <point x="2426.053" y="798.42"/>
-      <point x="2094.413" y="368"/>
+      <point x="2426.053" y="805.375"/>
+      <point x="2100.827" y="368"/>
       <point x="1612" y="368" type="curve" smooth="yes"/>
       <point x="900" y="368" type="line"/>
-      <point x="887.324" y="540.031"/>
-      <point x="863.869" y="954.877"/>
+      <point x="883.233" y="594.33"/>
+      <point x="863.123" y="981.495"/>
       <point x="853" y="1250" type="curve"/>
       <point x="950" y="1250" type="line"/>
       <point x="1015" y="1618" type="line"/>
       <point x="842" y="1618" type="line"/>
       <point x="841" y="1699" type="line" smooth="yes"/>
-      <point x="836.381" y="2073.125"/>
-      <point x="859.593" y="2447.997"/>
+      <point x="834.318" y="2240.227"/>
+      <point x="862" y="2418.375"/>
     </contour>
   </outline>
   <lib>
@@ -57,7 +57,7 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1412.0</real>
-            <real>0.0</real>
+            <real>-0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -75,7 +75,7 @@
             <integer>1</integer>
             <integer>1</integer>
             <real>1465.0</real>
-            <real>0.0</real>
+            <real>-0.0</real>
           </array>
           <array>
             <integer>1</integer>
@@ -83,11 +83,41 @@
             <real>1501.0</real>
             <real>-0.0</real>
           </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1424.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1433.0</real>
+            <real>0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1441.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1464.0</real>
+            <real>-0.0</real>
+          </array>
+          <array>
+            <integer>1</integer>
+            <integer>1</integer>
+            <real>1488.0</real>
+            <real>0.0</real>
+          </array>
         </array>
         <key>score</key>
         <string>cap.Dcroat</string>
         <key>sizes</key>
-        <integer>1</integer>
+        <integer>2</integer>
       </dict>
     </dict>
   </lib>
