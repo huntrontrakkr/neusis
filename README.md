@@ -5,7 +5,7 @@ an italic, each in every weight from ExtraLight (200) to Bold (700), with an opt
 9 to 12 point. Toward 9 point, thin strokes grow stronger and the Roman capitals gradually
 return to the stroke weight of the lowercase.
 
-**[Neusis-1.005.zip · 5.56 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/refs/tags/v1.005/documentation/downloads/Neusis-1.005.zip)** · [Neusis-SVG-1.005.zip · 16.11 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/refs/tags/svg-1.005/documentation/downloads/Neusis-SVG-1.005.zip) · [Release notes](https://github.com/huntrontrakkr/neusis/releases/tag/v1.005) · [SHA-256 checksums](https://raw.githubusercontent.com/huntrontrakkr/neusis/refs/tags/v1.005/documentation/downloads/SHA256SUMS.txt)
+**[Neusis-1.005.zip · 5.56 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/d533e1c775db6e9b72acb8d4e55b04b876064d12/documentation/downloads/Neusis-1.005.zip)** · [Neusis-SVG-1.005.zip · 16.11 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/d533e1c775db6e9b72acb8d4e55b04b876064d12/documentation/downloads/Neusis-SVG-1.005.zip) · [Release notes](https://github.com/huntrontrakkr/neusis/releases) · [SHA-256 checksums](https://raw.githubusercontent.com/huntrontrakkr/neusis/d533e1c775db6e9b72acb8d4e55b04b876064d12/documentation/downloads/SHA256SUMS.txt)
 
 ![Proof - alphabets](documentation/Proof%20-%20alphabets.png)
 
