@@ -5,6 +5,8 @@ an italic, each in every weight from ExtraLight (200) to Bold (700), with an opt
 9 to 12 point. Toward 9 point, thin strokes grow stronger and the Roman capitals gradually
 return to the stroke weight of the lowercase.
 
+Try the fonts and browse the specimens at [neusis-type.com](https://neusis-type.com).
+
 **[Neusis-1.006.zip · 5.57 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/main/documentation/downloads/Neusis-1.006.zip)** · [Neusis-SVG-1.006.zip · 16.10 MB](https://raw.githubusercontent.com/huntrontrakkr/neusis/main/documentation/downloads/Neusis-SVG-1.006.zip) · [Release notes](https://github.com/huntrontrakkr/neusis/releases) · [SHA-256 checksums](https://raw.githubusercontent.com/huntrontrakkr/neusis/main/documentation/downloads/SHA256SUMS.txt)
 
 ![Proof - alphabets](documentation/Proof%20-%20alphabets.png)
